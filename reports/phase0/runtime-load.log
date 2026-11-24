@@ -1,0 +1,66 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: missing res://config/story.json
+   at: push_error (core/variant/variant_utility.cpp:1023)
+   GDScript backtrace (most recent call first):
+       [0] _load_json (res://autoload/game_state.gd:51)
+       [1] _ready (res://autoload/game_state.gd:45)
+res://autoload/audio_director.gd can_instantiate=true
+res://scenes/main.gd can_instantiate=true
+res://scripts/ui/settings_screen.gd can_instantiate=true
+res://scripts/ui/title_screen.gd can_instantiate=true
+SCRIPT ERROR: Parse Error: Static function "flat_button()" not found in base "res://scripts/ui/ui_kit.gd".
+          at: GDScript::reload (res://scripts/ui/story_screen.gd:145)
+          GDScript backtrace (most recent call first):
+              [0] _inspect (/tmp/shiorally-phase0.cB1BgW/check_runtime.gd:17)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "log_btn" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://scripts/ui/story_screen.gd:145)
+          GDScript backtrace (most recent call first):
+              [0] _inspect (/tmp/shiorally-phase0.cB1BgW/check_runtime.gd:17)
+SCRIPT ERROR: Parse Error: Static function "flat_button()" not found in base "res://scripts/ui/ui_kit.gd".
+          at: GDScript::reload (res://scripts/ui/story_screen.gd:147)
+          GDScript backtrace (most recent call first):
+              [0] _inspect (/tmp/shiorally-phase0.cB1BgW/check_runtime.gd:17)
+SCRIPT ERROR: Parse Error: Static function "flat_button()" not found in base "res://scripts/ui/ui_kit.gd".
+          at: GDScript::reload (res://scripts/ui/story_screen.gd:154)
+          GDScript backtrace (most recent call first):
+              [0] _inspect (/tmp/shiorally-phase0.cB1BgW/check_runtime.gd:17)
+SCRIPT ERROR: Parse Error: Static function "style_button()" not found in base "res://scripts/ui/ui_kit.gd".
+          at: GDScript::reload (res://scripts/ui/story_screen.gd:534)
+          GDScript backtrace (most recent call first):
+              [0] _inspect (/tmp/shiorally-phase0.cB1BgW/check_runtime.gd:17)
+SCRIPT ERROR: Parse Error: Static function "flat_button()" not found in base "res://scripts/ui/ui_kit.gd".
+          at: GDScript::reload (res://scripts/ui/story_screen.gd:575)
+          GDScript backtrace (most recent call first):
+              [0] _inspect (/tmp/shiorally-phase0.cB1BgW/check_runtime.gd:17)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "close" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://scripts/ui/story_screen.gd:575)
+          GDScript backtrace (most recent call first):
+              [0] _inspect (/tmp/shiorally-phase0.cB1BgW/check_runtime.gd:17)
+SCRIPT ERROR: Parse Error: Cannot find member "SKY_DEEP" in base "res://scripts/ui/ui_kit.gd".
+          at: GDScript::reload (res://scripts/ui/story_screen.gd:590)
+          GDScript backtrace (most recent call first):
+              [0] _inspect (/tmp/shiorally-phase0.cB1BgW/check_runtime.gd:17)
+ERROR: Failed to load script "res://scripts/ui/story_screen.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] _inspect (/tmp/shiorally-phase0.cB1BgW/check_runtime.gd:17)
+res://scripts/ui/story_screen.gd can_instantiate=false
+SCRIPT ERROR: Parse Error: Unindent doesn't match the previous indentation level.
+          at: GDScript::reload (res://scripts/sim/competition.gd:29)
+          GDScript backtrace (most recent call first):
+              [0] _inspect (/tmp/shiorally-phase0.cB1BgW/check_runtime.gd:17)
+ERROR: Failed to load script "res://scripts/sim/competition.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] _inspect (/tmp/shiorally-phase0.cB1BgW/check_runtime.gd:17)
+res://scripts/sim/competition.gd can_instantiate=false
+SCRIPT ERROR: Parse Error: Could not resolve script "res://scripts/sim/competition.gd".
+          at: GDScript::reload (res://scripts/flow/flow.gd:7)
+          GDScript backtrace (most recent call first):
+              [0] _inspect (/tmp/shiorally-phase0.cB1BgW/check_runtime.gd:17)
+ERROR: Failed to load script "res://scripts/flow/flow.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] _inspect (/tmp/shiorally-phase0.cB1BgW/check_runtime.gd:17)
+res://scripts/flow/flow.gd can_instantiate=false

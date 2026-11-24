@@ -1,0 +1,225 @@
+reference	status	source_occurrences
+res://assets/audio/daily.ogg	欠落	asset_manifest.gd:5, audio_director.gd:11
+res://assets/audio/intimate.ogg	欠落	asset_manifest.gd:6, audio_director.gd:13
+res://assets/audio/match.ogg	欠落	asset_manifest.gd:7, audio_director.gd:14, verify_exported_pack.gd:23
+res://assets/audio/match_close.ogg	欠落	asset_manifest.gd:8, audio_director.gd:15
+res://assets/audio/practice.ogg	欠落	asset_manifest.gd:9, audio_director.gd:12
+res://assets/audio/se_cancel.ogg	欠落	asset_manifest.gd:10, audio_director.gd:17
+res://assets/audio/se_confirm.ogg	欠落	asset_manifest.gd:11, audio_director.gd:16, verify_exported_pack.gd:24
+res://assets/audio/se_day.ogg	欠落	asset_manifest.gd:12, audio_director.gd:25
+res://assets/audio/se_game.ogg	欠落	asset_manifest.gd:13, audio_director.gd:22
+res://assets/audio/se_hit.ogg	欠落	asset_manifest.gd:14, audio_director.gd:20
+res://assets/audio/se_invalid.ogg	欠落	asset_manifest.gd:15, audio_director.gd:19
+res://assets/audio/se_notify.ogg	欠落	asset_manifest.gd:16, audio_director.gd:18
+res://assets/audio/se_point.ogg	欠落	asset_manifest.gd:17, audio_director.gd:21
+res://assets/audio/se_skill.ogg	欠落	asset_manifest.gd:18, audio_director.gd:24
+res://assets/audio/se_team.ogg	欠落	asset_manifest.gd:19, audio_director.gd:23
+res://assets/audio/title.ogg	欠落	asset_manifest.gd:20, audio_director.gd:10, verify_exported_pack.gd:22
+res://assets/backgrounds/%s.webp	動的	hub_screen.gd:110, hub_screen.gd:688, story_screen.gd:10, ui_kit.gd:373
+res://assets/backgrounds/arena.webp	欠落	asset_manifest.gd:21, verify_exported_pack.gd:19
+res://assets/backgrounds/camp.webp	欠落	asset_manifest.gd:22
+res://assets/backgrounds/camp_night.webp	欠落	asset_manifest.gd:23
+res://assets/backgrounds/classroom.webp	欠落	asset_manifest.gd:24
+res://assets/backgrounds/classroom_evening.webp	欠落	asset_manifest.gd:25
+res://assets/backgrounds/clubroom.webp	欠落	asset_manifest.gd:26
+res://assets/backgrounds/community.webp	欠落	asset_manifest.gd:27
+res://assets/backgrounds/gym_day.webp	欠落	asset_manifest.gd:28, verify_exported_pack.gd:18
+res://assets/backgrounds/gym_evening.webp	欠落	asset_manifest.gd:29
+res://assets/backgrounds/road.webp	欠落	asset_manifest.gd:30
+res://assets/backgrounds/road_sunset.webp	欠落	asset_manifest.gd:31
+res://assets/backgrounds/yunagi_gym.webp	欠落	asset_manifest.gd:32
+res://assets/cg/%s.webp	動的	gallery_screen.gd:99, gallery_screen.gd:125, story_screen.gd:396
+res://assets/cg/cg_akane_d.webp	欠落	asset_manifest.gd:35, check_tex.gd:4
+res://assets/cg/cg_akane_f.webp	欠落	asset_manifest.gd:33
+res://assets/cg/cg_akane_r.webp	配置済み	asset_manifest.gd:34
+res://assets/cg/cg_fuko_d.webp	欠落	asset_manifest.gd:38, check_tex.gd:4
+res://assets/cg/cg_fuko_f.webp	欠落	asset_manifest.gd:36
+res://assets/cg/cg_fuko_r.webp	配置済み	asset_manifest.gd:37
+res://assets/cg/cg_honoka_d.webp	配置済み	asset_manifest.gd:111
+res://assets/cg/cg_honoka_f.webp	配置済み	asset_manifest.gd:112
+res://assets/cg/cg_honoka_r.webp	配置済み	asset_manifest.gd:113
+res://assets/cg/cg_kotoko_d.webp	配置済み	asset_manifest.gd:114
+res://assets/cg/cg_kotoko_f.webp	配置済み	asset_manifest.gd:115
+res://assets/cg/cg_kotoko_r.webp	配置済み	asset_manifest.gd:116
+res://assets/cg/cg_megumi_d.webp	配置済み	asset_manifest.gd:117
+res://assets/cg/cg_megumi_f.webp	配置済み	asset_manifest.gd:118
+res://assets/cg/cg_megumi_r.webp	配置済み	asset_manifest.gd:119
+res://assets/cg/cg_mio_d.webp	配置済み	asset_manifest.gd:120
+res://assets/cg/cg_mio_f.webp	配置済み	asset_manifest.gd:121
+res://assets/cg/cg_mio_r.webp	配置済み	asset_manifest.gd:122
+res://assets/cg/cg_sakura_d.webp	欠落	asset_manifest.gd:41, check_tex.gd:4
+res://assets/cg/cg_sakura_f.webp	欠落	asset_manifest.gd:39, verify_exported_pack.gd:21
+res://assets/cg/cg_sakura_r.webp	配置済み	asset_manifest.gd:40, verify_exported_pack.gd:20
+res://assets/cg/cg_yui_d.webp	配置済み	asset_manifest.gd:44
+res://assets/cg/cg_yui_f.webp	配置済み	asset_manifest.gd:42
+res://assets/cg/cg_yui_r.webp	配置済み	asset_manifest.gd:43
+res://assets/chars/%s_%s_%s.webp	動的	cast.gd:257
+res://assets/chars/%s_%s_normal.webp	動的	cast.gd:261
+res://assets/chars/%s_face.webp	動的	cast.gd:268, ui_kit.gd:290
+res://assets/chars/%s_normal.webp	動的	cast.gd:265
+res://assets/chars/akane_face.webp	欠落	asset_manifest.gd:45
+res://assets/chars/akane_sport_focus.webp	欠落	asset_manifest.gd:46
+res://assets/chars/akane_sport_normal.webp	配置済み	asset_manifest.gd:47
+res://assets/chars/akane_sport_sad.webp	欠落	asset_manifest.gd:48
+res://assets/chars/akane_sport_shy.webp	欠落	asset_manifest.gd:49
+res://assets/chars/akane_sport_smile.webp	欠落	asset_manifest.gd:50, verify_exported_pack.gd:15
+res://assets/chars/akane_sport_worried.webp	欠落	asset_manifest.gd:51
+res://assets/chars/akane_uniform_focus.webp	欠落	asset_manifest.gd:52
+res://assets/chars/akane_uniform_normal.webp	配置済み	asset_manifest.gd:53
+res://assets/chars/akane_uniform_sad.webp	欠落	asset_manifest.gd:54
+res://assets/chars/akane_uniform_shy.webp	欠落	asset_manifest.gd:55
+res://assets/chars/akane_uniform_smile.webp	欠落	asset_manifest.gd:56
+res://assets/chars/akane_uniform_worried.webp	欠落	asset_manifest.gd:57
+res://assets/chars/fuko_face.webp	欠落	asset_manifest.gd:58
+res://assets/chars/fuko_sport_focus.webp	欠落	asset_manifest.gd:59
+res://assets/chars/fuko_sport_normal.webp	欠落	asset_manifest.gd:60
+res://assets/chars/fuko_sport_sad.webp	欠落	asset_manifest.gd:61
+res://assets/chars/fuko_sport_shy.webp	欠落	asset_manifest.gd:62
+res://assets/chars/fuko_sport_smile.webp	欠落	asset_manifest.gd:63
+res://assets/chars/fuko_sport_worried.webp	欠落	asset_manifest.gd:64
+res://assets/chars/fuko_uniform_focus.webp	欠落	asset_manifest.gd:65, verify_exported_pack.gd:16
+res://assets/chars/fuko_uniform_normal.webp	欠落	asset_manifest.gd:66
+res://assets/chars/fuko_uniform_sad.webp	欠落	asset_manifest.gd:67
+res://assets/chars/fuko_uniform_shy.webp	欠落	asset_manifest.gd:68
+res://assets/chars/fuko_uniform_smile.webp	配置済み	asset_manifest.gd:69
+res://assets/chars/fuko_uniform_worried.webp	欠落	asset_manifest.gd:70
+res://assets/chars/honoka_face.webp	欠落	asset_manifest.gd:71, asset_manifest.gd:123
+res://assets/chars/honoka_normal.webp	欠落	asset_manifest.gd:72
+res://assets/chars/honoka_sport_focus.webp	欠落	asset_manifest.gd:124
+res://assets/chars/honoka_sport_normal.webp	配置済み	asset_manifest.gd:125
+res://assets/chars/honoka_sport_sad.webp	欠落	asset_manifest.gd:126
+res://assets/chars/honoka_sport_shy.webp	欠落	asset_manifest.gd:127
+res://assets/chars/honoka_sport_smile.webp	欠落	asset_manifest.gd:128
+res://assets/chars/honoka_sport_worried.webp	欠落	asset_manifest.gd:129
+res://assets/chars/honoka_uniform_focus.webp	欠落	asset_manifest.gd:130
+res://assets/chars/honoka_uniform_normal.webp	配置済み	asset_manifest.gd:131
+res://assets/chars/honoka_uniform_sad.webp	欠落	asset_manifest.gd:132
+res://assets/chars/honoka_uniform_shy.webp	欠落	asset_manifest.gd:133
+res://assets/chars/honoka_uniform_smile.webp	欠落	asset_manifest.gd:134
+res://assets/chars/honoka_uniform_worried.webp	欠落	asset_manifest.gd:135
+res://assets/chars/kotoko_face.webp	欠落	asset_manifest.gd:136
+res://assets/chars/kotoko_sport_focus.webp	欠落	asset_manifest.gd:137
+res://assets/chars/kotoko_sport_normal.webp	配置済み	asset_manifest.gd:138
+res://assets/chars/kotoko_sport_sad.webp	欠落	asset_manifest.gd:139
+res://assets/chars/kotoko_sport_shy.webp	欠落	asset_manifest.gd:140
+res://assets/chars/kotoko_sport_smile.webp	欠落	asset_manifest.gd:141
+res://assets/chars/kotoko_sport_worried.webp	欠落	asset_manifest.gd:142
+res://assets/chars/kotoko_uniform_focus.webp	欠落	asset_manifest.gd:143
+res://assets/chars/kotoko_uniform_normal.webp	配置済み	asset_manifest.gd:144
+res://assets/chars/kotoko_uniform_sad.webp	欠落	asset_manifest.gd:145
+res://assets/chars/kotoko_uniform_shy.webp	欠落	asset_manifest.gd:146
+res://assets/chars/kotoko_uniform_smile.webp	欠落	asset_manifest.gd:147
+res://assets/chars/kotoko_uniform_worried.webp	欠落	asset_manifest.gd:148
+res://assets/chars/makoto_face.webp	欠落	asset_manifest.gd:73
+res://assets/chars/makoto_normal.webp	欠落	asset_manifest.gd:74
+res://assets/chars/megumi_face.webp	欠落	asset_manifest.gd:75, asset_manifest.gd:149
+res://assets/chars/megumi_normal.webp	配置済み	asset_manifest.gd:76
+res://assets/chars/megumi_sport_focus.webp	欠落	asset_manifest.gd:150
+res://assets/chars/megumi_sport_normal.webp	配置済み	asset_manifest.gd:151
+res://assets/chars/megumi_sport_sad.webp	欠落	asset_manifest.gd:152
+res://assets/chars/megumi_sport_shy.webp	欠落	asset_manifest.gd:153
+res://assets/chars/megumi_sport_smile.webp	欠落	asset_manifest.gd:154
+res://assets/chars/megumi_sport_worried.webp	欠落	asset_manifest.gd:155
+res://assets/chars/megumi_uniform_focus.webp	欠落	asset_manifest.gd:156
+res://assets/chars/megumi_uniform_normal.webp	配置済み	asset_manifest.gd:157
+res://assets/chars/megumi_uniform_sad.webp	欠落	asset_manifest.gd:158
+res://assets/chars/megumi_uniform_shy.webp	欠落	asset_manifest.gd:159
+res://assets/chars/megumi_uniform_smile.webp	欠落	asset_manifest.gd:160
+res://assets/chars/megumi_uniform_worried.webp	欠落	asset_manifest.gd:161
+res://assets/chars/mio_face.webp	配置済み	asset_manifest.gd:162
+res://assets/chars/mio_sport_focus.webp	欠落	asset_manifest.gd:163
+res://assets/chars/mio_sport_normal.webp	配置済み	asset_manifest.gd:164
+res://assets/chars/mio_sport_sad.webp	欠落	asset_manifest.gd:165
+res://assets/chars/mio_sport_shy.webp	欠落	asset_manifest.gd:166
+res://assets/chars/mio_sport_smile.webp	欠落	asset_manifest.gd:167
+res://assets/chars/mio_sport_worried.webp	欠落	asset_manifest.gd:168
+res://assets/chars/mio_uniform_focus.webp	欠落	asset_manifest.gd:169
+res://assets/chars/mio_uniform_normal.webp	配置済み	asset_manifest.gd:170
+res://assets/chars/mio_uniform_sad.webp	欠落	asset_manifest.gd:171
+res://assets/chars/mio_uniform_shy.webp	欠落	asset_manifest.gd:172
+res://assets/chars/mio_uniform_smile.webp	欠落	asset_manifest.gd:173
+res://assets/chars/mio_uniform_worried.webp	欠落	asset_manifest.gd:174
+res://assets/chars/sakura_face.webp	配置済み	asset_manifest.gd:77, verify_exported_pack.gd:17, project.godot:24
+res://assets/chars/sakura_sport_focus.webp	配置済み	asset_manifest.gd:78
+res://assets/chars/sakura_sport_normal.webp	配置済み	asset_manifest.gd:79
+res://assets/chars/sakura_sport_sad.webp	欠落	asset_manifest.gd:80
+res://assets/chars/sakura_sport_shy.webp	欠落	asset_manifest.gd:81
+res://assets/chars/sakura_sport_smile.webp	欠落	asset_manifest.gd:82
+res://assets/chars/sakura_sport_worried.webp	欠落	asset_manifest.gd:83
+res://assets/chars/sakura_uniform_focus.webp	欠落	asset_manifest.gd:84
+res://assets/chars/sakura_uniform_normal.webp	配置済み	asset_manifest.gd:85, verify_exported_pack.gd:14
+res://assets/chars/sakura_uniform_sad.webp	欠落	asset_manifest.gd:86
+res://assets/chars/sakura_uniform_shy.webp	欠落	asset_manifest.gd:87
+res://assets/chars/sakura_uniform_smile.webp	配置済み	asset_manifest.gd:88
+res://assets/chars/sakura_uniform_worried.webp	欠落	asset_manifest.gd:89
+res://assets/chars/suzu_face.webp	欠落	asset_manifest.gd:90
+res://assets/chars/suzu_normal.webp	配置済み	asset_manifest.gd:91
+res://assets/chars/tsumugi_face.webp	欠落	asset_manifest.gd:92
+res://assets/chars/tsumugi_normal.webp	欠落	asset_manifest.gd:93
+res://assets/chars/yui_face.webp	配置済み	asset_manifest.gd:94
+res://assets/chars/yui_normal.webp	配置済み	asset_manifest.gd:95
+res://assets/chars/yui_sport_focus.webp	欠落	asset_manifest.gd:96
+res://assets/chars/yui_sport_normal.webp	配置済み	asset_manifest.gd:97
+res://assets/chars/yui_sport_sad.webp	欠落	asset_manifest.gd:98
+res://assets/chars/yui_sport_shy.webp	欠落	asset_manifest.gd:99
+res://assets/chars/yui_sport_smile.webp	欠落	asset_manifest.gd:100
+res://assets/chars/yui_sport_worried.webp	欠落	asset_manifest.gd:101
+res://assets/chars/yui_uniform_focus.webp	欠落	asset_manifest.gd:102
+res://assets/chars/yui_uniform_normal.webp	配置済み	asset_manifest.gd:103
+res://assets/chars/yui_uniform_sad.webp	欠落	asset_manifest.gd:104
+res://assets/chars/yui_uniform_shy.webp	欠落	asset_manifest.gd:105
+res://assets/chars/yui_uniform_smile.webp	欠落	asset_manifest.gd:106
+res://assets/chars/yui_uniform_worried.webp	欠落	asset_manifest.gd:107
+res://assets/fonts/NotoSansJP-VF.subset.woff2	欠落	asset_manifest.gd:108
+res://assets/fonts/ZenMaruGothic-Bold.subset.woff2	欠落	asset_manifest.gd:109
+res://assets/fonts/display.tres	欠落	ui_kit.gd:40, verify_exported_pack.gd:27
+res://assets/fonts/jp_bold.tres	欠落	manus_font_theme.gd:10, roster_screen.gd:30, ui_kit.gd:45, verify_exported_pack.gd:26
+res://assets/fonts/jp_medium.tres	欠落	manus_font_theme.gd:10, ui_kit.gd:50
+res://assets/fonts/jp_regular.tres	欠落	main.gd:26, manus_font_theme.gd:8, verify_exported_pack.gd:25
+res://autoload/audio_director.gd	配置済み	project.godot:34
+res://autoload/game_state.gd	配置済み	project.godot:28
+res://autoload/save_store.gd	配置済み	project.godot:32
+res://autoload/tuning_store.gd	スタブ	project.godot:33
+res://config/cast_full.json	再構築	cast.gd:27
+res://config/relationships_full.json	再構築	cast.gd:38
+res://config/roster.json	再構築	game_state.gd:44, verify_exported_pack.gd:29
+res://config/story.json	欠落	game_state.gd:45, verify_exported_pack.gd:28
+res://config/tuning.json	欠落	verify_exported_pack.gd:30
+res://scenes/main.tscn	再構築	capture_c.gd:17, capture_d.gd:11, capture_d_result.gd:10, capture_e.gd:15, capture_evidence_b.gd:14, capture_f0.gd:15, capture_screens.gd:10, capture_story_b.gd:14, test_c_flow.gd:13, verify_exported_pack.gd:35, project.godot:22
+res://scripts/data/asset_manifest.gd	配置済み	main.gd:7
+res://scripts/data/calendar.gd	配置済み	bot_year.gd:5, capture_e.gd:4, capture_f0.gd:4, debug.gd:3, debug2.gd:3, flow.gd:4, game_state.gd:4, hub_screen.gd:5, main.gd:5, overlay_base.gd:6, test_d.gd:3, test_e.gd:3, test_f0.gd:4
+res://scripts/data/cast.gd	配置済み	bracket_screen.gd:5, capture_d.gd:3, capture_e.gd:3, capture_f0.gd:3, flow.gd:5, game_state.gd:5, hub_screen.gd:6, main.gd:6, match_screen.gd:5, overlay_base.gd:5, result_screen.gd:5, test_f0.gd:5, title_screen.gd:5
+res://scripts/data/chars.gd	スタブ	story_screen.gd:4
+res://scripts/flow/flow.gd	配置済み	bot_year.gd:4, main.gd:61
+res://scripts/flow/story_runner.gd	配置済み	debug2.gd:4, flow.gd:10
+res://scripts/manus/browser_bgm_player.gd	スタブ	audio_director.gd:3
+res://scripts/manus/game_fonts.gd	欠落	manus_font_theme.gd:3
+res://scripts/manus/preview/tuning_adapter.gd	スタブ	project.godot:29
+res://scripts/sim/competition.gd	配置済み	competition.gd:22, competition.gd:81, debug.gd:27, flow.gd:7
+res://scripts/sim/match_sim.gd	配置済み	capture_c.gd:5, competition.gd:5, flow.gd:9, match_screen.gd:7, test_suite.gd:76, tournament.gd:4
+res://scripts/sim/tournament.gd	配置済み	bot_year.gd:6, bracket_screen.gd:6, capture_c.gd:4, competition.gd:4, flow.gd:8, match_screen.gd:6, plan_screen.gd:4, roster_screen.gd:4, test_suite.gd:3
+res://scripts/ui/after_screen.gd	欠落	capture_screens.gd:50
+res://scripts/ui/bracket_screen.gd	配置済み	flow.gd:423, flow.gd:430
+res://scripts/ui/calendar_screen.gd	配置済み	hub_screen.gd:455
+res://scripts/ui/confirm_dialog.gd	配置済み	flow.gd:386, hub_screen.gd:474, hub_screen.gd:614, hub_screen.gd:630, match_screen.gd:711, match_screen.gd:720, match_screen.gd:760, match_screen.gd:786, save_screen.gd:72, save_screen.gd:82, title_screen.gd:189
+res://scripts/ui/gallery_screen.gd	配置済み	capture_d.gd:100, capture_d_result.gd:55, capture_e.gd:74, capture_f0.gd:79, capture_f0.gd:85, print_cgs.gd:4, result_screen.gd:68, title_screen.gd:197
+res://scripts/ui/hub_screen.gd	配置済み	capture_c.gd:59, capture_e.gd:51, capture_e.gd:63, capture_f0.gd:51, capture_f0.gd:58, capture_screens.gd:34, flow.gd:145, test_c_flow.gd:38
+res://scripts/ui/match_screen.gd	配置済み	capture_c.gd:83, capture_screens.gd:70, flow.gd:301, flow.gd:410
+res://scripts/ui/overlay_base.gd	配置済み	calendar_screen.gd:1, gallery_screen.gd:1, plan_screen.gd:1, profile_screen.gd:1, roster_screen.gd:1, save_screen.gd:1, settings_screen.gd:1
+res://scripts/ui/plan_screen.gd	配置済み	bracket_screen.gd:60, hub_screen.gd:454
+res://scripts/ui/profile_screen.gd	配置済み	capture_e.gd:57, capture_f0.gd:65, capture_f0.gd:71, hub_screen.gd:381, hub_screen.gd:422, hub_screen.gd:455
+res://scripts/ui/result_screen.gd	配置済み	capture_d.gd:91, capture_d_result.gd:47, capture_e.gd:95, flow.gd:446
+res://scripts/ui/roster_screen.gd	配置済み	capture_screens.gd:64, hub_screen.gd:454
+res://scripts/ui/save_dialog.gd	欠落	capture_screens.gd:100
+res://scripts/ui/save_screen.gd	配置済み	hub_screen.gd:470, hub_screen.gd:472, title_screen.gd:195
+res://scripts/ui/settings_screen.gd	配置済み	hub_screen.gd:456, title_screen.gd:199
+res://scripts/ui/story_screen.gd	配置済み	capture_d.gd:28, main.gd:168
+res://scripts/ui/summary_screen.gd	欠落	capture_screens.gd:92
+res://scripts/ui/title_screen.gd	配置済み	main.gd:205
+res://scripts/ui/training_screen.gd	欠落	capture_screens.gd:40
+res://scripts/ui/ui_kit.gd	配置済み	bracket_screen.gd:4, confirm_dialog.gd:4, flow.gd:6, hub_screen.gd:4, main.gd:4, match_screen.gd:4, overlay_base.gd:4, result_screen.gd:4, story_screen.gd:5, title_screen.gd:4
+res://test/test_suite.gd	配置済み	test_suite.tscn:3
+res://test/test_suite.tscn	配置済み	verify_exported_pack.gd:33, game-verification.json:6
+res://tools/capture_screens.gd	配置済み	verify_exported_pack.gd:34
+res://tools/verify_exported_pack.gd	配置済み	game-verification.json:12
+res://web/loading.html	配置済み	export_presets.cfg:24

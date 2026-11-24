@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/manus-table-tennis-slg/shiorally/tools/build_story.py", line 85, in <module>
+    main()
+  File "/home/hatch/workspace/manus-table-tennis-slg/shiorally/tools/build_story.py", line 78, in main
+    compile_file(p, events)
+  File "/home/hatch/workspace/manus-table-tennis-slg/shiorally/tools/build_story.py", line 74, in compile_file
+    else: raise ValueError(line)
+          ^^^^^^^^^^^^^^^^^^^^^^
+ValueError: bgm daily

@@ -1,0 +1,31 @@
+missing_path_under_tools	imported_by
+./asset-upload-journal.mjs	artifacts-lib.mjs, local-artifacts.mjs
+./build-snapshot.mjs	artifacts-lib.mjs, save-release.mjs
+./build-toolchain.mjs	artifacts-lib.mjs
+./bundled-fonts.mjs	artifacts-lib.mjs
+./debug-logs.mjs	artifacts-lib.mjs
+./export-asset-inventory.mjs	artifacts-lib.mjs
+./export-cache.mjs	artifacts-lib.mjs
+./export-receipt.mjs	artifacts-lib.mjs
+./game-toolchain.mjs	artifacts-lib.mjs
+./import-settings.mjs	artifacts-lib.mjs
+./loading-screen-contract.mjs	artifacts-lib.mjs
+./model-dependencies.mjs	artifacts-lib.mjs, asset-provenance.mjs
+./multiplayer-config.mjs	artifacts-lib.mjs
+./preview-assets.mjs	artifacts-lib.mjs
+./preview-state.mjs	artifacts-lib.mjs
+./provenance-receipts.mjs	asset-provenance.mjs
+./provenance-share-receipts.mjs	asset-provenance.mjs
+./release-diagnostics.mjs	artifacts-lib.mjs, save-release.mjs
+./release-errors.mjs	save-release.mjs
+./release-limits.mjs	save-release.mjs
+./release-manifest.mjs	artifacts-lib.mjs, save-release.mjs
+./release-profile.mjs	artifacts-lib.mjs
+./scripts/verify-game.mjs	verify.mjs
+./share-metadata.mjs	artifacts-lib.mjs
+./site-install.mjs	artifacts-lib.mjs
+./snapshot-export.mjs	artifacts-lib.mjs
+./snapshot-inputs.mjs	save-release.mjs
+./storage-capacity.mjs	artifacts-lib.mjs
+./template-retention.mjs	artifacts-lib.mjs
+./upload-file.mjs	artifacts-lib.mjs

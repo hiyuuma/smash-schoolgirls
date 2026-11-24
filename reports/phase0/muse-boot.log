@@ -1,0 +1,279 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: missing res://config/story.json
+   at: push_error (core/variant/variant_utility.cpp:1023)
+   GDScript backtrace (most recent call first):
+       [0] _load_json (res://autoload/game_state.gd:51)
+       [1] _ready (res://autoload/game_state.gd:45)
+ERROR: Cannot open file 'res://assets/fonts/jp_regular.tres'.
+   at: load (scene/resources/resource_format_text.cpp:1442)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://scenes/main.gd:26)
+ERROR: Failed loading resource: res://assets/fonts/jp_regular.tres.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://scenes/main.gd:26)
+ERROR: Cannot open file 'res://assets/fonts/jp_bold.tres'.
+   at: load (scene/resources/resource_format_text.cpp:1442)
+   GDScript backtrace (most recent call first):
+       [0] bold_font (res://scripts/ui/ui_kit.gd:45)
+       [1] label (res://scripts/ui/ui_kit.gd:102)
+       [2] rebuild (res://scripts/ui/title_screen.gd:81)
+       [3] _ready (res://scripts/ui/title_screen.gd:25)
+       [4] set_screen (res://scenes/main.gd:134)
+       [5] show_title (res://scenes/main.gd:207)
+       [6] _ready (res://scenes/main.gd:65)
+ERROR: Failed loading resource: res://assets/fonts/jp_bold.tres.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] bold_font (res://scripts/ui/ui_kit.gd:45)
+       [1] label (res://scripts/ui/ui_kit.gd:102)
+       [2] rebuild (res://scripts/ui/title_screen.gd:81)
+       [3] _ready (res://scripts/ui/title_screen.gd:25)
+       [4] set_screen (res://scenes/main.gd:134)
+       [5] show_title (res://scenes/main.gd:207)
+       [6] _ready (res://scenes/main.gd:65)
+ERROR: Required object "rp_font" is null.
+   at: add_theme_font_override (scene/gui/control.cpp:4018)
+   GDScript backtrace (most recent call first):
+       [0] label (res://scripts/ui/ui_kit.gd:102)
+       [1] rebuild (res://scripts/ui/title_screen.gd:81)
+       [2] _ready (res://scripts/ui/title_screen.gd:25)
+       [3] set_screen (res://scenes/main.gd:134)
+       [4] show_title (res://scenes/main.gd:207)
+       [5] _ready (res://scenes/main.gd:65)
+ERROR: Cannot open file 'res://assets/fonts/display.tres'.
+   at: load (scene/resources/resource_format_text.cpp:1442)
+   GDScript backtrace (most recent call first):
+       [0] display_font (res://scripts/ui/ui_kit.gd:40)
+       [1] label (res://scripts/ui/ui_kit.gd:100)
+       [2] title_label (res://scripts/ui/ui_kit.gd:109)
+       [3] rebuild (res://scripts/ui/title_screen.gd:83)
+       [4] _ready (res://scripts/ui/title_screen.gd:25)
+       [5] set_screen (res://scenes/main.gd:134)
+       [6] show_title (res://scenes/main.gd:207)
+       [7] _ready (res://scenes/main.gd:65)
+ERROR: Failed loading resource: res://assets/fonts/display.tres.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] display_font (res://scripts/ui/ui_kit.gd:40)
+       [1] label (res://scripts/ui/ui_kit.gd:100)
+       [2] title_label (res://scripts/ui/ui_kit.gd:109)
+       [3] rebuild (res://scripts/ui/title_screen.gd:83)
+       [4] _ready (res://scripts/ui/title_screen.gd:25)
+       [5] set_screen (res://scenes/main.gd:134)
+       [6] show_title (res://scenes/main.gd:207)
+       [7] _ready (res://scenes/main.gd:65)
+ERROR: Required object "rp_font" is null.
+   at: add_theme_font_override (scene/gui/control.cpp:4018)
+   GDScript backtrace (most recent call first):
+       [0] label (res://scripts/ui/ui_kit.gd:100)
+       [1] title_label (res://scripts/ui/ui_kit.gd:109)
+       [2] rebuild (res://scripts/ui/title_screen.gd:83)
+       [3] _ready (res://scripts/ui/title_screen.gd:25)
+       [4] set_screen (res://scenes/main.gd:134)
+       [5] show_title (res://scenes/main.gd:207)
+       [6] _ready (res://scenes/main.gd:65)
+ERROR: Cannot open file 'res://assets/fonts/display.tres'.
+   at: load (scene/resources/resource_format_text.cpp:1442)
+   GDScript backtrace (most recent call first):
+       [0] display_font (res://scripts/ui/ui_kit.gd:40)
+       [1] label (res://scripts/ui/ui_kit.gd:100)
+       [2] rebuild (res://scripts/ui/title_screen.gd:85)
+       [3] _ready (res://scripts/ui/title_screen.gd:25)
+       [4] set_screen (res://scenes/main.gd:134)
+       [5] show_title (res://scenes/main.gd:207)
+       [6] _ready (res://scenes/main.gd:65)
+ERROR: Failed loading resource: res://assets/fonts/display.tres.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] display_font (res://scripts/ui/ui_kit.gd:40)
+       [1] label (res://scripts/ui/ui_kit.gd:100)
+       [2] rebuild (res://scripts/ui/title_screen.gd:85)
+       [3] _ready (res://scripts/ui/title_screen.gd:25)
+       [4] set_screen (res://scenes/main.gd:134)
+       [5] show_title (res://scenes/main.gd:207)
+       [6] _ready (res://scenes/main.gd:65)
+ERROR: Required object "rp_font" is null.
+   at: add_theme_font_override (scene/gui/control.cpp:4018)
+   GDScript backtrace (most recent call first):
+       [0] label (res://scripts/ui/ui_kit.gd:100)
+       [1] rebuild (res://scripts/ui/title_screen.gd:85)
+       [2] _ready (res://scripts/ui/title_screen.gd:25)
+       [3] set_screen (res://scenes/main.gd:134)
+       [4] show_title (res://scenes/main.gd:207)
+       [5] _ready (res://scenes/main.gd:65)
+ERROR: Cannot open file 'res://assets/fonts/jp_bold.tres'.
+   at: load (scene/resources/resource_format_text.cpp:1442)
+   GDScript backtrace (most recent call first):
+       [0] bold_font (res://scripts/ui/ui_kit.gd:45)
+       [1] button (res://scripts/ui/ui_kit.gd:139)
+       [2] rebuild (res://scripts/ui/title_screen.gd:103)
+       [3] _ready (res://scripts/ui/title_screen.gd:25)
+       [4] set_screen (res://scenes/main.gd:134)
+       [5] show_title (res://scenes/main.gd:207)
+       [6] _ready (res://scenes/main.gd:65)
+ERROR: Failed loading resource: res://assets/fonts/jp_bold.tres.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] bold_font (res://scripts/ui/ui_kit.gd:45)
+       [1] button (res://scripts/ui/ui_kit.gd:139)
+       [2] rebuild (res://scripts/ui/title_screen.gd:103)
+       [3] _ready (res://scripts/ui/title_screen.gd:25)
+       [4] set_screen (res://scenes/main.gd:134)
+       [5] show_title (res://scenes/main.gd:207)
+       [6] _ready (res://scenes/main.gd:65)
+ERROR: Required object "rp_font" is null.
+   at: add_theme_font_override (scene/gui/control.cpp:4018)
+   GDScript backtrace (most recent call first):
+       [0] button (res://scripts/ui/ui_kit.gd:139)
+       [1] rebuild (res://scripts/ui/title_screen.gd:103)
+       [2] _ready (res://scripts/ui/title_screen.gd:25)
+       [3] set_screen (res://scenes/main.gd:134)
+       [4] show_title (res://scenes/main.gd:207)
+       [5] _ready (res://scenes/main.gd:65)
+ERROR: Cannot open file 'res://assets/fonts/jp_medium.tres'.
+   at: load (scene/resources/resource_format_text.cpp:1442)
+   GDScript backtrace (most recent call first):
+       [0] medium_font (res://scripts/ui/ui_kit.gd:50)
+       [1] soft_button (res://scripts/ui/ui_kit.gd:158)
+       [2] rebuild (res://scripts/ui/title_screen.gd:103)
+       [3] _ready (res://scripts/ui/title_screen.gd:25)
+       [4] set_screen (res://scenes/main.gd:134)
+       [5] show_title (res://scenes/main.gd:207)
+       [6] _ready (res://scenes/main.gd:65)
+ERROR: Failed loading resource: res://assets/fonts/jp_medium.tres.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] medium_font (res://scripts/ui/ui_kit.gd:50)
+       [1] soft_button (res://scripts/ui/ui_kit.gd:158)
+       [2] rebuild (res://scripts/ui/title_screen.gd:103)
+       [3] _ready (res://scripts/ui/title_screen.gd:25)
+       [4] set_screen (res://scenes/main.gd:134)
+       [5] show_title (res://scenes/main.gd:207)
+       [6] _ready (res://scenes/main.gd:65)
+ERROR: Required object "rp_font" is null.
+   at: add_theme_font_override (scene/gui/control.cpp:4018)
+   GDScript backtrace (most recent call first):
+       [0] soft_button (res://scripts/ui/ui_kit.gd:158)
+       [1] rebuild (res://scripts/ui/title_screen.gd:103)
+       [2] _ready (res://scripts/ui/title_screen.gd:25)
+       [3] set_screen (res://scenes/main.gd:134)
+       [4] show_title (res://scenes/main.gd:207)
+       [5] _ready (res://scenes/main.gd:65)
+ERROR: Cannot open file 'res://assets/fonts/jp_medium.tres'.
+   at: load (scene/resources/resource_format_text.cpp:1442)
+   GDScript backtrace (most recent call first):
+       [0] medium_font (res://scripts/ui/ui_kit.gd:50)
+       [1] soft_button (res://scripts/ui/ui_kit.gd:158)
+       [2] rebuild (res://scripts/ui/title_screen.gd:103)
+       [3] _ready (res://scripts/ui/title_screen.gd:25)
+       [4] set_screen (res://scenes/main.gd:134)
+       [5] show_title (res://scenes/main.gd:207)
+       [6] _ready (res://scenes/main.gd:65)
+ERROR: Failed loading resource: res://assets/fonts/jp_medium.tres.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] medium_font (res://scripts/ui/ui_kit.gd:50)
+       [1] soft_button (res://scripts/ui/ui_kit.gd:158)
+       [2] rebuild (res://scripts/ui/title_screen.gd:103)
+       [3] _ready (res://scripts/ui/title_screen.gd:25)
+       [4] set_screen (res://scenes/main.gd:134)
+       [5] show_title (res://scenes/main.gd:207)
+       [6] _ready (res://scenes/main.gd:65)
+ERROR: Required object "rp_font" is null.
+   at: add_theme_font_override (scene/gui/control.cpp:4018)
+   GDScript backtrace (most recent call first):
+       [0] soft_button (res://scripts/ui/ui_kit.gd:158)
+       [1] rebuild (res://scripts/ui/title_screen.gd:103)
+       [2] _ready (res://scripts/ui/title_screen.gd:25)
+       [3] set_screen (res://scenes/main.gd:134)
+       [4] show_title (res://scenes/main.gd:207)
+       [5] _ready (res://scenes/main.gd:65)
+ERROR: Cannot open file 'res://assets/fonts/jp_medium.tres'.
+   at: load (scene/resources/resource_format_text.cpp:1442)
+   GDScript backtrace (most recent call first):
+       [0] medium_font (res://scripts/ui/ui_kit.gd:50)
+       [1] soft_button (res://scripts/ui/ui_kit.gd:158)
+       [2] rebuild (res://scripts/ui/title_screen.gd:103)
+       [3] _ready (res://scripts/ui/title_screen.gd:25)
+       [4] set_screen (res://scenes/main.gd:134)
+       [5] show_title (res://scenes/main.gd:207)
+       [6] _ready (res://scenes/main.gd:65)
+ERROR: Failed loading resource: res://assets/fonts/jp_medium.tres.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] medium_font (res://scripts/ui/ui_kit.gd:50)
+       [1] soft_button (res://scripts/ui/ui_kit.gd:158)
+       [2] rebuild (res://scripts/ui/title_screen.gd:103)
+       [3] _ready (res://scripts/ui/title_screen.gd:25)
+       [4] set_screen (res://scenes/main.gd:134)
+       [5] show_title (res://scenes/main.gd:207)
+       [6] _ready (res://scenes/main.gd:65)
+ERROR: Required object "rp_font" is null.
+   at: add_theme_font_override (scene/gui/control.cpp:4018)
+   GDScript backtrace (most recent call first):
+       [0] soft_button (res://scripts/ui/ui_kit.gd:158)
+       [1] rebuild (res://scripts/ui/title_screen.gd:103)
+       [2] _ready (res://scripts/ui/title_screen.gd:25)
+       [3] set_screen (res://scenes/main.gd:134)
+       [4] show_title (res://scenes/main.gd:207)
+       [5] _ready (res://scenes/main.gd:65)
+ERROR: Cannot open file 'res://assets/fonts/jp_medium.tres'.
+   at: load (scene/resources/resource_format_text.cpp:1442)
+   GDScript backtrace (most recent call first):
+       [0] medium_font (res://scripts/ui/ui_kit.gd:50)
+       [1] label (res://scripts/ui/ui_kit.gd:104)
+       [2] rebuild (res://scripts/ui/title_screen.gd:117)
+       [3] _ready (res://scripts/ui/title_screen.gd:25)
+       [4] set_screen (res://scenes/main.gd:134)
+       [5] show_title (res://scenes/main.gd:207)
+       [6] _ready (res://scenes/main.gd:65)
+ERROR: Failed loading resource: res://assets/fonts/jp_medium.tres.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] medium_font (res://scripts/ui/ui_kit.gd:50)
+       [1] label (res://scripts/ui/ui_kit.gd:104)
+       [2] rebuild (res://scripts/ui/title_screen.gd:117)
+       [3] _ready (res://scripts/ui/title_screen.gd:25)
+       [4] set_screen (res://scenes/main.gd:134)
+       [5] show_title (res://scenes/main.gd:207)
+       [6] _ready (res://scenes/main.gd:65)
+ERROR: Required object "rp_font" is null.
+   at: add_theme_font_override (scene/gui/control.cpp:4018)
+   GDScript backtrace (most recent call first):
+       [0] label (res://scripts/ui/ui_kit.gd:104)
+       [1] rebuild (res://scripts/ui/title_screen.gd:117)
+       [2] _ready (res://scripts/ui/title_screen.gd:25)
+       [3] set_screen (res://scenes/main.gd:134)
+       [4] show_title (res://scenes/main.gd:207)
+       [5] _ready (res://scenes/main.gd:65)
+ERROR: Cannot open file 'res://assets/fonts/jp_medium.tres'.
+   at: load (scene/resources/resource_format_text.cpp:1442)
+   GDScript backtrace (most recent call first):
+       [0] medium_font (res://scripts/ui/ui_kit.gd:50)
+       [1] label (res://scripts/ui/ui_kit.gd:104)
+       [2] rebuild (res://scripts/ui/title_screen.gd:137)
+       [3] _ready (res://scripts/ui/title_screen.gd:25)
+       [4] set_screen (res://scenes/main.gd:134)
+       [5] show_title (res://scenes/main.gd:207)
+       [6] _ready (res://scenes/main.gd:65)
+ERROR: Failed loading resource: res://assets/fonts/jp_medium.tres.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] medium_font (res://scripts/ui/ui_kit.gd:50)
+       [1] label (res://scripts/ui/ui_kit.gd:104)
+       [2] rebuild (res://scripts/ui/title_screen.gd:137)
+       [3] _ready (res://scripts/ui/title_screen.gd:25)
+       [4] set_screen (res://scenes/main.gd:134)
+       [5] show_title (res://scenes/main.gd:207)
+       [6] _ready (res://scenes/main.gd:65)
+ERROR: Required object "rp_font" is null.
+   at: add_theme_font_override (scene/gui/control.cpp:4018)
+   GDScript backtrace (most recent call first):
+       [0] label (res://scripts/ui/ui_kit.gd:104)
+       [1] rebuild (res://scripts/ui/title_screen.gd:137)
+       [2] _ready (res://scripts/ui/title_screen.gd:25)
+       [3] set_screen (res://scenes/main.gd:134)
+       [4] show_title (res://scenes/main.gd:207)
+       [5] _ready (res://scenes/main.gd:65)

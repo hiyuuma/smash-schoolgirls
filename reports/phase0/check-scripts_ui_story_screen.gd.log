@@ -1,0 +1,20 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+SCRIPT ERROR: Parse Error: Static function "flat_button()" not found in base "res://scripts/ui/ui_kit.gd".
+          at: GDScript::reload (res://scripts/ui/story_screen.gd:145)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "log_btn" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://scripts/ui/story_screen.gd:145)
+SCRIPT ERROR: Parse Error: Static function "flat_button()" not found in base "res://scripts/ui/ui_kit.gd".
+          at: GDScript::reload (res://scripts/ui/story_screen.gd:147)
+SCRIPT ERROR: Parse Error: Static function "flat_button()" not found in base "res://scripts/ui/ui_kit.gd".
+          at: GDScript::reload (res://scripts/ui/story_screen.gd:154)
+SCRIPT ERROR: Parse Error: Static function "style_button()" not found in base "res://scripts/ui/ui_kit.gd".
+          at: GDScript::reload (res://scripts/ui/story_screen.gd:534)
+SCRIPT ERROR: Parse Error: Static function "flat_button()" not found in base "res://scripts/ui/ui_kit.gd".
+          at: GDScript::reload (res://scripts/ui/story_screen.gd:575)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "close" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://scripts/ui/story_screen.gd:575)
+SCRIPT ERROR: Parse Error: Cannot find member "SKY_DEEP" in base "res://scripts/ui/ui_kit.gd".
+          at: GDScript::reload (res://scripts/ui/story_screen.gd:590)
+ERROR: Failed to load script "res://scripts/ui/story_screen.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)

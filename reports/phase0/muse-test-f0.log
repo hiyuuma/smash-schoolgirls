@@ -1,0 +1,260 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: missing res://config/story.json
+   at: push_error (core/variant/variant_utility.cpp:1023)
+   GDScript backtrace (most recent call first):
+       [0] _load_json (res://autoload/game_state.gd:51)
+       [1] _ready (res://autoload/game_state.gd:45)
+PASS all targets -> 24
+PASS rival targets -> 10
+PASS implemented -> 8
+PASS schools -> 6
+PASS sakura cid -> C05
+PASS id for C02 -> mio
+PASS school of akane -> yunagi
+PASS school label of kuyo -> 花篝
+PASS grade of mio -> 3
+PASS wave of honoka -> 1
+PASS rival akane -> true
+PASS rival mio -> false
+PASS target kuyo -> true
+PASS implemented kuyo -> false
+PASS initial sakura bond -> 15.0
+PASS initial yui trust -> 6.0
+PASS shiokaze targets -> 6
+PASS yunagi targets -> 2
+PASS all shiokaze targets -> 14
+PASS name sakura -> true
+PASS full name sakura -> true
+PASS reading sakura -> true
+PASS profile sakura -> true
+PASS role sakura -> true
+PASS skill sakura -> true
+PASS skill desc sakura -> true
+PASS chat sakura -> true
+PASS name akane -> true
+PASS full name akane -> true
+PASS reading akane -> true
+PASS profile akane -> true
+PASS role akane -> true
+PASS skill akane -> true
+PASS skill desc akane -> true
+PASS chat akane -> true
+PASS name fuko -> true
+PASS full name fuko -> true
+PASS reading fuko -> true
+PASS profile fuko -> true
+PASS role fuko -> true
+PASS skill fuko -> true
+PASS skill desc fuko -> true
+PASS chat fuko -> true
+PASS name yui -> true
+PASS full name yui -> true
+PASS reading yui -> true
+PASS profile yui -> true
+PASS role yui -> true
+PASS skill yui -> true
+PASS skill desc yui -> true
+PASS chat yui -> true
+PASS name mio -> true
+PASS full name mio -> true
+PASS reading mio -> true
+PASS profile mio -> true
+PASS role mio -> true
+PASS skill mio -> true
+PASS skill desc mio -> true
+PASS chat mio -> true
+PASS name megumi -> true
+PASS full name megumi -> true
+PASS reading megumi -> true
+PASS profile megumi -> true
+PASS role megumi -> true
+PASS skill megumi -> true
+PASS skill desc megumi -> true
+PASS chat megumi -> true
+PASS name kotoko -> true
+PASS full name kotoko -> true
+PASS reading kotoko -> true
+PASS profile kotoko -> true
+PASS role kotoko -> true
+PASS skill kotoko -> true
+PASS skill desc kotoko -> true
+PASS chat kotoko -> true
+PASS name honoka -> true
+PASS full name honoka -> true
+PASS reading honoka -> true
+PASS profile honoka -> true
+PASS role honoka -> true
+PASS skill honoka -> true
+PASS skill desc honoka -> true
+PASS chat honoka -> true
+PASS name tsumugi -> true
+PASS full name tsumugi -> true
+PASS reading tsumugi -> true
+PASS profile tsumugi -> true
+PASS role tsumugi -> true
+PASS skill tsumugi -> true
+PASS skill desc tsumugi -> true
+PASS chat tsumugi -> true
+PASS name rio -> true
+PASS full name rio -> true
+PASS reading rio -> true
+PASS profile rio -> true
+PASS role rio -> true
+PASS skill rio -> true
+PASS skill desc rio -> true
+PASS chat rio -> true
+PASS name hiyori -> true
+PASS full name hiyori -> true
+PASS reading hiyori -> true
+PASS profile hiyori -> true
+PASS role hiyori -> true
+PASS skill hiyori -> true
+PASS skill desc hiyori -> true
+PASS chat hiyori -> true
+PASS name chikane -> true
+PASS full name chikane -> true
+PASS reading chikane -> true
+PASS profile chikane -> true
+PASS role chikane -> true
+PASS skill chikane -> true
+PASS skill desc chikane -> true
+PASS chat chikane -> true
+PASS name suzu -> true
+PASS full name suzu -> true
+PASS reading suzu -> true
+PASS profile suzu -> true
+PASS role suzu -> true
+PASS skill suzu -> true
+PASS skill desc suzu -> true
+PASS chat suzu -> true
+PASS name koharu -> true
+PASS full name koharu -> true
+PASS reading koharu -> true
+PASS profile koharu -> true
+PASS role koharu -> true
+PASS skill koharu -> true
+PASS skill desc koharu -> true
+PASS chat koharu -> true
+PASS name hinata -> true
+PASS full name hinata -> true
+PASS reading hinata -> true
+PASS profile hinata -> true
+PASS role hinata -> true
+PASS skill hinata -> true
+PASS skill desc hinata -> true
+PASS chat hinata -> true
+PASS name nagisa -> true
+PASS full name nagisa -> true
+PASS reading nagisa -> true
+PASS profile nagisa -> true
+PASS role nagisa -> true
+PASS skill nagisa -> true
+PASS skill desc nagisa -> true
+PASS chat nagisa -> true
+PASS name kuyo -> true
+PASS full name kuyo -> true
+PASS reading kuyo -> true
+PASS profile kuyo -> true
+PASS role kuyo -> true
+PASS skill kuyo -> true
+PASS skill desc kuyo -> true
+PASS chat kuyo -> true
+PASS name mahiru -> true
+PASS full name mahiru -> true
+PASS reading mahiru -> true
+PASS profile mahiru -> true
+PASS role mahiru -> true
+PASS skill mahiru -> true
+PASS skill desc mahiru -> true
+PASS chat mahiru -> true
+PASS name iori -> true
+PASS full name iori -> true
+PASS reading iori -> true
+PASS profile iori -> true
+PASS role iori -> true
+PASS skill iori -> true
+PASS skill desc iori -> true
+PASS chat iori -> true
+PASS name mei -> true
+PASS full name mei -> true
+PASS reading mei -> true
+PASS profile mei -> true
+PASS role mei -> true
+PASS skill mei -> true
+PASS skill desc mei -> true
+PASS chat mei -> true
+PASS name yuzuha -> true
+PASS full name yuzuha -> true
+PASS reading yuzuha -> true
+PASS profile yuzuha -> true
+PASS role yuzuha -> true
+PASS skill yuzuha -> true
+PASS skill desc yuzuha -> true
+PASS chat yuzuha -> true
+PASS name naho -> true
+PASS full name naho -> true
+PASS reading naho -> true
+PASS profile naho -> true
+PASS role naho -> true
+PASS skill naho -> true
+PASS skill desc naho -> true
+PASS chat naho -> true
+PASS name aoi -> true
+PASS full name aoi -> true
+PASS reading aoi -> true
+PASS profile aoi -> true
+PASS role aoi -> true
+PASS skill aoi -> true
+PASS skill desc aoi -> true
+PASS chat aoi -> true
+PASS name renka -> true
+PASS full name renka -> true
+PASS reading renka -> true
+PASS profile renka -> true
+PASS role renka -> true
+PASS skill renka -> true
+PASS skill desc renka -> true
+PASS chat renka -> true
+PASS support makoto -> 真琴
+PASS new heroines -> 8
+PASS new rivals -> 10
+PASS new sakura bond -> 15.0
+PASS new sakura trust -> 8.0
+PASS new yui bond -> 4.0
+PASS new yui trust -> 6.0
+PASS new akane rival -> true
+PASS new kuyo rival -> true
+PASS save v2 -> 2
+PASS roundtrip heroines -> 8
+PASS roundtrip rivals -> 10
+PASS roundtrip bond -> 15.0
+PASS migration adds yui -> true
+PASS migration yui bond -> 4.0
+PASS migration adds mio -> true
+PASS migration mio bond -> 10.0
+PASS migration preserves sakura -> 30.0
+PASS migration preserves akane -> 12.0
+PASS migration preserves fuko trust -> 24.0
+PASS migration adds rivals -> 10
+PASS migration preserves rival -> 1.5
+PASS migration adds kuyo -> true
+PASS migration route -> sakura_r
+PASS migration v2 on save -> 2
+PASS akane before start -> 
+PASS mio before start -> 
+PASS akane c1 -> akane_c1
+PASS mio c1 -> mio_c1
+PASS rival weekday unavailable -> false
+PASS home weekday available -> true
+PASS rival met by joint -> true
+PASS home met by prologue -> true
+PASS rival not met without com_02 -> false
+PASS home not met without com_01 -> false
+PASS rival met after com_02 -> true
+PASS home met after com_01 -> true
+PASS sakura relationships -> true
+PASS kuyo relationships -> true
+PASS relationship fields -> true
+PASS 53 relationships loaded -> true
+F0 TEST OK

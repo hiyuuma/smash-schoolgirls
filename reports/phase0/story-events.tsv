@@ -1,0 +1,235 @@
+event_id	status	source
+akane_c1	原稿あり	data_src/story_akane.txt:1
+akane_c2	原稿あり	data_src/story_akane.txt:57
+akane_c3	原稿あり	data_src/story_akane.txt:112
+akane_c4	原稿あり	data_src/story_akane.txt:170
+akane_s1	原稿あり	data_src/story_akane.txt:225
+akane_s2	原稿あり	data_src/story_akane.txt:283
+akane_c5	原稿あり	data_src/story_akane.txt:345
+akane_c6	原稿あり	data_src/story_akane.txt:437
+akane_r1	原稿あり	data_src/story_akane.txt:495
+akane_r2	原稿あり	data_src/story_akane.txt:548
+akane_r3	原稿あり	data_src/story_akane.txt:603
+akane_r4	原稿あり	data_src/story_akane.txt:689
+akane_f1	原稿あり	data_src/story_akane.txt:760
+akane_f2	原稿あり	data_src/story_akane.txt:821
+akane_f3	原稿あり	data_src/story_akane.txt:879
+akane_f4	原稿あり	data_src/story_akane.txt:944
+akane_revise	原稿あり	data_src/story_akane.txt:1013
+akane_end_r	原稿あり	data_src/story_akane.txt:1060
+akane_end_f	原稿あり	data_src/story_akane.txt:1139
+akane_end_open	原稿あり	data_src/story_akane.txt:1215
+akane_msg1	原稿あり	data_src/story_akane.txt:1273
+akane_msg2	原稿あり	data_src/story_akane.txt:1295
+akane_msg3	原稿あり	data_src/story_akane.txt:1317
+akane_msg4	原稿あり	data_src/story_akane.txt:1339
+akane_msg5	原稿あり	data_src/story_akane.txt:1361
+akane_msg6	原稿あり	data_src/story_akane.txt:1383
+akane_d1	原稿あり	data_src/story_akane.txt:1405
+akane_end_true	原稿あり	data_src/story_akane.txt:1486
+fuko_c1	原稿あり	data_src/story_fuko.txt:1
+fuko_c2	原稿あり	data_src/story_fuko.txt:56
+fuko_c3	原稿あり	data_src/story_fuko.txt:110
+fuko_c4	原稿あり	data_src/story_fuko.txt:165
+fuko_s1	原稿あり	data_src/story_fuko.txt:219
+fuko_s2	原稿あり	data_src/story_fuko.txt:273
+fuko_c5	原稿あり	data_src/story_fuko.txt:328
+fuko_c6	原稿あり	data_src/story_fuko.txt:404
+fuko_r1	原稿あり	data_src/story_fuko.txt:458
+fuko_r2	原稿あり	data_src/story_fuko.txt:513
+fuko_r3	原稿あり	data_src/story_fuko.txt:567
+fuko_r4	原稿あり	data_src/story_fuko.txt:658
+fuko_revise	原稿あり	data_src/story_fuko.txt:728
+fuko_f1	原稿あり	data_src/story_fuko.txt:776
+fuko_f2	原稿あり	data_src/story_fuko.txt:836
+fuko_f3	原稿あり	data_src/story_fuko.txt:895
+fuko_f4	原稿あり	data_src/story_fuko.txt:958
+fuko_end_r	原稿あり	data_src/story_fuko.txt:1031
+fuko_end_f	原稿あり	data_src/story_fuko.txt:1106
+fuko_end_open	原稿あり	data_src/story_fuko.txt:1182
+fuko_msg1	原稿あり	data_src/story_fuko.txt:1235
+fuko_msg2	原稿あり	data_src/story_fuko.txt:1258
+fuko_msg3	原稿あり	data_src/story_fuko.txt:1281
+fuko_msg4	原稿あり	data_src/story_fuko.txt:1304
+fuko_msg5	原稿あり	data_src/story_fuko.txt:1327
+fuko_msg6	原稿あり	data_src/story_fuko.txt:1350
+fuko_d1	原稿あり	data_src/story_fuko.txt:1373
+fuko_end_true	原稿あり	data_src/story_fuko.txt:1451
+sakura_c1	原稿あり	data_src/story_sakura.txt:1
+sakura_c2	原稿あり	data_src/story_sakura.txt:66
+sakura_c3	原稿あり	data_src/story_sakura.txt:129
+sakura_c4	原稿あり	data_src/story_sakura.txt:198
+sakura_s1	原稿あり	data_src/story_sakura.txt:256
+sakura_s2	原稿あり	data_src/story_sakura.txt:318
+sakura_c5	原稿あり	data_src/story_sakura.txt:383
+sakura_c6	原稿あり	data_src/story_sakura.txt:484
+sakura_r1	原稿あり	data_src/story_sakura.txt:545
+sakura_r2	原稿あり	data_src/story_sakura.txt:604
+sakura_r3	原稿あり	data_src/story_sakura.txt:665
+sakura_r4	原稿あり	data_src/story_sakura.txt:760
+sakura_f1	原稿あり	data_src/story_sakura.txt:832
+sakura_f2	原稿あり	data_src/story_sakura.txt:895
+sakura_f3	原稿あり	data_src/story_sakura.txt:959
+sakura_f4	原稿あり	data_src/story_sakura.txt:1036
+sakura_revise	原稿あり	data_src/story_sakura.txt:1107
+sakura_end_r	原稿あり	data_src/story_sakura.txt:1155
+sakura_end_f	原稿あり	data_src/story_sakura.txt:1263
+sakura_end_open	原稿あり	data_src/story_sakura.txt:1330
+sakura_msg1	原稿あり	data_src/story_sakura.txt:1379
+sakura_msg2	原稿あり	data_src/story_sakura.txt:1401
+sakura_msg3	原稿あり	data_src/story_sakura.txt:1423
+sakura_msg4	原稿あり	data_src/story_sakura.txt:1445
+sakura_msg5	原稿あり	data_src/story_sakura.txt:1467
+sakura_msg6	原稿あり	data_src/story_sakura.txt:1489
+sakura_d1	原稿あり	data_src/story_sakura.txt:1511
+sakura_end_true	原稿あり	data_src/story_sakura.txt:1603
+yui_c1	原稿あり	data_src/story_yui_common.txt:4
+yui_c2	原稿あり	data_src/story_yui_common.txt:79
+yui_c3	原稿あり	data_src/story_yui_common.txt:147
+yui_c4	原稿あり	data_src/story_yui_common.txt:226
+yui_s1	原稿あり	data_src/story_yui_common.txt:296
+yui_s2	原稿あり	data_src/story_yui_common.txt:363
+yui_c5	原稿あり	data_src/story_yui_common.txt:441
+yui_c6	原稿あり	data_src/story_yui_common.txt:510
+yui_msg1	原稿あり	data_src/story_yui_common.txt:600
+yui_msg2	原稿あり	data_src/story_yui_common.txt:628
+yui_msg3	原稿あり	data_src/story_yui_common.txt:655
+yui_msg4	原稿あり	data_src/story_yui_common.txt:682
+yui_msg5	原稿あり	data_src/story_yui_common.txt:710
+yui_msg6	原稿あり	data_src/story_yui_common.txt:736
+yui_f1	原稿あり	data_src/story_yui_friendship.txt:4
+yui_f2	原稿あり	data_src/story_yui_friendship.txt:96
+yui_f3	原稿あり	data_src/story_yui_friendship.txt:187
+yui_f4	原稿あり	data_src/story_yui_friendship.txt:274
+yui_end_f	原稿あり	data_src/story_yui_friendship.txt:355
+mio_c1	原稿欠落	tools/gen_wave1.py / F 計画
+mio_c2	原稿欠落	tools/gen_wave1.py / F 計画
+mio_c3	原稿欠落	tools/gen_wave1.py / F 計画
+mio_c4	原稿欠落	tools/gen_wave1.py / F 計画
+mio_s1	原稿欠落	tools/gen_wave1.py / F 計画
+mio_s2	原稿欠落	tools/gen_wave1.py / F 計画
+mio_c5	原稿欠落	tools/gen_wave1.py / F 計画
+mio_c6	原稿欠落	tools/gen_wave1.py / F 計画
+mio_msg1	原稿欠落	tools/gen_wave1.py / F 計画
+mio_msg2	原稿欠落	tools/gen_wave1.py / F 計画
+mio_msg3	原稿欠落	tools/gen_wave1.py / F 計画
+mio_msg4	原稿欠落	tools/gen_wave1.py / F 計画
+mio_msg5	原稿欠落	tools/gen_wave1.py / F 計画
+mio_msg6	原稿欠落	tools/gen_wave1.py / F 計画
+mio_r1	原稿欠落	tools/gen_wave1.py / F 計画
+mio_r2	原稿欠落	tools/gen_wave1.py / F 計画
+mio_r3	原稿欠落	tools/gen_wave1.py / F 計画
+mio_r4	原稿欠落	tools/gen_wave1.py / F 計画
+mio_f1	原稿欠落	tools/gen_wave1.py / F 計画
+mio_f2	原稿欠落	tools/gen_wave1.py / F 計画
+mio_f3	原稿欠落	tools/gen_wave1.py / F 計画
+mio_f4	原稿欠落	tools/gen_wave1.py / F 計画
+mio_revise	原稿欠落	tools/gen_wave1.py / F 計画
+mio_d1	原稿欠落	tools/gen_wave1.py / F 計画
+mio_end_r	原稿欠落	tools/gen_wave1.py / F 計画
+mio_end_f	原稿欠落	tools/gen_wave1.py / F 計画
+mio_end_open	原稿欠落	tools/gen_wave1.py / F 計画
+mio_end_true	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_c1	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_c2	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_c3	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_c4	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_s1	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_s2	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_c5	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_c6	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_msg1	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_msg2	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_msg3	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_msg4	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_msg5	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_msg6	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_r1	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_r2	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_r3	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_r4	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_f1	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_f2	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_f3	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_f4	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_revise	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_d1	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_end_r	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_end_f	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_end_open	原稿欠落	tools/gen_wave1.py / F 計画
+megumi_end_true	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_c1	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_c2	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_c3	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_c4	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_s1	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_s2	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_c5	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_c6	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_msg1	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_msg2	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_msg3	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_msg4	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_msg5	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_msg6	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_r1	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_r2	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_r3	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_r4	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_f1	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_f2	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_f3	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_f4	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_revise	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_d1	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_end_r	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_end_f	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_end_open	原稿欠落	tools/gen_wave1.py / F 計画
+kotoko_end_true	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_c1	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_c2	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_c3	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_c4	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_s1	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_s2	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_c5	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_c6	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_msg1	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_msg2	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_msg3	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_msg4	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_msg5	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_msg6	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_r1	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_r2	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_r3	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_r4	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_f1	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_f2	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_f3	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_f4	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_revise	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_d1	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_end_r	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_end_f	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_end_open	原稿欠落	tools/gen_wave1.py / F 計画
+honoka_end_true	原稿欠落	tools/gen_wave1.py / F 計画
+yui_r1	原稿欠落	PLAN_E.md / tools/test_e.gd
+yui_r2	原稿欠落	PLAN_E.md / tools/test_e.gd
+yui_r3	原稿欠落	PLAN_E.md / tools/test_e.gd
+yui_r4	原稿欠落	PLAN_E.md / tools/test_e.gd
+yui_revise	原稿欠落	PLAN_E.md / tools/test_e.gd
+yui_d1	原稿欠落	PLAN_E.md / tools/test_e.gd
+yui_end_r	原稿欠落	PLAN_E.md / tools/test_e.gd
+yui_end_open	原稿欠落	PLAN_E.md / tools/test_e.gd
+yui_end_true	原稿欠落	PLAN_E.md / tools/test_e.gd
+com_01	原稿欠落	scripts/data/calendar.gd:19-20
+com_02	原稿欠落	scripts/data/calendar.gd:19-20
+com_03	原稿欠落	scripts/data/calendar.gd:19-20
+com_04	原稿欠落	scripts/data/calendar.gd:19-20
+com_05	原稿欠落	scripts/data/calendar.gd:19-20
+com_06	原稿欠落	scripts/data/calendar.gd:19-20
+com_07	原稿欠落	scripts/data/calendar.gd:19-20
+com_08	原稿欠落	scripts/data/calendar.gd:19-20
+com_09	原稿欠落	scripts/data/calendar.gd:19-20
+end_normal	原稿欠落	autoload/game_state.gd:532
