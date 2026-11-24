@@ -1,6 +1,3 @@
-# 雨宮結衣 友情ルート（yui_f1〜f4 / yui_end_f）
-# 対等な研究仲間。恋愛ではなく、部の外の友人として続く約束。
-
 @event yui_f1
 if flag revision_accepted goto REV
 title: 7月上旬　観察のあとで

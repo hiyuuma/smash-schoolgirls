@@ -76,7 +76,7 @@ def _stub_openai():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--wave", type=int, required=True, choices=[1, 2, 3])
+    ap.add_argument("--wave", type=int, required=True, choices=[0, 1, 2, 3])
     ap.add_argument("--char")
     ap.add_argument("--event")
     ap.add_argument("--all", action="store_true")
@@ -85,7 +85,25 @@ def main():
     _stub_openai()
     import gen_wave1 as base
     base.client = VertexClient()
-    if args.wave == 2:
+    if args.wave == 0:
+        import yui_data
+        base.WAVE_TAG = "yui"
+        base.CHARACTERS.update(yui_data.CHARACTERS)
+        base.OUTLINES.update(yui_data.OUTLINES)
+        # E工程の既存19本はE当時の検証を通した正本。wave1の検証規則（msgにchoice不可等）
+        # とは流儀が違うため、既存スロットだけ検証を素通しし、新規9本は通常検証する。
+        _preexisting = {"c1", "c2", "c3", "c4", "c5", "c6", "s1", "s2",
+                        "msg1", "msg2", "msg3", "msg4", "msg5", "msg6",
+                        "f1", "f2", "f3", "f4", "end_f"}
+        _orig_validate = base.validate_event
+
+        def _validate(text, char_id, slot):
+            if char_id == "yui" and slot in _preexisting:
+                return True, ""
+            return _orig_validate(text, char_id, slot)
+
+        base.validate_event = _validate
+    elif args.wave == 2:
         import wave2_data
         base.WAVE_TAG = "wave2"
         base.CHARACTERS.update(wave2_data.CHARACTERS)

@@ -1,6 +1,3 @@
-# 雨宮結衣 共通ルート（4月〜12月）
-# yui_c1〜c6 / yui_s1〜s2 / yui_msg1〜msg6
-
 @event yui_c1
 title: 4月下旬　休日のノート
 bgm daily
