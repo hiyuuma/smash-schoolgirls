@@ -103,7 +103,19 @@ def main():
             return _orig_validate(text, char_id, slot)
 
         base.validate_event = _validate
-    elif args.wave == 2:
+    if args.wave in (2, 3):
+        # 第2波以降は選択肢に bond 効果が無いイベントが検証を通ってしまった実績があるため、
+        # choice 必須スロットでは bond <char> の効果行を必須にする。
+        _orig_validate2 = base.validate_event
+
+        def _validate2(text, char_id, slot):
+            ok, report = _orig_validate2(text, char_id, slot)
+            if ok and slot in base.CHOICE_SLOTS and f"bond {char_id}" not in text:
+                return False, f"missing bond effect for {char_id} in choice options"
+            return ok, report
+
+        base.validate_event = _validate2
+    if args.wave == 2:
         import wave2_data
         base.WAVE_TAG = "wave2"
         base.CHARACTERS.update(wave2_data.CHARACTERS)
