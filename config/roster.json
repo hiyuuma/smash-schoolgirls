@@ -461,6 +461,5991 @@
         "focus": 80,
         "calm": 66
       }
+    },
+    "p00_0": {
+      "name": "篠凪 未絃",
+      "short": "篠凪",
+      "grade": 3,
+      "hand": "L",
+      "style": "block",
+      "attrs": {
+        "serve": 61,
+        "receive": 76,
+        "drive": 52,
+        "block": 90,
+        "cut": 46,
+        "finish": 51,
+        "footwork": 65,
+        "stamina": 73,
+        "tactics": 70,
+        "adapt": 78,
+        "focus": 76,
+        "calm": 77
+      }
+    },
+    "p00_1": {
+      "name": "深織 未絃",
+      "short": "深織",
+      "grade": 3,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 69,
+        "receive": 71,
+        "drive": 74,
+        "block": 74,
+        "cut": 25,
+        "finish": 76,
+        "footwork": 76,
+        "stamina": 67,
+        "tactics": 66,
+        "adapt": 62,
+        "focus": 69,
+        "calm": 58
+      }
+    },
+    "p00_2": {
+      "name": "澄枝 未絃",
+      "short": "澄枝",
+      "grade": 2,
+      "hand": "L",
+      "style": "counter",
+      "attrs": {
+        "serve": 67,
+        "receive": 69,
+        "drive": 64,
+        "block": 77,
+        "cut": 19,
+        "finish": 71,
+        "footwork": 71,
+        "stamina": 60,
+        "tactics": 73,
+        "adapt": 69,
+        "focus": 66,
+        "calm": 58
+      }
+    },
+    "p00_3": {
+      "name": "弦森 未絃",
+      "short": "弦森",
+      "grade": 2,
+      "hand": "R",
+      "style": "pen_attack",
+      "attrs": {
+        "serve": 73,
+        "receive": 59,
+        "drive": 77,
+        "block": 53,
+        "cut": 19,
+        "finish": 76,
+        "footwork": 71,
+        "stamina": 58,
+        "tactics": 63,
+        "adapt": 78,
+        "focus": 63,
+        "calm": 53
+      }
+    },
+    "p00_4": {
+      "name": "碧津 未絃",
+      "short": "碧津",
+      "grade": 1,
+      "hand": "R",
+      "style": "spin_drive",
+      "attrs": {
+        "serve": 64,
+        "receive": 58,
+        "drive": 71,
+        "block": 52,
+        "cut": 28,
+        "finish": 56,
+        "footwork": 54,
+        "stamina": 65,
+        "tactics": 72,
+        "adapt": 57,
+        "focus": 68,
+        "calm": 63
+      }
+    },
+    "p01_0": {
+      "name": "灯江 未絃",
+      "short": "灯江",
+      "grade": 2,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 67,
+        "receive": 72,
+        "drive": 71,
+        "block": 69,
+        "cut": 53,
+        "finish": 72,
+        "footwork": 70,
+        "stamina": 67,
+        "tactics": 74,
+        "adapt": 67,
+        "focus": 69,
+        "calm": 71
+      }
+    },
+    "p01_1": {
+      "name": "雲苑 未絃",
+      "short": "雲苑",
+      "grade": 2,
+      "hand": "L",
+      "style": "allround",
+      "attrs": {
+        "serve": 72,
+        "receive": 64,
+        "drive": 72,
+        "block": 63,
+        "cut": 33,
+        "finish": 64,
+        "footwork": 77,
+        "stamina": 65,
+        "tactics": 57,
+        "adapt": 81,
+        "focus": 68,
+        "calm": 61
+      }
+    },
+    "p01_2": {
+      "name": "夕澤 未絃",
+      "short": "夕澤",
+      "grade": 2,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 62,
+        "receive": 67,
+        "drive": 64,
+        "block": 76,
+        "cut": 23,
+        "finish": 67,
+        "footwork": 70,
+        "stamina": 60,
+        "tactics": 74,
+        "adapt": 72,
+        "focus": 68,
+        "calm": 57
+      }
+    },
+    "p01_3": {
+      "name": "水綴 未絃",
+      "short": "水綴",
+      "grade": 2,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 65,
+        "receive": 63,
+        "drive": 73,
+        "block": 70,
+        "cut": 16,
+        "finish": 74,
+        "footwork": 73,
+        "stamina": 57,
+        "tactics": 66,
+        "adapt": 63,
+        "focus": 66,
+        "calm": 51
+      }
+    },
+    "p01_4": {
+      "name": "薄羽 未絃",
+      "short": "薄羽",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 69,
+        "receive": 65,
+        "drive": 64,
+        "block": 60,
+        "cut": 21,
+        "finish": 72,
+        "footwork": 71,
+        "stamina": 59,
+        "tactics": 56,
+        "adapt": 62,
+        "focus": 68,
+        "calm": 49
+      }
+    },
+    "p02_0": {
+      "name": "桐汀 未絃",
+      "short": "桐汀",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 68,
+        "receive": 66,
+        "drive": 74,
+        "block": 60,
+        "cut": 22,
+        "finish": 74,
+        "footwork": 72,
+        "stamina": 70,
+        "tactics": 64,
+        "adapt": 64,
+        "focus": 72,
+        "calm": 58
+      }
+    },
+    "p02_1": {
+      "name": "波守 未絃",
+      "short": "波守",
+      "grade": 2,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 64,
+        "receive": 61,
+        "drive": 71,
+        "block": 61,
+        "cut": 21,
+        "finish": 70,
+        "footwork": 63,
+        "stamina": 65,
+        "tactics": 67,
+        "adapt": 59,
+        "focus": 68,
+        "calm": 58
+      }
+    },
+    "p02_2": {
+      "name": "柚砥 未絃",
+      "short": "柚砥",
+      "grade": 3,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 64,
+        "receive": 57,
+        "drive": 72,
+        "block": 59,
+        "cut": 18,
+        "finish": 70,
+        "footwork": 65,
+        "stamina": 66,
+        "tactics": 65,
+        "adapt": 58,
+        "focus": 64,
+        "calm": 57
+      }
+    },
+    "p02_3": {
+      "name": "香弦 未絃",
+      "short": "香弦",
+      "grade": 2,
+      "hand": "R",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 62,
+        "receive": 62,
+        "drive": 64,
+        "block": 64,
+        "cut": 21,
+        "finish": 73,
+        "footwork": 72,
+        "stamina": 56,
+        "tactics": 55,
+        "adapt": 59,
+        "focus": 63,
+        "calm": 48
+      }
+    },
+    "p02_4": {
+      "name": "雨梛 未絃",
+      "short": "雨梛",
+      "grade": 1,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 63,
+        "receive": 57,
+        "drive": 69,
+        "block": 63,
+        "cut": 15,
+        "finish": 67,
+        "footwork": 67,
+        "stamina": 52,
+        "tactics": 62,
+        "adapt": 54,
+        "focus": 62,
+        "calm": 43
+      }
+    },
+    "p03_0": {
+      "name": "立霞 未絃",
+      "short": "立霞",
+      "grade": 1,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 65,
+        "receive": 66,
+        "drive": 65,
+        "block": 77,
+        "cut": 20,
+        "finish": 68,
+        "footwork": 75,
+        "stamina": 62,
+        "tactics": 75,
+        "adapt": 68,
+        "focus": 69,
+        "calm": 57
+      }
+    },
+    "p03_1": {
+      "name": "青梢 未絃",
+      "short": "青梢",
+      "grade": 2,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 68,
+        "receive": 60,
+        "drive": 72,
+        "block": 60,
+        "cut": 20,
+        "finish": 68,
+        "footwork": 76,
+        "stamina": 64,
+        "tactics": 64,
+        "adapt": 62,
+        "focus": 70,
+        "calm": 58
+      }
+    },
+    "p03_2": {
+      "name": "朝織 未絃",
+      "short": "朝織",
+      "grade": 3,
+      "hand": "R",
+      "style": "pen_attack",
+      "attrs": {
+        "serve": 67,
+        "receive": 58,
+        "drive": 74,
+        "block": 48,
+        "cut": 16,
+        "finish": 72,
+        "footwork": 65,
+        "stamina": 60,
+        "tactics": 60,
+        "adapt": 71,
+        "focus": 64,
+        "calm": 52
+      }
+    },
+    "p03_3": {
+      "name": "宵木 未絃",
+      "short": "宵木",
+      "grade": 3,
+      "hand": "R",
+      "style": "chop",
+      "attrs": {
+        "serve": 47,
+        "receive": 68,
+        "drive": 36,
+        "block": 60,
+        "cut": 72,
+        "finish": 38,
+        "footwork": 50,
+        "stamina": 67,
+        "tactics": 64,
+        "adapt": 60,
+        "focus": 69,
+        "calm": 73
+      }
+    },
+    "p03_4": {
+      "name": "冬篭 未絃",
+      "short": "冬篭",
+      "grade": 2,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 56,
+        "receive": 62,
+        "drive": 53,
+        "block": 65,
+        "cut": 13,
+        "finish": 59,
+        "footwork": 63,
+        "stamina": 53,
+        "tactics": 68,
+        "adapt": 60,
+        "focus": 61,
+        "calm": 51
+      }
+    },
+    "p04_0": {
+      "name": "雪葛 未絃",
+      "short": "雪葛",
+      "grade": 2,
+      "hand": "L",
+      "style": "chop",
+      "attrs": {
+        "serve": 50,
+        "receive": 70,
+        "drive": 43,
+        "block": 60,
+        "cut": 74,
+        "finish": 48,
+        "footwork": 56,
+        "stamina": 67,
+        "tactics": 65,
+        "adapt": 62,
+        "focus": 72,
+        "calm": 71
+      }
+    },
+    "p04_1": {
+      "name": "芹羽 未絃",
+      "short": "芹羽",
+      "grade": 3,
+      "hand": "R",
+      "style": "mid_drive",
+      "attrs": {
+        "serve": 49,
+        "receive": 42,
+        "drive": 62,
+        "block": 46,
+        "cut": 25,
+        "finish": 68,
+        "footwork": 87,
+        "stamina": 86,
+        "tactics": 46,
+        "adapt": 49,
+        "focus": 71,
+        "calm": 67
+      }
+    },
+    "p04_2": {
+      "name": "杜泉 未絃",
+      "short": "杜泉",
+      "grade": 2,
+      "hand": "R",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 64,
+        "receive": 59,
+        "drive": 61,
+        "block": 63,
+        "cut": 5,
+        "finish": 69,
+        "footwork": 68,
+        "stamina": 58,
+        "tactics": 64,
+        "adapt": 63,
+        "focus": 62,
+        "calm": 47
+      }
+    },
+    "p04_3": {
+      "name": "湖坂 未絃",
+      "short": "湖坂",
+      "grade": 3,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 59,
+        "receive": 55,
+        "drive": 60,
+        "block": 55,
+        "cut": 27,
+        "finish": 56,
+        "footwork": 63,
+        "stamina": 59,
+        "tactics": 47,
+        "adapt": 71,
+        "focus": 57,
+        "calm": 51
+      }
+    },
+    "p04_4": {
+      "name": "枝澪 未絃",
+      "short": "枝澪",
+      "grade": 3,
+      "hand": "R",
+      "style": "chop",
+      "attrs": {
+        "serve": 37,
+        "receive": 61,
+        "drive": 35,
+        "block": 57,
+        "cut": 65,
+        "finish": 36,
+        "footwork": 45,
+        "stamina": 60,
+        "tactics": 54,
+        "adapt": 56,
+        "focus": 62,
+        "calm": 67
+      }
+    },
+    "p05_0": {
+      "name": "汐間 未絃",
+      "short": "汐間",
+      "grade": 1,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 68,
+        "receive": 64,
+        "drive": 71,
+        "block": 64,
+        "cut": 26,
+        "finish": 74,
+        "footwork": 71,
+        "stamina": 65,
+        "tactics": 65,
+        "adapt": 59,
+        "focus": 69,
+        "calm": 59
+      }
+    },
+    "p05_1": {
+      "name": "篠凪 音璃",
+      "short": "篠凪",
+      "grade": 1,
+      "hand": "R",
+      "style": "pen_attack",
+      "attrs": {
+        "serve": 68,
+        "receive": 60,
+        "drive": 75,
+        "block": 50,
+        "cut": 22,
+        "finish": 73,
+        "footwork": 65,
+        "stamina": 56,
+        "tactics": 62,
+        "adapt": 70,
+        "focus": 65,
+        "calm": 53
+      }
+    },
+    "p05_2": {
+      "name": "深織 音璃",
+      "short": "深織",
+      "grade": 1,
+      "hand": "R",
+      "style": "pen_attack",
+      "attrs": {
+        "serve": 70,
+        "receive": 56,
+        "drive": 73,
+        "block": 45,
+        "cut": 15,
+        "finish": 70,
+        "footwork": 67,
+        "stamina": 56,
+        "tactics": 56,
+        "adapt": 71,
+        "focus": 59,
+        "calm": 53
+      }
+    },
+    "p05_3": {
+      "name": "澄枝 音璃",
+      "short": "澄枝",
+      "grade": 2,
+      "hand": "R",
+      "style": "chop",
+      "attrs": {
+        "serve": 46,
+        "receive": 62,
+        "drive": 38,
+        "block": 54,
+        "cut": 66,
+        "finish": 44,
+        "footwork": 50,
+        "stamina": 64,
+        "tactics": 59,
+        "adapt": 56,
+        "focus": 63,
+        "calm": 67
+      }
+    },
+    "p05_4": {
+      "name": "弦森 音璃",
+      "short": "弦森",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 57,
+        "receive": 56,
+        "drive": 59,
+        "block": 55,
+        "cut": 10,
+        "finish": 61,
+        "footwork": 66,
+        "stamina": 62,
+        "tactics": 51,
+        "adapt": 60,
+        "focus": 59,
+        "calm": 47
+      }
+    },
+    "p06_0": {
+      "name": "碧津 音璃",
+      "short": "碧津",
+      "grade": 2,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 64,
+        "receive": 69,
+        "drive": 66,
+        "block": 61,
+        "cut": 47,
+        "finish": 68,
+        "footwork": 68,
+        "stamina": 65,
+        "tactics": 67,
+        "adapt": 62,
+        "focus": 65,
+        "calm": 65
+      }
+    },
+    "p06_1": {
+      "name": "灯江 音璃",
+      "short": "灯江",
+      "grade": 3,
+      "hand": "R",
+      "style": "power",
+      "attrs": {
+        "serve": 65,
+        "receive": 55,
+        "drive": 80,
+        "block": 51,
+        "cut": 26,
+        "finish": 96,
+        "footwork": 71,
+        "stamina": 77,
+        "tactics": 51,
+        "adapt": 56,
+        "focus": 71,
+        "calm": 51
+      }
+    },
+    "p06_2": {
+      "name": "雲苑 音璃",
+      "short": "雲苑",
+      "grade": 2,
+      "hand": "R",
+      "style": "power",
+      "attrs": {
+        "serve": 63,
+        "receive": 54,
+        "drive": 81,
+        "block": 53,
+        "cut": 25,
+        "finish": 95,
+        "footwork": 66,
+        "stamina": 76,
+        "tactics": 49,
+        "adapt": 55,
+        "focus": 68,
+        "calm": 46
+      }
+    },
+    "p06_3": {
+      "name": "夕澤 音璃",
+      "short": "夕澤",
+      "grade": 3,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 61,
+        "receive": 62,
+        "drive": 68,
+        "block": 55,
+        "cut": 20,
+        "finish": 72,
+        "footwork": 63,
+        "stamina": 60,
+        "tactics": 64,
+        "adapt": 60,
+        "focus": 67,
+        "calm": 59
+      }
+    },
+    "p06_4": {
+      "name": "水綴 音璃",
+      "short": "水綴",
+      "grade": 1,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 57,
+        "receive": 58,
+        "drive": 61,
+        "block": 58,
+        "cut": 25,
+        "finish": 56,
+        "footwork": 67,
+        "stamina": 58,
+        "tactics": 54,
+        "adapt": 69,
+        "focus": 57,
+        "calm": 55
+      }
+    },
+    "p07_0": {
+      "name": "薄羽 音璃",
+      "short": "薄羽",
+      "grade": 1,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 65,
+        "receive": 60,
+        "drive": 73,
+        "block": 60,
+        "cut": 24,
+        "finish": 72,
+        "footwork": 63,
+        "stamina": 67,
+        "tactics": 67,
+        "adapt": 63,
+        "focus": 71,
+        "calm": 64
+      }
+    },
+    "p07_1": {
+      "name": "桐汀 音璃",
+      "short": "桐汀",
+      "grade": 2,
+      "hand": "R",
+      "style": "chop",
+      "attrs": {
+        "serve": 49,
+        "receive": 66,
+        "drive": 40,
+        "block": 63,
+        "cut": 73,
+        "finish": 47,
+        "footwork": 56,
+        "stamina": 70,
+        "tactics": 65,
+        "adapt": 61,
+        "focus": 73,
+        "calm": 73
+      }
+    },
+    "p07_2": {
+      "name": "波守 音璃",
+      "short": "波守",
+      "grade": 1,
+      "hand": "R",
+      "style": "mid_drive",
+      "attrs": {
+        "serve": 51,
+        "receive": 41,
+        "drive": 64,
+        "block": 45,
+        "cut": 27,
+        "finish": 64,
+        "footwork": 88,
+        "stamina": 88,
+        "tactics": 43,
+        "adapt": 52,
+        "focus": 67,
+        "calm": 71
+      }
+    },
+    "p07_3": {
+      "name": "柚砥 音璃",
+      "short": "柚砥",
+      "grade": 1,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 58,
+        "receive": 58,
+        "drive": 68,
+        "block": 52,
+        "cut": 16,
+        "finish": 68,
+        "footwork": 68,
+        "stamina": 58,
+        "tactics": 56,
+        "adapt": 58,
+        "focus": 66,
+        "calm": 54
+      }
+    },
+    "p07_4": {
+      "name": "香弦 音璃",
+      "short": "香弦",
+      "grade": 2,
+      "hand": "R",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 61,
+        "receive": 59,
+        "drive": 59,
+        "block": 60,
+        "cut": 2,
+        "finish": 66,
+        "footwork": 66,
+        "stamina": 56,
+        "tactics": 65,
+        "adapt": 61,
+        "focus": 58,
+        "calm": 48
+      }
+    },
+    "p08_0": {
+      "name": "雨梛 音璃",
+      "short": "雨梛",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 62,
+        "receive": 60,
+        "drive": 67,
+        "block": 60,
+        "cut": 19,
+        "finish": 66,
+        "footwork": 76,
+        "stamina": 68,
+        "tactics": 61,
+        "adapt": 66,
+        "focus": 67,
+        "calm": 54
+      }
+    },
+    "p08_1": {
+      "name": "立霞 音璃",
+      "short": "立霞",
+      "grade": 1,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 59,
+        "receive": 58,
+        "drive": 67,
+        "block": 61,
+        "cut": 17,
+        "finish": 70,
+        "footwork": 69,
+        "stamina": 66,
+        "tactics": 56,
+        "adapt": 67,
+        "focus": 66,
+        "calm": 48
+      }
+    },
+    "p08_2": {
+      "name": "青梢 音璃",
+      "short": "青梢",
+      "grade": 2,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 60,
+        "receive": 56,
+        "drive": 66,
+        "block": 54,
+        "cut": 20,
+        "finish": 68,
+        "footwork": 68,
+        "stamina": 58,
+        "tactics": 56,
+        "adapt": 58,
+        "focus": 64,
+        "calm": 54
+      }
+    },
+    "p08_3": {
+      "name": "朝織 音璃",
+      "short": "朝織",
+      "grade": 1,
+      "hand": "L",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 65,
+        "receive": 59,
+        "drive": 59,
+        "block": 62,
+        "cut": 4,
+        "finish": 63,
+        "footwork": 63,
+        "stamina": 56,
+        "tactics": 59,
+        "adapt": 57,
+        "focus": 56,
+        "calm": 43
+      }
+    },
+    "p08_4": {
+      "name": "宵木 音璃",
+      "short": "宵木",
+      "grade": 1,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 53,
+        "receive": 56,
+        "drive": 56,
+        "block": 62,
+        "cut": 11,
+        "finish": 60,
+        "footwork": 63,
+        "stamina": 49,
+        "tactics": 63,
+        "adapt": 60,
+        "focus": 56,
+        "calm": 48
+      }
+    },
+    "p09_0": {
+      "name": "冬篭 音璃",
+      "short": "冬篭",
+      "grade": 2,
+      "hand": "L",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 62,
+        "receive": 65,
+        "drive": 65,
+        "block": 61,
+        "cut": 17,
+        "finish": 71,
+        "footwork": 74,
+        "stamina": 68,
+        "tactics": 58,
+        "adapt": 67,
+        "focus": 65,
+        "calm": 56
+      }
+    },
+    "p09_1": {
+      "name": "雪葛 音璃",
+      "short": "雪葛",
+      "grade": 2,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 65,
+        "receive": 59,
+        "drive": 69,
+        "block": 58,
+        "cut": 21,
+        "finish": 72,
+        "footwork": 65,
+        "stamina": 64,
+        "tactics": 61,
+        "adapt": 58,
+        "focus": 70,
+        "calm": 53
+      }
+    },
+    "p09_2": {
+      "name": "芹羽 音璃",
+      "short": "芹羽",
+      "grade": 3,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 62,
+        "receive": 56,
+        "drive": 65,
+        "block": 64,
+        "cut": 17,
+        "finish": 66,
+        "footwork": 63,
+        "stamina": 54,
+        "tactics": 60,
+        "adapt": 53,
+        "focus": 66,
+        "calm": 47
+      }
+    },
+    "p09_3": {
+      "name": "杜泉 音璃",
+      "short": "杜泉",
+      "grade": 3,
+      "hand": "L",
+      "style": "endurance",
+      "attrs": {
+        "serve": 52,
+        "receive": 52,
+        "drive": 63,
+        "block": 47,
+        "cut": 23,
+        "finish": 59,
+        "footwork": 62,
+        "stamina": 73,
+        "tactics": 53,
+        "adapt": 48,
+        "focus": 66,
+        "calm": 63
+      }
+    },
+    "p09_4": {
+      "name": "湖坂 音璃",
+      "short": "湖坂",
+      "grade": 1,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 57,
+        "receive": 57,
+        "drive": 57,
+        "block": 52,
+        "cut": 32,
+        "finish": 59,
+        "footwork": 53,
+        "stamina": 54,
+        "tactics": 59,
+        "adapt": 56,
+        "focus": 56,
+        "calm": 52
+      }
+    },
+    "p10_0": {
+      "name": "枝澪 音璃",
+      "short": "枝澪",
+      "grade": 3,
+      "hand": "R",
+      "style": "chop",
+      "attrs": {
+        "serve": 49,
+        "receive": 70,
+        "drive": 44,
+        "block": 63,
+        "cut": 76,
+        "finish": 46,
+        "footwork": 56,
+        "stamina": 66,
+        "tactics": 69,
+        "adapt": 64,
+        "focus": 69,
+        "calm": 70
+      }
+    },
+    "p10_1": {
+      "name": "汐間 音璃",
+      "short": "汐間",
+      "grade": 3,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 63,
+        "receive": 65,
+        "drive": 62,
+        "block": 70,
+        "cut": 20,
+        "finish": 67,
+        "footwork": 68,
+        "stamina": 62,
+        "tactics": 69,
+        "adapt": 68,
+        "focus": 63,
+        "calm": 50
+      }
+    },
+    "p10_2": {
+      "name": "篠凪 結凪",
+      "short": "篠凪",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 60,
+        "receive": 60,
+        "drive": 70,
+        "block": 52,
+        "cut": 22,
+        "finish": 66,
+        "footwork": 68,
+        "stamina": 62,
+        "tactics": 56,
+        "adapt": 58,
+        "focus": 62,
+        "calm": 54
+      }
+    },
+    "p10_3": {
+      "name": "深織 結凪",
+      "short": "深織",
+      "grade": 1,
+      "hand": "R",
+      "style": "serve_attack",
+      "attrs": {
+        "serve": 74,
+        "receive": 60,
+        "drive": 56,
+        "block": 56,
+        "cut": 28,
+        "finish": 58,
+        "footwork": 52,
+        "stamina": 58,
+        "tactics": 78,
+        "adapt": 42,
+        "focus": 64,
+        "calm": 54
+      }
+    },
+    "p10_4": {
+      "name": "澄枝 結凪",
+      "short": "澄枝",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 56,
+        "receive": 58,
+        "drive": 61,
+        "block": 56,
+        "cut": 11,
+        "finish": 60,
+        "footwork": 64,
+        "stamina": 60,
+        "tactics": 56,
+        "adapt": 58,
+        "focus": 59,
+        "calm": 46
+      }
+    },
+    "p11_0": {
+      "name": "弦森 結凪",
+      "short": "弦森",
+      "grade": 1,
+      "hand": "R",
+      "style": "spin_drive",
+      "attrs": {
+        "serve": 69,
+        "receive": 64,
+        "drive": 74,
+        "block": 62,
+        "cut": 29,
+        "finish": 65,
+        "footwork": 65,
+        "stamina": 66,
+        "tactics": 73,
+        "adapt": 64,
+        "focus": 75,
+        "calm": 66
+      }
+    },
+    "p11_1": {
+      "name": "碧津 結凪",
+      "short": "碧津",
+      "grade": 2,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 66,
+        "receive": 64,
+        "drive": 64,
+        "block": 61,
+        "cut": 34,
+        "finish": 66,
+        "footwork": 76,
+        "stamina": 62,
+        "tactics": 55,
+        "adapt": 79,
+        "focus": 63,
+        "calm": 58
+      }
+    },
+    "p11_2": {
+      "name": "灯江 結凪",
+      "short": "灯江",
+      "grade": 3,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 60,
+        "receive": 68,
+        "drive": 59,
+        "block": 69,
+        "cut": 20,
+        "finish": 68,
+        "footwork": 73,
+        "stamina": 58,
+        "tactics": 73,
+        "adapt": 65,
+        "focus": 65,
+        "calm": 51
+      }
+    },
+    "p11_3": {
+      "name": "雲苑 結凪",
+      "short": "雲苑",
+      "grade": 3,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 61,
+        "receive": 60,
+        "drive": 71,
+        "block": 60,
+        "cut": 25,
+        "finish": 73,
+        "footwork": 68,
+        "stamina": 63,
+        "tactics": 58,
+        "adapt": 53,
+        "focus": 66,
+        "calm": 51
+      }
+    },
+    "p11_4": {
+      "name": "夕澤 結凪",
+      "short": "夕澤",
+      "grade": 2,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 58,
+        "receive": 61,
+        "drive": 72,
+        "block": 59,
+        "cut": 23,
+        "finish": 71,
+        "footwork": 61,
+        "stamina": 58,
+        "tactics": 56,
+        "adapt": 53,
+        "focus": 65,
+        "calm": 53
+      }
+    },
+    "p12_0": {
+      "name": "水綴 結凪",
+      "short": "水綴",
+      "grade": 2,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 68,
+        "receive": 63,
+        "drive": 74,
+        "block": 60,
+        "cut": 23,
+        "finish": 74,
+        "footwork": 64,
+        "stamina": 67,
+        "tactics": 67,
+        "adapt": 64,
+        "focus": 72,
+        "calm": 65
+      }
+    },
+    "p12_1": {
+      "name": "薄羽 結凪",
+      "short": "薄羽",
+      "grade": 2,
+      "hand": "L",
+      "style": "attack",
+      "attrs": {
+        "serve": 65,
+        "receive": 63,
+        "drive": 70,
+        "block": 57,
+        "cut": 22,
+        "finish": 74,
+        "footwork": 67,
+        "stamina": 64,
+        "tactics": 66,
+        "adapt": 60,
+        "focus": 71,
+        "calm": 63
+      }
+    },
+    "p12_2": {
+      "name": "桐汀 結凪",
+      "short": "桐汀",
+      "grade": 1,
+      "hand": "R",
+      "style": "power",
+      "attrs": {
+        "serve": 58,
+        "receive": 50,
+        "drive": 76,
+        "block": 53,
+        "cut": 27,
+        "finish": 89,
+        "footwork": 64,
+        "stamina": 72,
+        "tactics": 51,
+        "adapt": 52,
+        "focus": 66,
+        "calm": 46
+      }
+    },
+    "p12_3": {
+      "name": "波守 結凪",
+      "short": "波守",
+      "grade": 3,
+      "hand": "R",
+      "style": "mid_drive",
+      "attrs": {
+        "serve": 53,
+        "receive": 42,
+        "drive": 61,
+        "block": 42,
+        "cut": 25,
+        "finish": 66,
+        "footwork": 84,
+        "stamina": 87,
+        "tactics": 39,
+        "adapt": 44,
+        "focus": 70,
+        "calm": 68
+      }
+    },
+    "p12_4": {
+      "name": "柚砥 結凪",
+      "short": "柚砥",
+      "grade": 2,
+      "hand": "L",
+      "style": "allround",
+      "attrs": {
+        "serve": 58,
+        "receive": 57,
+        "drive": 60,
+        "block": 58,
+        "cut": 22,
+        "finish": 53,
+        "footwork": 55,
+        "stamina": 51,
+        "tactics": 69,
+        "adapt": 43,
+        "focus": 65,
+        "calm": 55
+      }
+    },
+    "p13_0": {
+      "name": "香弦 結凪",
+      "short": "香弦",
+      "grade": 1,
+      "hand": "R",
+      "style": "pen_attack",
+      "attrs": {
+        "serve": 69,
+        "receive": 62,
+        "drive": 75,
+        "block": 54,
+        "cut": 19,
+        "finish": 75,
+        "footwork": 71,
+        "stamina": 58,
+        "tactics": 66,
+        "adapt": 74,
+        "focus": 64,
+        "calm": 53
+      }
+    },
+    "p13_1": {
+      "name": "雨梛 結凪",
+      "short": "雨梛",
+      "grade": 2,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 67,
+        "receive": 61,
+        "drive": 71,
+        "block": 65,
+        "cut": 19,
+        "finish": 73,
+        "footwork": 71,
+        "stamina": 58,
+        "tactics": 65,
+        "adapt": 59,
+        "focus": 68,
+        "calm": 50
+      }
+    },
+    "p13_2": {
+      "name": "立霞 結凪",
+      "short": "立霞",
+      "grade": 3,
+      "hand": "L",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 61,
+        "receive": 56,
+        "drive": 64,
+        "block": 58,
+        "cut": 19,
+        "finish": 69,
+        "footwork": 72,
+        "stamina": 63,
+        "tactics": 58,
+        "adapt": 67,
+        "focus": 65,
+        "calm": 47
+      }
+    },
+    "p13_3": {
+      "name": "青梢 結凪",
+      "short": "青梢",
+      "grade": 1,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 60,
+        "receive": 55,
+        "drive": 66,
+        "block": 55,
+        "cut": 15,
+        "finish": 65,
+        "footwork": 58,
+        "stamina": 57,
+        "tactics": 59,
+        "adapt": 57,
+        "focus": 63,
+        "calm": 53
+      }
+    },
+    "p13_4": {
+      "name": "朝織 結凪",
+      "short": "朝織",
+      "grade": 2,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 60,
+        "receive": 51,
+        "drive": 56,
+        "block": 54,
+        "cut": 23,
+        "finish": 58,
+        "footwork": 63,
+        "stamina": 56,
+        "tactics": 47,
+        "adapt": 67,
+        "focus": 58,
+        "calm": 48
+      }
+    },
+    "p14_0": {
+      "name": "宵木 結凪",
+      "short": "宵木",
+      "grade": 1,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 62,
+        "receive": 62,
+        "drive": 66,
+        "block": 61,
+        "cut": 17,
+        "finish": 66,
+        "footwork": 72,
+        "stamina": 68,
+        "tactics": 58,
+        "adapt": 66,
+        "focus": 69,
+        "calm": 52
+      }
+    },
+    "p14_1": {
+      "name": "冬篭 結凪",
+      "short": "冬篭",
+      "grade": 1,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 63,
+        "receive": 60,
+        "drive": 61,
+        "block": 56,
+        "cut": 38,
+        "finish": 64,
+        "footwork": 61,
+        "stamina": 56,
+        "tactics": 66,
+        "adapt": 61,
+        "focus": 60,
+        "calm": 57
+      }
+    },
+    "p14_2": {
+      "name": "雪葛 結凪",
+      "short": "雪葛",
+      "grade": 2,
+      "hand": "R",
+      "style": "block",
+      "attrs": {
+        "serve": 52,
+        "receive": 69,
+        "drive": 44,
+        "block": 79,
+        "cut": 34,
+        "finish": 44,
+        "footwork": 56,
+        "stamina": 62,
+        "tactics": 61,
+        "adapt": 62,
+        "focus": 68,
+        "calm": 64
+      }
+    },
+    "p14_3": {
+      "name": "芹羽 結凪",
+      "short": "芹羽",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 60,
+        "receive": 52,
+        "drive": 66,
+        "block": 52,
+        "cut": 14,
+        "finish": 60,
+        "footwork": 64,
+        "stamina": 60,
+        "tactics": 52,
+        "adapt": 58,
+        "focus": 64,
+        "calm": 54
+      }
+    },
+    "p14_4": {
+      "name": "杜泉 結凪",
+      "short": "杜泉",
+      "grade": 2,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 60,
+        "receive": 54,
+        "drive": 66,
+        "block": 46,
+        "cut": 14,
+        "finish": 62,
+        "footwork": 64,
+        "stamina": 58,
+        "tactics": 54,
+        "adapt": 56,
+        "focus": 62,
+        "calm": 50
+      }
+    },
+    "p15_0": {
+      "name": "湖坂 結凪",
+      "short": "湖坂",
+      "grade": 3,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 66,
+        "receive": 61,
+        "drive": 75,
+        "block": 55,
+        "cut": 23,
+        "finish": 75,
+        "footwork": 66,
+        "stamina": 67,
+        "tactics": 67,
+        "adapt": 61,
+        "focus": 72,
+        "calm": 59
+      }
+    },
+    "p15_1": {
+      "name": "枝澪 結凪",
+      "short": "枝澪",
+      "grade": 1,
+      "hand": "R",
+      "style": "endurance",
+      "attrs": {
+        "serve": 53,
+        "receive": 60,
+        "drive": 72,
+        "block": 53,
+        "cut": 24,
+        "finish": 68,
+        "footwork": 67,
+        "stamina": 77,
+        "tactics": 59,
+        "adapt": 59,
+        "focus": 71,
+        "calm": 63
+      }
+    },
+    "p15_2": {
+      "name": "汐間 結凪",
+      "short": "汐間",
+      "grade": 2,
+      "hand": "R",
+      "style": "power",
+      "attrs": {
+        "serve": 57,
+        "receive": 53,
+        "drive": 78,
+        "block": 46,
+        "cut": 24,
+        "finish": 87,
+        "footwork": 66,
+        "stamina": 73,
+        "tactics": 48,
+        "adapt": 50,
+        "focus": 68,
+        "calm": 45
+      }
+    },
+    "p15_3": {
+      "name": "篠凪 珠帆",
+      "short": "篠凪",
+      "grade": 3,
+      "hand": "L",
+      "style": "attack",
+      "attrs": {
+        "serve": 59,
+        "receive": 58,
+        "drive": 64,
+        "block": 64,
+        "cut": 14,
+        "finish": 65,
+        "footwork": 68,
+        "stamina": 56,
+        "tactics": 62,
+        "adapt": 53,
+        "focus": 62,
+        "calm": 46
+      }
+    },
+    "p15_4": {
+      "name": "深織 珠帆",
+      "short": "深織",
+      "grade": 3,
+      "hand": "L",
+      "style": "spin_drive",
+      "attrs": {
+        "serve": 58,
+        "receive": 54,
+        "drive": 68,
+        "block": 48,
+        "cut": 17,
+        "finish": 52,
+        "footwork": 49,
+        "stamina": 59,
+        "tactics": 63,
+        "adapt": 50,
+        "focus": 64,
+        "calm": 60
+      }
+    },
+    "p16_0": {
+      "name": "澄枝 珠帆",
+      "short": "澄枝",
+      "grade": 3,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 70,
+        "receive": 65,
+        "drive": 78,
+        "block": 72,
+        "cut": 20,
+        "finish": 78,
+        "footwork": 72,
+        "stamina": 65,
+        "tactics": 64,
+        "adapt": 60,
+        "focus": 73,
+        "calm": 54
+      }
+    },
+    "p16_1": {
+      "name": "弦森 珠帆",
+      "short": "弦森",
+      "grade": 3,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 67,
+        "receive": 63,
+        "drive": 68,
+        "block": 63,
+        "cut": 32,
+        "finish": 66,
+        "footwork": 74,
+        "stamina": 60,
+        "tactics": 58,
+        "adapt": 79,
+        "focus": 63,
+        "calm": 60
+      }
+    },
+    "p16_2": {
+      "name": "碧津 珠帆",
+      "short": "碧津",
+      "grade": 3,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 61,
+        "receive": 59,
+        "drive": 65,
+        "block": 62,
+        "cut": 32,
+        "finish": 58,
+        "footwork": 72,
+        "stamina": 58,
+        "tactics": 57,
+        "adapt": 77,
+        "focus": 65,
+        "calm": 58
+      }
+    },
+    "p16_3": {
+      "name": "灯江 珠帆",
+      "short": "灯江",
+      "grade": 1,
+      "hand": "L",
+      "style": "allround",
+      "attrs": {
+        "serve": 65,
+        "receive": 60,
+        "drive": 64,
+        "block": 61,
+        "cut": 23,
+        "finish": 60,
+        "footwork": 57,
+        "stamina": 60,
+        "tactics": 76,
+        "adapt": 44,
+        "focus": 70,
+        "calm": 63
+      }
+    },
+    "p16_4": {
+      "name": "雲苑 珠帆",
+      "short": "雲苑",
+      "grade": 2,
+      "hand": "R",
+      "style": "serve_attack",
+      "attrs": {
+        "serve": 76,
+        "receive": 62,
+        "drive": 58,
+        "block": 50,
+        "cut": 24,
+        "finish": 58,
+        "footwork": 50,
+        "stamina": 54,
+        "tactics": 78,
+        "adapt": 42,
+        "focus": 64,
+        "calm": 52
+      }
+    },
+    "p17_0": {
+      "name": "夕澤 珠帆",
+      "short": "夕澤",
+      "grade": 1,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 65,
+        "receive": 60,
+        "drive": 68,
+        "block": 66,
+        "cut": 32,
+        "finish": 65,
+        "footwork": 73,
+        "stamina": 67,
+        "tactics": 61,
+        "adapt": 76,
+        "focus": 69,
+        "calm": 58
+      }
+    },
+    "p17_1": {
+      "name": "水綴 珠帆",
+      "short": "水綴",
+      "grade": 3,
+      "hand": "R",
+      "style": "endurance",
+      "attrs": {
+        "serve": 55,
+        "receive": 63,
+        "drive": 70,
+        "block": 53,
+        "cut": 31,
+        "finish": 65,
+        "footwork": 70,
+        "stamina": 80,
+        "tactics": 59,
+        "adapt": 55,
+        "focus": 71,
+        "calm": 65
+      }
+    },
+    "p17_2": {
+      "name": "薄羽 珠帆",
+      "short": "薄羽",
+      "grade": 1,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 64,
+        "receive": 60,
+        "drive": 74,
+        "block": 58,
+        "cut": 18,
+        "finish": 72,
+        "footwork": 68,
+        "stamina": 60,
+        "tactics": 56,
+        "adapt": 64,
+        "focus": 66,
+        "calm": 60
+      }
+    },
+    "p17_3": {
+      "name": "桐汀 珠帆",
+      "short": "桐汀",
+      "grade": 3,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 64,
+        "receive": 61,
+        "drive": 69,
+        "block": 57,
+        "cut": 19,
+        "finish": 69,
+        "footwork": 62,
+        "stamina": 63,
+        "tactics": 57,
+        "adapt": 53,
+        "focus": 67,
+        "calm": 52
+      }
+    },
+    "p17_4": {
+      "name": "波守 珠帆",
+      "short": "波守",
+      "grade": 2,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 55,
+        "receive": 57,
+        "drive": 53,
+        "block": 67,
+        "cut": 28,
+        "finish": 53,
+        "footwork": 56,
+        "stamina": 62,
+        "tactics": 61,
+        "adapt": 59,
+        "focus": 67,
+        "calm": 65
+      }
+    },
+    "p18_0": {
+      "name": "柚砥 珠帆",
+      "short": "柚砥",
+      "grade": 1,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 68,
+        "receive": 68,
+        "drive": 71,
+        "block": 64,
+        "cut": 51,
+        "finish": 75,
+        "footwork": 67,
+        "stamina": 65,
+        "tactics": 75,
+        "adapt": 66,
+        "focus": 70,
+        "calm": 67
+      }
+    },
+    "p18_1": {
+      "name": "香弦 珠帆",
+      "short": "香弦",
+      "grade": 1,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 63,
+        "receive": 70,
+        "drive": 64,
+        "block": 73,
+        "cut": 35,
+        "finish": 60,
+        "footwork": 62,
+        "stamina": 71,
+        "tactics": 72,
+        "adapt": 66,
+        "focus": 75,
+        "calm": 70
+      }
+    },
+    "p18_2": {
+      "name": "雨梛 珠帆",
+      "short": "雨梛",
+      "grade": 3,
+      "hand": "R",
+      "style": "serve_attack",
+      "attrs": {
+        "serve": 80,
+        "receive": 70,
+        "drive": 68,
+        "block": 60,
+        "cut": 36,
+        "finish": 70,
+        "footwork": 60,
+        "stamina": 62,
+        "tactics": 86,
+        "adapt": 48,
+        "focus": 74,
+        "calm": 58
+      }
+    },
+    "p18_3": {
+      "name": "立霞 珠帆",
+      "short": "立霞",
+      "grade": 1,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 59,
+        "receive": 65,
+        "drive": 59,
+        "block": 70,
+        "cut": 34,
+        "finish": 56,
+        "footwork": 59,
+        "stamina": 67,
+        "tactics": 66,
+        "adapt": 60,
+        "focus": 72,
+        "calm": 69
+      }
+    },
+    "p18_4": {
+      "name": "青梢 珠帆",
+      "short": "青梢",
+      "grade": 3,
+      "hand": "L",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 64,
+        "receive": 58,
+        "drive": 70,
+        "block": 52,
+        "cut": 18,
+        "finish": 68,
+        "footwork": 68,
+        "stamina": 62,
+        "tactics": 62,
+        "adapt": 64,
+        "focus": 68,
+        "calm": 56
+      }
+    },
+    "p19_0": {
+      "name": "朝織 珠帆",
+      "short": "朝織",
+      "grade": 1,
+      "hand": "R",
+      "style": "mid_drive",
+      "attrs": {
+        "serve": 60,
+        "receive": 50,
+        "drive": 69,
+        "block": 55,
+        "cut": 33,
+        "finish": 72,
+        "footwork": 96,
+        "stamina": 96,
+        "tactics": 50,
+        "adapt": 55,
+        "focus": 73,
+        "calm": 77
+      }
+    },
+    "p19_1": {
+      "name": "宵木 珠帆",
+      "short": "宵木",
+      "grade": 3,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 60,
+        "receive": 65,
+        "drive": 58,
+        "block": 73,
+        "cut": 38,
+        "finish": 57,
+        "footwork": 60,
+        "stamina": 65,
+        "tactics": 67,
+        "adapt": 64,
+        "focus": 69,
+        "calm": 67
+      }
+    },
+    "p19_2": {
+      "name": "冬篭 珠帆",
+      "short": "冬篭",
+      "grade": 1,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 64,
+        "receive": 62,
+        "drive": 72,
+        "block": 57,
+        "cut": 22,
+        "finish": 71,
+        "footwork": 61,
+        "stamina": 67,
+        "tactics": 65,
+        "adapt": 61,
+        "focus": 68,
+        "calm": 62
+      }
+    },
+    "p19_3": {
+      "name": "雪葛 珠帆",
+      "short": "雪葛",
+      "grade": 3,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 63,
+        "receive": 61,
+        "drive": 73,
+        "block": 59,
+        "cut": 23,
+        "finish": 68,
+        "footwork": 68,
+        "stamina": 62,
+        "tactics": 61,
+        "adapt": 54,
+        "focus": 68,
+        "calm": 53
+      }
+    },
+    "p19_4": {
+      "name": "芹羽 珠帆",
+      "short": "芹羽",
+      "grade": 3,
+      "hand": "L",
+      "style": "attack",
+      "attrs": {
+        "serve": 58,
+        "receive": 60,
+        "drive": 69,
+        "block": 59,
+        "cut": 19,
+        "finish": 67,
+        "footwork": 63,
+        "stamina": 62,
+        "tactics": 58,
+        "adapt": 53,
+        "focus": 63,
+        "calm": 54
+      }
+    },
+    "p20_0": {
+      "name": "杜泉 珠帆",
+      "short": "杜泉",
+      "grade": 1,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 68,
+        "receive": 66,
+        "drive": 72,
+        "block": 66,
+        "cut": 16,
+        "finish": 70,
+        "footwork": 73,
+        "stamina": 57,
+        "tactics": 62,
+        "adapt": 62,
+        "focus": 71,
+        "calm": 53
+      }
+    },
+    "p20_1": {
+      "name": "湖坂 珠帆",
+      "short": "湖坂",
+      "grade": 3,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 56,
+        "receive": 60,
+        "drive": 56,
+        "block": 69,
+        "cut": 29,
+        "finish": 59,
+        "footwork": 56,
+        "stamina": 62,
+        "tactics": 65,
+        "adapt": 59,
+        "focus": 70,
+        "calm": 66
+      }
+    },
+    "p20_2": {
+      "name": "枝澪 珠帆",
+      "short": "枝澪",
+      "grade": 1,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 59,
+        "receive": 61,
+        "drive": 59,
+        "block": 69,
+        "cut": 16,
+        "finish": 61,
+        "footwork": 70,
+        "stamina": 59,
+        "tactics": 69,
+        "adapt": 65,
+        "focus": 62,
+        "calm": 50
+      }
+    },
+    "p20_3": {
+      "name": "汐間 珠帆",
+      "short": "汐間",
+      "grade": 1,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 57,
+        "receive": 57,
+        "drive": 56,
+        "block": 66,
+        "cut": 12,
+        "finish": 61,
+        "footwork": 66,
+        "stamina": 53,
+        "tactics": 69,
+        "adapt": 64,
+        "focus": 63,
+        "calm": 50
+      }
+    },
+    "p20_4": {
+      "name": "篠凪 澪夏",
+      "short": "篠凪",
+      "grade": 2,
+      "hand": "R",
+      "style": "spin_drive",
+      "attrs": {
+        "serve": 59,
+        "receive": 55,
+        "drive": 62,
+        "block": 46,
+        "cut": 23,
+        "finish": 53,
+        "footwork": 54,
+        "stamina": 58,
+        "tactics": 66,
+        "adapt": 53,
+        "focus": 60,
+        "calm": 56
+      }
+    },
+    "p21_0": {
+      "name": "深織 澪夏",
+      "short": "深織",
+      "grade": 2,
+      "hand": "L",
+      "style": "serve_attack",
+      "attrs": {
+        "serve": 80,
+        "receive": 70,
+        "drive": 66,
+        "block": 56,
+        "cut": 30,
+        "finish": 70,
+        "footwork": 58,
+        "stamina": 62,
+        "tactics": 86,
+        "adapt": 48,
+        "focus": 70,
+        "calm": 56
+      }
+    },
+    "p21_1": {
+      "name": "澄枝 澪夏",
+      "short": "澄枝",
+      "grade": 2,
+      "hand": "L",
+      "style": "allround",
+      "attrs": {
+        "serve": 68,
+        "receive": 64,
+        "drive": 66,
+        "block": 63,
+        "cut": 28,
+        "finish": 61,
+        "footwork": 57,
+        "stamina": 62,
+        "tactics": 75,
+        "adapt": 45,
+        "focus": 70,
+        "calm": 66
+      }
+    },
+    "p21_2": {
+      "name": "弦森 澪夏",
+      "short": "弦森",
+      "grade": 2,
+      "hand": "R",
+      "style": "pen_attack",
+      "attrs": {
+        "serve": 72,
+        "receive": 59,
+        "drive": 75,
+        "block": 50,
+        "cut": 21,
+        "finish": 72,
+        "footwork": 68,
+        "stamina": 58,
+        "tactics": 61,
+        "adapt": 75,
+        "focus": 59,
+        "calm": 50
+      }
+    },
+    "p21_3": {
+      "name": "碧津 澪夏",
+      "short": "碧津",
+      "grade": 2,
+      "hand": "R",
+      "style": "mid_drive",
+      "attrs": {
+        "serve": 47,
+        "receive": 38,
+        "drive": 58,
+        "block": 47,
+        "cut": 20,
+        "finish": 66,
+        "footwork": 90,
+        "stamina": 87,
+        "tactics": 39,
+        "adapt": 45,
+        "focus": 65,
+        "calm": 69
+      }
+    },
+    "p21_4": {
+      "name": "灯江 澪夏",
+      "short": "灯江",
+      "grade": 1,
+      "hand": "R",
+      "style": "pen_attack",
+      "attrs": {
+        "serve": 64,
+        "receive": 55,
+        "drive": 65,
+        "block": 43,
+        "cut": 15,
+        "finish": 72,
+        "footwork": 64,
+        "stamina": 54,
+        "tactics": 57,
+        "adapt": 71,
+        "focus": 56,
+        "calm": 50
+      }
+    },
+    "p22_0": {
+      "name": "雲苑 澪夏",
+      "short": "雲苑",
+      "grade": 1,
+      "hand": "R",
+      "style": "chop",
+      "attrs": {
+        "serve": 54,
+        "receive": 69,
+        "drive": 43,
+        "block": 63,
+        "cut": 78,
+        "finish": 46,
+        "footwork": 55,
+        "stamina": 71,
+        "tactics": 68,
+        "adapt": 67,
+        "focus": 72,
+        "calm": 76
+      }
+    },
+    "p22_1": {
+      "name": "夕澤 澪夏",
+      "short": "夕澤",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 65,
+        "receive": 60,
+        "drive": 68,
+        "block": 64,
+        "cut": 24,
+        "finish": 73,
+        "footwork": 75,
+        "stamina": 68,
+        "tactics": 64,
+        "adapt": 67,
+        "focus": 68,
+        "calm": 52
+      }
+    },
+    "p22_2": {
+      "name": "水綴 澪夏",
+      "short": "水綴",
+      "grade": 2,
+      "hand": "R",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 66,
+        "receive": 61,
+        "drive": 68,
+        "block": 61,
+        "cut": 21,
+        "finish": 75,
+        "footwork": 70,
+        "stamina": 58,
+        "tactics": 61,
+        "adapt": 59,
+        "focus": 63,
+        "calm": 49
+      }
+    },
+    "p22_3": {
+      "name": "薄羽 澪夏",
+      "short": "薄羽",
+      "grade": 1,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 58,
+        "receive": 59,
+        "drive": 53,
+        "block": 68,
+        "cut": 28,
+        "finish": 54,
+        "footwork": 58,
+        "stamina": 59,
+        "tactics": 66,
+        "adapt": 58,
+        "focus": 67,
+        "calm": 64
+      }
+    },
+    "p22_4": {
+      "name": "桐汀 澪夏",
+      "short": "桐汀",
+      "grade": 2,
+      "hand": "R",
+      "style": "mid_drive",
+      "attrs": {
+        "serve": 48,
+        "receive": 38,
+        "drive": 59,
+        "block": 41,
+        "cut": 19,
+        "finish": 62,
+        "footwork": 87,
+        "stamina": 84,
+        "tactics": 41,
+        "adapt": 49,
+        "focus": 64,
+        "calm": 64
+      }
+    },
+    "p23_0": {
+      "name": "波守 澪夏",
+      "short": "波守",
+      "grade": 3,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 73,
+        "receive": 68,
+        "drive": 79,
+        "block": 68,
+        "cut": 26,
+        "finish": 76,
+        "footwork": 78,
+        "stamina": 65,
+        "tactics": 70,
+        "adapt": 68,
+        "focus": 73,
+        "calm": 56
+      }
+    },
+    "p23_1": {
+      "name": "柚砥 澪夏",
+      "short": "柚砥",
+      "grade": 3,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 67,
+        "receive": 59,
+        "drive": 68,
+        "block": 62,
+        "cut": 34,
+        "finish": 67,
+        "footwork": 75,
+        "stamina": 63,
+        "tactics": 60,
+        "adapt": 78,
+        "focus": 70,
+        "calm": 58
+      }
+    },
+    "p23_2": {
+      "name": "香弦 澪夏",
+      "short": "香弦",
+      "grade": 1,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 65,
+        "receive": 59,
+        "drive": 71,
+        "block": 57,
+        "cut": 18,
+        "finish": 76,
+        "footwork": 66,
+        "stamina": 64,
+        "tactics": 66,
+        "adapt": 62,
+        "focus": 68,
+        "calm": 59
+      }
+    },
+    "p23_3": {
+      "name": "雨梛 澪夏",
+      "short": "雨梛",
+      "grade": 3,
+      "hand": "R",
+      "style": "chop",
+      "attrs": {
+        "serve": 48,
+        "receive": 67,
+        "drive": 40,
+        "block": 57,
+        "cut": 73,
+        "finish": 48,
+        "footwork": 51,
+        "stamina": 66,
+        "tactics": 65,
+        "adapt": 63,
+        "focus": 65,
+        "calm": 70
+      }
+    },
+    "p23_4": {
+      "name": "立霞 澪夏",
+      "short": "立霞",
+      "grade": 3,
+      "hand": "R",
+      "style": "chop",
+      "attrs": {
+        "serve": 47,
+        "receive": 64,
+        "drive": 39,
+        "block": 59,
+        "cut": 74,
+        "finish": 38,
+        "footwork": 49,
+        "stamina": 68,
+        "tactics": 61,
+        "adapt": 58,
+        "focus": 67,
+        "calm": 67
+      }
+    },
+    "p24_0": {
+      "name": "青梢 澪夏",
+      "short": "青梢",
+      "grade": 1,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 67,
+        "receive": 69,
+        "drive": 64,
+        "block": 78,
+        "cut": 27,
+        "finish": 68,
+        "footwork": 75,
+        "stamina": 66,
+        "tactics": 79,
+        "adapt": 72,
+        "focus": 72,
+        "calm": 62
+      }
+    },
+    "p24_1": {
+      "name": "朝織 澪夏",
+      "short": "朝織",
+      "grade": 3,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 68,
+        "receive": 61,
+        "drive": 73,
+        "block": 58,
+        "cut": 25,
+        "finish": 76,
+        "footwork": 67,
+        "stamina": 68,
+        "tactics": 64,
+        "adapt": 66,
+        "focus": 69,
+        "calm": 60
+      }
+    },
+    "p24_2": {
+      "name": "宵木 澪夏",
+      "short": "宵木",
+      "grade": 2,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 66,
+        "receive": 64,
+        "drive": 72,
+        "block": 57,
+        "cut": 19,
+        "finish": 73,
+        "footwork": 63,
+        "stamina": 69,
+        "tactics": 62,
+        "adapt": 59,
+        "focus": 68,
+        "calm": 62
+      }
+    },
+    "p24_3": {
+      "name": "冬篭 澪夏",
+      "short": "冬篭",
+      "grade": 1,
+      "hand": "R",
+      "style": "endurance",
+      "attrs": {
+        "serve": 55,
+        "receive": 55,
+        "drive": 67,
+        "block": 56,
+        "cut": 28,
+        "finish": 65,
+        "footwork": 66,
+        "stamina": 74,
+        "tactics": 56,
+        "adapt": 58,
+        "focus": 69,
+        "calm": 63
+      }
+    },
+    "p24_4": {
+      "name": "雪葛 澪夏",
+      "short": "雪葛",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 60,
+        "receive": 58,
+        "drive": 72,
+        "block": 56,
+        "cut": 22,
+        "finish": 66,
+        "footwork": 72,
+        "stamina": 62,
+        "tactics": 54,
+        "adapt": 62,
+        "focus": 64,
+        "calm": 58
+      }
+    },
+    "p25_0": {
+      "name": "芹羽 澪夏",
+      "short": "芹羽",
+      "grade": 3,
+      "hand": "R",
+      "style": "serve_attack",
+      "attrs": {
+        "serve": 76,
+        "receive": 68,
+        "drive": 66,
+        "block": 58,
+        "cut": 32,
+        "finish": 66,
+        "footwork": 58,
+        "stamina": 64,
+        "tactics": 82,
+        "adapt": 46,
+        "focus": 70,
+        "calm": 54
+      }
+    },
+    "p25_1": {
+      "name": "杜泉 澪夏",
+      "short": "杜泉",
+      "grade": 2,
+      "hand": "R",
+      "style": "block",
+      "attrs": {
+        "serve": 54,
+        "receive": 70,
+        "drive": 44,
+        "block": 77,
+        "cut": 33,
+        "finish": 45,
+        "footwork": 53,
+        "stamina": 68,
+        "tactics": 65,
+        "adapt": 69,
+        "focus": 65,
+        "calm": 66
+      }
+    },
+    "p25_2": {
+      "name": "湖坂 澪夏",
+      "short": "湖坂",
+      "grade": 1,
+      "hand": "L",
+      "style": "power",
+      "attrs": {
+        "serve": 60,
+        "receive": 52,
+        "drive": 78,
+        "block": 50,
+        "cut": 23,
+        "finish": 88,
+        "footwork": 62,
+        "stamina": 74,
+        "tactics": 46,
+        "adapt": 48,
+        "focus": 65,
+        "calm": 46
+      }
+    },
+    "p25_3": {
+      "name": "枝澪 澪夏",
+      "short": "枝澪",
+      "grade": 2,
+      "hand": "L",
+      "style": "chop",
+      "attrs": {
+        "serve": 47,
+        "receive": 64,
+        "drive": 36,
+        "block": 57,
+        "cut": 66,
+        "finish": 38,
+        "footwork": 52,
+        "stamina": 60,
+        "tactics": 59,
+        "adapt": 55,
+        "focus": 66,
+        "calm": 67
+      }
+    },
+    "p25_4": {
+      "name": "汐間 澪夏",
+      "short": "汐間",
+      "grade": 1,
+      "hand": "L",
+      "style": "attack",
+      "attrs": {
+        "serve": 56,
+        "receive": 52,
+        "drive": 66,
+        "block": 48,
+        "cut": 15,
+        "finish": 67,
+        "footwork": 55,
+        "stamina": 59,
+        "tactics": 59,
+        "adapt": 50,
+        "focus": 62,
+        "calm": 53
+      }
+    },
+    "p26_0": {
+      "name": "篠凪 咲絃",
+      "short": "篠凪",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 71,
+        "receive": 66,
+        "drive": 66,
+        "block": 69,
+        "cut": 10,
+        "finish": 76,
+        "footwork": 69,
+        "stamina": 64,
+        "tactics": 69,
+        "adapt": 65,
+        "focus": 65,
+        "calm": 54
+      }
+    },
+    "p26_1": {
+      "name": "深織 咲絃",
+      "short": "深織",
+      "grade": 3,
+      "hand": "R",
+      "style": "spin_drive",
+      "attrs": {
+        "serve": 64,
+        "receive": 60,
+        "drive": 71,
+        "block": 58,
+        "cut": 29,
+        "finish": 57,
+        "footwork": 59,
+        "stamina": 62,
+        "tactics": 72,
+        "adapt": 61,
+        "focus": 70,
+        "calm": 61
+      }
+    },
+    "p26_2": {
+      "name": "澄枝 咲絃",
+      "short": "澄枝",
+      "grade": 2,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 64,
+        "receive": 60,
+        "drive": 68,
+        "block": 56,
+        "cut": 22,
+        "finish": 72,
+        "footwork": 68,
+        "stamina": 62,
+        "tactics": 61,
+        "adapt": 58,
+        "focus": 68,
+        "calm": 52
+      }
+    },
+    "p26_3": {
+      "name": "弦森 咲絃",
+      "short": "弦森",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 60,
+        "receive": 59,
+        "drive": 62,
+        "block": 57,
+        "cut": 14,
+        "finish": 71,
+        "footwork": 66,
+        "stamina": 53,
+        "tactics": 53,
+        "adapt": 58,
+        "focus": 63,
+        "calm": 49
+      }
+    },
+    "p26_4": {
+      "name": "碧津 咲絃",
+      "short": "碧津",
+      "grade": 2,
+      "hand": "R",
+      "style": "block",
+      "attrs": {
+        "serve": 45,
+        "receive": 64,
+        "drive": 42,
+        "block": 75,
+        "cut": 30,
+        "finish": 41,
+        "footwork": 53,
+        "stamina": 60,
+        "tactics": 57,
+        "adapt": 62,
+        "focus": 63,
+        "calm": 61
+      }
+    },
+    "p27_0": {
+      "name": "灯江 咲絃",
+      "short": "灯江",
+      "grade": 3,
+      "hand": "L",
+      "style": "serve_attack",
+      "attrs": {
+        "serve": 76,
+        "receive": 64,
+        "drive": 64,
+        "block": 60,
+        "cut": 30,
+        "finish": 62,
+        "footwork": 56,
+        "stamina": 62,
+        "tactics": 82,
+        "adapt": 48,
+        "focus": 70,
+        "calm": 56
+      }
+    },
+    "p27_1": {
+      "name": "雲苑 咲絃",
+      "short": "雲苑",
+      "grade": 3,
+      "hand": "R",
+      "style": "pen_attack",
+      "attrs": {
+        "serve": 70,
+        "receive": 57,
+        "drive": 70,
+        "block": 46,
+        "cut": 16,
+        "finish": 74,
+        "footwork": 63,
+        "stamina": 54,
+        "tactics": 60,
+        "adapt": 71,
+        "focus": 64,
+        "calm": 48
+      }
+    },
+    "p27_2": {
+      "name": "夕澤 咲絃",
+      "short": "夕澤",
+      "grade": 1,
+      "hand": "R",
+      "style": "spin_drive",
+      "attrs": {
+        "serve": 61,
+        "receive": 56,
+        "drive": 71,
+        "block": 53,
+        "cut": 26,
+        "finish": 55,
+        "footwork": 56,
+        "stamina": 58,
+        "tactics": 65,
+        "adapt": 57,
+        "focus": 63,
+        "calm": 62
+      }
+    },
+    "p27_3": {
+      "name": "水綴 咲絃",
+      "short": "水綴",
+      "grade": 1,
+      "hand": "R",
+      "style": "chop",
+      "attrs": {
+        "serve": 44,
+        "receive": 62,
+        "drive": 33,
+        "block": 57,
+        "cut": 71,
+        "finish": 35,
+        "footwork": 52,
+        "stamina": 62,
+        "tactics": 59,
+        "adapt": 56,
+        "focus": 67,
+        "calm": 69
+      }
+    },
+    "p27_4": {
+      "name": "薄羽 咲絃",
+      "short": "薄羽",
+      "grade": 2,
+      "hand": "R",
+      "style": "pen_attack",
+      "attrs": {
+        "serve": 64,
+        "receive": 52,
+        "drive": 63,
+        "block": 46,
+        "cut": 13,
+        "finish": 66,
+        "footwork": 56,
+        "stamina": 49,
+        "tactics": 56,
+        "adapt": 68,
+        "focus": 56,
+        "calm": 43
+      }
+    },
+    "p28_0": {
+      "name": "桐汀 咲絃",
+      "short": "桐汀",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 76,
+        "receive": 72,
+        "drive": 72,
+        "block": 69,
+        "cut": 16,
+        "finish": 76,
+        "footwork": 74,
+        "stamina": 67,
+        "tactics": 75,
+        "adapt": 71,
+        "focus": 72,
+        "calm": 56
+      }
+    },
+    "p28_1": {
+      "name": "波守 咲絃",
+      "short": "波守",
+      "grade": 3,
+      "hand": "L",
+      "style": "pen_attack",
+      "attrs": {
+        "serve": 74,
+        "receive": 63,
+        "drive": 79,
+        "block": 56,
+        "cut": 24,
+        "finish": 81,
+        "footwork": 67,
+        "stamina": 64,
+        "tactics": 66,
+        "adapt": 75,
+        "focus": 65,
+        "calm": 59
+      }
+    },
+    "p28_2": {
+      "name": "柚砥 咲絃",
+      "short": "柚砥",
+      "grade": 3,
+      "hand": "R",
+      "style": "serve_attack",
+      "attrs": {
+        "serve": 82,
+        "receive": 66,
+        "drive": 66,
+        "block": 58,
+        "cut": 34,
+        "finish": 70,
+        "footwork": 54,
+        "stamina": 58,
+        "tactics": 80,
+        "adapt": 46,
+        "focus": 72,
+        "calm": 60
+      }
+    },
+    "p28_3": {
+      "name": "香弦 咲絃",
+      "short": "香弦",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 68,
+        "receive": 64,
+        "drive": 74,
+        "block": 58,
+        "cut": 22,
+        "finish": 66,
+        "footwork": 68,
+        "stamina": 66,
+        "tactics": 58,
+        "adapt": 64,
+        "focus": 66,
+        "calm": 60
+      }
+    },
+    "p28_4": {
+      "name": "雨梛 咲絃",
+      "short": "雨梛",
+      "grade": 2,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 62,
+        "receive": 58,
+        "drive": 66,
+        "block": 63,
+        "cut": 15,
+        "finish": 66,
+        "footwork": 66,
+        "stamina": 59,
+        "tactics": 62,
+        "adapt": 58,
+        "focus": 63,
+        "calm": 45
+      }
+    },
+    "p29_0": {
+      "name": "立霞 咲絃",
+      "short": "立霞",
+      "grade": 3,
+      "hand": "R",
+      "style": "spin_drive",
+      "attrs": {
+        "serve": 70,
+        "receive": 61,
+        "drive": 74,
+        "block": 56,
+        "cut": 30,
+        "finish": 65,
+        "footwork": 58,
+        "stamina": 70,
+        "tactics": 75,
+        "adapt": 63,
+        "focus": 71,
+        "calm": 64
+      }
+    },
+    "p29_1": {
+      "name": "青梢 咲絃",
+      "short": "青梢",
+      "grade": 3,
+      "hand": "R",
+      "style": "spin_drive",
+      "attrs": {
+        "serve": 69,
+        "receive": 61,
+        "drive": 76,
+        "block": 60,
+        "cut": 31,
+        "finish": 62,
+        "footwork": 61,
+        "stamina": 67,
+        "tactics": 75,
+        "adapt": 58,
+        "focus": 71,
+        "calm": 62
+      }
+    },
+    "p29_2": {
+      "name": "朝織 咲絃",
+      "short": "朝織",
+      "grade": 3,
+      "hand": "L",
+      "style": "block",
+      "attrs": {
+        "serve": 51,
+        "receive": 72,
+        "drive": 45,
+        "block": 80,
+        "cut": 36,
+        "finish": 45,
+        "footwork": 55,
+        "stamina": 68,
+        "tactics": 67,
+        "adapt": 67,
+        "focus": 71,
+        "calm": 72
+      }
+    },
+    "p29_3": {
+      "name": "宵木 咲絃",
+      "short": "宵木",
+      "grade": 1,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 56,
+        "receive": 62,
+        "drive": 51,
+        "block": 69,
+        "cut": 28,
+        "finish": 51,
+        "footwork": 59,
+        "stamina": 62,
+        "tactics": 62,
+        "adapt": 60,
+        "focus": 68,
+        "calm": 66
+      }
+    },
+    "p29_4": {
+      "name": "冬篭 咲絃",
+      "short": "冬篭",
+      "grade": 1,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 58,
+        "receive": 60,
+        "drive": 67,
+        "block": 59,
+        "cut": 15,
+        "finish": 65,
+        "footwork": 67,
+        "stamina": 57,
+        "tactics": 60,
+        "adapt": 52,
+        "focus": 64,
+        "calm": 43
+      }
+    },
+    "n00_0": {
+      "name": "雪葛 咲絃",
+      "short": "雪葛",
+      "grade": 2,
+      "hand": "R",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 84,
+        "receive": 84,
+        "drive": 79,
+        "block": 85,
+        "cut": 28,
+        "finish": 87,
+        "footwork": 89,
+        "stamina": 81,
+        "tactics": 88,
+        "adapt": 82,
+        "focus": 83,
+        "calm": 67
+      }
+    },
+    "n00_1": {
+      "name": "芹羽 咲絃",
+      "short": "芹羽",
+      "grade": 1,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 78,
+        "receive": 76,
+        "drive": 84,
+        "block": 74,
+        "cut": 36,
+        "finish": 82,
+        "footwork": 84,
+        "stamina": 82,
+        "tactics": 78,
+        "adapt": 82,
+        "focus": 86,
+        "calm": 74
+      }
+    },
+    "n00_2": {
+      "name": "杜泉 咲絃",
+      "short": "杜泉",
+      "grade": 2,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 77,
+        "receive": 82,
+        "drive": 82,
+        "block": 74,
+        "cut": 39,
+        "finish": 72,
+        "footwork": 74,
+        "stamina": 71,
+        "tactics": 92,
+        "adapt": 59,
+        "focus": 86,
+        "calm": 74
+      }
+    },
+    "n00_3": {
+      "name": "湖坂 咲絃",
+      "short": "湖坂",
+      "grade": 1,
+      "hand": "R",
+      "style": "mid_drive",
+      "attrs": {
+        "serve": 67,
+        "receive": 53,
+        "drive": 75,
+        "block": 62,
+        "cut": 38,
+        "finish": 77,
+        "footwork": 100,
+        "stamina": 100,
+        "tactics": 58,
+        "adapt": 65,
+        "focus": 86,
+        "calm": 84
+      }
+    },
+    "n00_4": {
+      "name": "枝澪 咲絃",
+      "short": "枝澪",
+      "grade": 2,
+      "hand": "L",
+      "style": "allround",
+      "attrs": {
+        "serve": 73,
+        "receive": 78,
+        "drive": 75,
+        "block": 74,
+        "cut": 39,
+        "finish": 69,
+        "footwork": 70,
+        "stamina": 69,
+        "tactics": 90,
+        "adapt": 54,
+        "focus": 80,
+        "calm": 76
+      }
+    },
+    "n01_0": {
+      "name": "汐間 咲絃",
+      "short": "汐間",
+      "grade": 1,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 85,
+        "receive": 77,
+        "drive": 83,
+        "block": 81,
+        "cut": 49,
+        "finish": 81,
+        "footwork": 87,
+        "stamina": 79,
+        "tactics": 76,
+        "adapt": 97,
+        "focus": 81,
+        "calm": 79
+      }
+    },
+    "n01_1": {
+      "name": "篠凪 綾渚",
+      "short": "篠凪",
+      "grade": 2,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 81,
+        "receive": 77,
+        "drive": 86,
+        "block": 74,
+        "cut": 38,
+        "finish": 92,
+        "footwork": 81,
+        "stamina": 82,
+        "tactics": 76,
+        "adapt": 76,
+        "focus": 84,
+        "calm": 70
+      }
+    },
+    "n01_2": {
+      "name": "深織 綾渚",
+      "short": "深織",
+      "grade": 3,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 81,
+        "receive": 81,
+        "drive": 83,
+        "block": 79,
+        "cut": 43,
+        "finish": 75,
+        "footwork": 75,
+        "stamina": 76,
+        "tactics": 91,
+        "adapt": 63,
+        "focus": 81,
+        "calm": 77
+      }
+    },
+    "n01_3": {
+      "name": "澄枝 綾渚",
+      "short": "澄枝",
+      "grade": 2,
+      "hand": "R",
+      "style": "block",
+      "attrs": {
+        "serve": 66,
+        "receive": 82,
+        "drive": 57,
+        "block": 92,
+        "cut": 51,
+        "finish": 56,
+        "footwork": 67,
+        "stamina": 81,
+        "tactics": 78,
+        "adapt": 83,
+        "focus": 83,
+        "calm": 82
+      }
+    },
+    "n01_4": {
+      "name": "弦森 綾渚",
+      "short": "弦森",
+      "grade": 1,
+      "hand": "R",
+      "style": "block",
+      "attrs": {
+        "serve": 64,
+        "receive": 83,
+        "drive": 54,
+        "block": 88,
+        "cut": 45,
+        "finish": 56,
+        "footwork": 64,
+        "stamina": 77,
+        "tactics": 75,
+        "adapt": 82,
+        "focus": 78,
+        "calm": 79
+      }
+    },
+    "n02_0": {
+      "name": "碧津 綾渚",
+      "short": "碧津",
+      "grade": 2,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 76,
+        "receive": 74,
+        "drive": 84,
+        "block": 70,
+        "cut": 32,
+        "finish": 87,
+        "footwork": 77,
+        "stamina": 83,
+        "tactics": 81,
+        "adapt": 76,
+        "focus": 83,
+        "calm": 77
+      }
+    },
+    "n02_1": {
+      "name": "灯江 綾渚",
+      "short": "灯江",
+      "grade": 1,
+      "hand": "R",
+      "style": "mid_drive",
+      "attrs": {
+        "serve": 67,
+        "receive": 56,
+        "drive": 75,
+        "block": 59,
+        "cut": 38,
+        "finish": 78,
+        "footwork": 100,
+        "stamina": 100,
+        "tactics": 62,
+        "adapt": 64,
+        "focus": 84,
+        "calm": 80
+      }
+    },
+    "n02_2": {
+      "name": "雲苑 綾渚",
+      "short": "雲苑",
+      "grade": 2,
+      "hand": "R",
+      "style": "mid_drive",
+      "attrs": {
+        "serve": 65,
+        "receive": 54,
+        "drive": 77,
+        "block": 61,
+        "cut": 41,
+        "finish": 82,
+        "footwork": 99,
+        "stamina": 100,
+        "tactics": 56,
+        "adapt": 60,
+        "focus": 85,
+        "calm": 80
+      }
+    },
+    "n02_3": {
+      "name": "夕澤 綾渚",
+      "short": "夕澤",
+      "grade": 3,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 71,
+        "receive": 71,
+        "drive": 68,
+        "block": 77,
+        "cut": 25,
+        "finish": 74,
+        "footwork": 82,
+        "stamina": 69,
+        "tactics": 78,
+        "adapt": 77,
+        "focus": 76,
+        "calm": 66
+      }
+    },
+    "n02_4": {
+      "name": "水綴 綾渚",
+      "short": "水綴",
+      "grade": 1,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 70,
+        "receive": 76,
+        "drive": 73,
+        "block": 71,
+        "cut": 37,
+        "finish": 70,
+        "footwork": 66,
+        "stamina": 69,
+        "tactics": 85,
+        "adapt": 58,
+        "focus": 80,
+        "calm": 73
+      }
+    },
+    "n03_0": {
+      "name": "薄羽 綾渚",
+      "short": "薄羽",
+      "grade": 3,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 81,
+        "receive": 76,
+        "drive": 79,
+        "block": 74,
+        "cut": 57,
+        "finish": 78,
+        "footwork": 79,
+        "stamina": 79,
+        "tactics": 84,
+        "adapt": 79,
+        "focus": 80,
+        "calm": 78
+      }
+    },
+    "n03_1": {
+      "name": "桐汀 綾渚",
+      "short": "桐汀",
+      "grade": 1,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 81,
+        "receive": 80,
+        "drive": 87,
+        "block": 83,
+        "cut": 31,
+        "finish": 89,
+        "footwork": 86,
+        "stamina": 72,
+        "tactics": 80,
+        "adapt": 74,
+        "focus": 84,
+        "calm": 67
+      }
+    },
+    "n03_2": {
+      "name": "波守 綾渚",
+      "short": "波守",
+      "grade": 3,
+      "hand": "R",
+      "style": "endurance",
+      "attrs": {
+        "serve": 67,
+        "receive": 71,
+        "drive": 79,
+        "block": 70,
+        "cut": 40,
+        "finish": 81,
+        "footwork": 85,
+        "stamina": 87,
+        "tactics": 72,
+        "adapt": 68,
+        "focus": 79,
+        "calm": 80
+      }
+    },
+    "n03_3": {
+      "name": "柚砥 綾渚",
+      "short": "柚砥",
+      "grade": 3,
+      "hand": "R",
+      "style": "endurance",
+      "attrs": {
+        "serve": 68,
+        "receive": 69,
+        "drive": 78,
+        "block": 66,
+        "cut": 37,
+        "finish": 77,
+        "footwork": 79,
+        "stamina": 91,
+        "tactics": 67,
+        "adapt": 65,
+        "focus": 77,
+        "calm": 78
+      }
+    },
+    "n03_4": {
+      "name": "香弦 綾渚",
+      "short": "香弦",
+      "grade": 1,
+      "hand": "R",
+      "style": "spin_drive",
+      "attrs": {
+        "serve": 75,
+        "receive": 66,
+        "drive": 78,
+        "block": 64,
+        "cut": 34,
+        "finish": 71,
+        "footwork": 69,
+        "stamina": 74,
+        "tactics": 78,
+        "adapt": 66,
+        "focus": 79,
+        "calm": 74
+      }
+    },
+    "n04_0": {
+      "name": "雨梛 綾渚",
+      "short": "雨梛",
+      "grade": 1,
+      "hand": "R",
+      "style": "endurance",
+      "attrs": {
+        "serve": 68,
+        "receive": 73,
+        "drive": 85,
+        "block": 66,
+        "cut": 41,
+        "finish": 82,
+        "footwork": 82,
+        "stamina": 92,
+        "tactics": 76,
+        "adapt": 72,
+        "focus": 84,
+        "calm": 82
+      }
+    },
+    "n04_1": {
+      "name": "立霞 綾渚",
+      "short": "立霞",
+      "grade": 2,
+      "hand": "R",
+      "style": "spin_drive",
+      "attrs": {
+        "serve": 78,
+        "receive": 70,
+        "drive": 84,
+        "block": 65,
+        "cut": 37,
+        "finish": 70,
+        "footwork": 67,
+        "stamina": 78,
+        "tactics": 82,
+        "adapt": 69,
+        "focus": 78,
+        "calm": 75
+      }
+    },
+    "n04_2": {
+      "name": "青梢 綾渚",
+      "short": "青梢",
+      "grade": 2,
+      "hand": "R",
+      "style": "spin_drive",
+      "attrs": {
+        "serve": 76,
+        "receive": 70,
+        "drive": 83,
+        "block": 65,
+        "cut": 39,
+        "finish": 69,
+        "footwork": 65,
+        "stamina": 72,
+        "tactics": 80,
+        "adapt": 67,
+        "focus": 75,
+        "calm": 72
+      }
+    },
+    "n04_3": {
+      "name": "朝織 綾渚",
+      "short": "朝織",
+      "grade": 1,
+      "hand": "R",
+      "style": "mid_drive",
+      "attrs": {
+        "serve": 60,
+        "receive": 50,
+        "drive": 71,
+        "block": 58,
+        "cut": 34,
+        "finish": 72,
+        "footwork": 95,
+        "stamina": 96,
+        "tactics": 51,
+        "adapt": 55,
+        "focus": 82,
+        "calm": 78
+      }
+    },
+    "n04_4": {
+      "name": "宵木 綾渚",
+      "short": "宵木",
+      "grade": 3,
+      "hand": "R",
+      "style": "chop",
+      "attrs": {
+        "serve": 54,
+        "receive": 71,
+        "drive": 43,
+        "block": 66,
+        "cut": 80,
+        "finish": 50,
+        "footwork": 61,
+        "stamina": 78,
+        "tactics": 68,
+        "adapt": 63,
+        "focus": 73,
+        "calm": 78
+      }
+    },
+    "n05_0": {
+      "name": "冬篭 綾渚",
+      "short": "冬篭",
+      "grade": 3,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 79,
+        "receive": 82,
+        "drive": 82,
+        "block": 77,
+        "cut": 60,
+        "finish": 81,
+        "footwork": 78,
+        "stamina": 79,
+        "tactics": 85,
+        "adapt": 82,
+        "focus": 82,
+        "calm": 78
+      }
+    },
+    "n05_1": {
+      "name": "雪葛 綾渚",
+      "short": "雪葛",
+      "grade": 1,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 84,
+        "receive": 76,
+        "drive": 86,
+        "block": 76,
+        "cut": 34,
+        "finish": 88,
+        "footwork": 88,
+        "stamina": 80,
+        "tactics": 72,
+        "adapt": 78,
+        "focus": 82,
+        "calm": 76
+      }
+    },
+    "n05_2": {
+      "name": "芹羽 綾渚",
+      "short": "芹羽",
+      "grade": 3,
+      "hand": "R",
+      "style": "block",
+      "attrs": {
+        "serve": 68,
+        "receive": 88,
+        "drive": 62,
+        "block": 96,
+        "cut": 54,
+        "finish": 59,
+        "footwork": 68,
+        "stamina": 81,
+        "tactics": 78,
+        "adapt": 86,
+        "focus": 86,
+        "calm": 83
+      }
+    },
+    "n05_3": {
+      "name": "杜泉 綾渚",
+      "short": "杜泉",
+      "grade": 3,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 76,
+        "receive": 76,
+        "drive": 76,
+        "block": 74,
+        "cut": 53,
+        "finish": 75,
+        "footwork": 74,
+        "stamina": 73,
+        "tactics": 80,
+        "adapt": 70,
+        "focus": 76,
+        "calm": 75
+      }
+    },
+    "n05_4": {
+      "name": "湖坂 綾渚",
+      "short": "湖坂",
+      "grade": 2,
+      "hand": "R",
+      "style": "block",
+      "attrs": {
+        "serve": 67,
+        "receive": 83,
+        "drive": 60,
+        "block": 89,
+        "cut": 49,
+        "finish": 54,
+        "footwork": 69,
+        "stamina": 74,
+        "tactics": 74,
+        "adapt": 77,
+        "focus": 78,
+        "calm": 83
+      }
+    },
+    "n06_0": {
+      "name": "枝澪 綾渚",
+      "short": "枝澪",
+      "grade": 2,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 80,
+        "receive": 80,
+        "drive": 89,
+        "block": 74,
+        "cut": 38,
+        "finish": 90,
+        "footwork": 80,
+        "stamina": 83,
+        "tactics": 82,
+        "adapt": 76,
+        "focus": 87,
+        "calm": 79
+      }
+    },
+    "n06_1": {
+      "name": "汐間 綾渚",
+      "short": "汐間",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 75,
+        "receive": 76,
+        "drive": 82,
+        "block": 75,
+        "cut": 36,
+        "finish": 82,
+        "footwork": 86,
+        "stamina": 82,
+        "tactics": 76,
+        "adapt": 80,
+        "focus": 82,
+        "calm": 68
+      }
+    },
+    "n06_2": {
+      "name": "篠凪 夏環",
+      "short": "篠凪",
+      "grade": 2,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 78,
+        "receive": 74,
+        "drive": 77,
+        "block": 71,
+        "cut": 41,
+        "finish": 75,
+        "footwork": 87,
+        "stamina": 76,
+        "tactics": 66,
+        "adapt": 90,
+        "focus": 78,
+        "calm": 69
+      }
+    },
+    "n06_3": {
+      "name": "深織 夏環",
+      "short": "深織",
+      "grade": 2,
+      "hand": "R",
+      "style": "chop",
+      "attrs": {
+        "serve": 56,
+        "receive": 76,
+        "drive": 49,
+        "block": 70,
+        "cut": 86,
+        "finish": 53,
+        "footwork": 66,
+        "stamina": 80,
+        "tactics": 74,
+        "adapt": 73,
+        "focus": 79,
+        "calm": 82
+      }
+    },
+    "n06_4": {
+      "name": "澄枝 夏環",
+      "short": "澄枝",
+      "grade": 2,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 70,
+        "receive": 69,
+        "drive": 83,
+        "block": 65,
+        "cut": 25,
+        "finish": 79,
+        "footwork": 73,
+        "stamina": 74,
+        "tactics": 74,
+        "adapt": 70,
+        "focus": 79,
+        "calm": 66
+      }
+    },
+    "n07_0": {
+      "name": "弦森 夏環",
+      "short": "弦森",
+      "grade": 1,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 83,
+        "receive": 80,
+        "drive": 89,
+        "block": 75,
+        "cut": 39,
+        "finish": 86,
+        "footwork": 82,
+        "stamina": 78,
+        "tactics": 76,
+        "adapt": 74,
+        "focus": 87,
+        "calm": 70
+      }
+    },
+    "n07_1": {
+      "name": "碧津 夏環",
+      "short": "碧津",
+      "grade": 1,
+      "hand": "R",
+      "style": "pen_attack",
+      "attrs": {
+        "serve": 81,
+        "receive": 73,
+        "drive": 86,
+        "block": 66,
+        "cut": 30,
+        "finish": 92,
+        "footwork": 83,
+        "stamina": 70,
+        "tactics": 76,
+        "adapt": 86,
+        "focus": 77,
+        "calm": 66
+      }
+    },
+    "n07_2": {
+      "name": "灯江 夏環",
+      "short": "灯江",
+      "grade": 2,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 72,
+        "receive": 67,
+        "drive": 75,
+        "block": 75,
+        "cut": 39,
+        "finish": 75,
+        "footwork": 86,
+        "stamina": 73,
+        "tactics": 63,
+        "adapt": 90,
+        "focus": 72,
+        "calm": 71
+      }
+    },
+    "n07_3": {
+      "name": "雲苑 夏環",
+      "short": "雲苑",
+      "grade": 2,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 75,
+        "receive": 74,
+        "drive": 74,
+        "block": 69,
+        "cut": 49,
+        "finish": 76,
+        "footwork": 73,
+        "stamina": 71,
+        "tactics": 73,
+        "adapt": 69,
+        "focus": 71,
+        "calm": 68
+      }
+    },
+    "n07_4": {
+      "name": "夕澤 夏環",
+      "short": "夕澤",
+      "grade": 3,
+      "hand": "R",
+      "style": "serve_attack",
+      "attrs": {
+        "serve": 84,
+        "receive": 74,
+        "drive": 70,
+        "block": 64,
+        "cut": 38,
+        "finish": 70,
+        "footwork": 62,
+        "stamina": 64,
+        "tactics": 90,
+        "adapt": 52,
+        "focus": 78,
+        "calm": 62
+      }
+    },
+    "n08_0": {
+      "name": "水綴 夏環",
+      "short": "水綴",
+      "grade": 2,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 81,
+        "receive": 81,
+        "drive": 79,
+        "block": 76,
+        "cut": 40,
+        "finish": 73,
+        "footwork": 70,
+        "stamina": 73,
+        "tactics": 92,
+        "adapt": 61,
+        "focus": 86,
+        "calm": 76
+      }
+    },
+    "n08_1": {
+      "name": "薄羽 夏環",
+      "short": "薄羽",
+      "grade": 2,
+      "hand": "L",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 80,
+        "receive": 74,
+        "drive": 88,
+        "block": 68,
+        "cut": 34,
+        "finish": 80,
+        "footwork": 86,
+        "stamina": 78,
+        "tactics": 70,
+        "adapt": 76,
+        "focus": 80,
+        "calm": 72
+      }
+    },
+    "n08_2": {
+      "name": "桐汀 夏環",
+      "short": "桐汀",
+      "grade": 1,
+      "hand": "L",
+      "style": "allround",
+      "attrs": {
+        "serve": 73,
+        "receive": 78,
+        "drive": 79,
+        "block": 73,
+        "cut": 40,
+        "finish": 74,
+        "footwork": 68,
+        "stamina": 70,
+        "tactics": 86,
+        "adapt": 56,
+        "focus": 82,
+        "calm": 71
+      }
+    },
+    "n08_3": {
+      "name": "波守 夏環",
+      "short": "波守",
+      "grade": 2,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 73,
+        "receive": 69,
+        "drive": 74,
+        "block": 67,
+        "cut": 50,
+        "finish": 76,
+        "footwork": 70,
+        "stamina": 72,
+        "tactics": 76,
+        "adapt": 67,
+        "focus": 75,
+        "calm": 68
+      }
+    },
+    "n08_4": {
+      "name": "柚砥 夏環",
+      "short": "柚砥",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 74,
+        "receive": 66,
+        "drive": 80,
+        "block": 64,
+        "cut": 24,
+        "finish": 76,
+        "footwork": 78,
+        "stamina": 68,
+        "tactics": 66,
+        "adapt": 68,
+        "focus": 74,
+        "calm": 68
+      }
+    },
+    "n09_0": {
+      "name": "香弦 夏環",
+      "short": "香弦",
+      "grade": 1,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 86,
+        "receive": 76,
+        "drive": 92,
+        "block": 72,
+        "cut": 36,
+        "finish": 86,
+        "footwork": 92,
+        "stamina": 82,
+        "tactics": 74,
+        "adapt": 82,
+        "focus": 86,
+        "calm": 76
+      }
+    },
+    "n09_1": {
+      "name": "雨梛 夏環",
+      "short": "雨梛",
+      "grade": 2,
+      "hand": "R",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 85,
+        "receive": 75,
+        "drive": 81,
+        "block": 82,
+        "cut": 38,
+        "finish": 90,
+        "footwork": 89,
+        "stamina": 76,
+        "tactics": 77,
+        "adapt": 74,
+        "focus": 81,
+        "calm": 66
+      }
+    },
+    "n09_2": {
+      "name": "立霞 夏環",
+      "short": "立霞",
+      "grade": 2,
+      "hand": "L",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 83,
+        "receive": 79,
+        "drive": 76,
+        "block": 80,
+        "cut": 23,
+        "finish": 88,
+        "footwork": 83,
+        "stamina": 74,
+        "tactics": 82,
+        "adapt": 78,
+        "focus": 81,
+        "calm": 64
+      }
+    },
+    "n09_3": {
+      "name": "青梢 夏環",
+      "short": "青梢",
+      "grade": 2,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 71,
+        "receive": 71,
+        "drive": 66,
+        "block": 78,
+        "cut": 43,
+        "finish": 69,
+        "footwork": 68,
+        "stamina": 79,
+        "tactics": 82,
+        "adapt": 72,
+        "focus": 84,
+        "calm": 76
+      }
+    },
+    "n09_4": {
+      "name": "朝織 夏環",
+      "short": "朝織",
+      "grade": 1,
+      "hand": "R",
+      "style": "power",
+      "attrs": {
+        "serve": 68,
+        "receive": 62,
+        "drive": 91,
+        "block": 60,
+        "cut": 37,
+        "finish": 100,
+        "footwork": 77,
+        "stamina": 83,
+        "tactics": 63,
+        "adapt": 64,
+        "focus": 80,
+        "calm": 57
+      }
+    },
+    "n10_0": {
+      "name": "宵木 夏環",
+      "short": "宵木",
+      "grade": 2,
+      "hand": "L",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 83,
+        "receive": 82,
+        "drive": 80,
+        "block": 87,
+        "cut": 26,
+        "finish": 88,
+        "footwork": 89,
+        "stamina": 77,
+        "tactics": 87,
+        "adapt": 81,
+        "focus": 79,
+        "calm": 70
+      }
+    },
+    "n10_1": {
+      "name": "冬篭 夏環",
+      "short": "冬篭",
+      "grade": 2,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 75,
+        "receive": 75,
+        "drive": 73,
+        "block": 86,
+        "cut": 49,
+        "finish": 70,
+        "footwork": 72,
+        "stamina": 82,
+        "tactics": 85,
+        "adapt": 77,
+        "focus": 87,
+        "calm": 86
+      }
+    },
+    "n10_2": {
+      "name": "雪葛 夏環",
+      "short": "雪葛",
+      "grade": 1,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 76,
+        "receive": 75,
+        "drive": 83,
+        "block": 76,
+        "cut": 28,
+        "finish": 83,
+        "footwork": 80,
+        "stamina": 70,
+        "tactics": 80,
+        "adapt": 72,
+        "focus": 83,
+        "calm": 63
+      }
+    },
+    "n10_3": {
+      "name": "芹羽 夏環",
+      "short": "芹羽",
+      "grade": 3,
+      "hand": "R",
+      "style": "power",
+      "attrs": {
+        "serve": 71,
+        "receive": 68,
+        "drive": 89,
+        "block": 60,
+        "cut": 41,
+        "finish": 100,
+        "footwork": 78,
+        "stamina": 88,
+        "tactics": 65,
+        "adapt": 66,
+        "focus": 77,
+        "calm": 59
+      }
+    },
+    "n10_4": {
+      "name": "杜泉 夏環",
+      "short": "杜泉",
+      "grade": 2,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 70,
+        "receive": 66,
+        "drive": 71,
+        "block": 73,
+        "cut": 42,
+        "finish": 71,
+        "footwork": 78,
+        "stamina": 74,
+        "tactics": 66,
+        "adapt": 87,
+        "focus": 74,
+        "calm": 67
+      }
+    },
+    "n11_0": {
+      "name": "湖坂 夏環",
+      "short": "湖坂",
+      "grade": 2,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 80,
+        "receive": 84,
+        "drive": 81,
+        "block": 93,
+        "cut": 41,
+        "finish": 84,
+        "footwork": 91,
+        "stamina": 82,
+        "tactics": 93,
+        "adapt": 86,
+        "focus": 86,
+        "calm": 70
+      }
+    },
+    "n11_1": {
+      "name": "枝澪 夏環",
+      "short": "枝澪",
+      "grade": 3,
+      "hand": "R",
+      "style": "serve_attack",
+      "attrs": {
+        "serve": 98,
+        "receive": 84,
+        "drive": 80,
+        "block": 72,
+        "cut": 46,
+        "finish": 84,
+        "footwork": 72,
+        "stamina": 80,
+        "tactics": 98,
+        "adapt": 66,
+        "focus": 88,
+        "calm": 72
+      }
+    },
+    "n11_2": {
+      "name": "汐間 夏環",
+      "short": "汐間",
+      "grade": 2,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 77,
+        "receive": 79,
+        "drive": 91,
+        "block": 74,
+        "cut": 40,
+        "finish": 86,
+        "footwork": 80,
+        "stamina": 76,
+        "tactics": 79,
+        "adapt": 70,
+        "focus": 86,
+        "calm": 69
+      }
+    },
+    "n11_3": {
+      "name": "篠凪 真珠",
+      "short": "篠凪",
+      "grade": 3,
+      "hand": "R",
+      "style": "block",
+      "attrs": {
+        "serve": 70,
+        "receive": 88,
+        "drive": 63,
+        "block": 94,
+        "cut": 51,
+        "finish": 61,
+        "footwork": 73,
+        "stamina": 82,
+        "tactics": 76,
+        "adapt": 85,
+        "focus": 85,
+        "calm": 87
+      }
+    },
+    "n11_4": {
+      "name": "深織 真珠",
+      "short": "深織",
+      "grade": 3,
+      "hand": "R",
+      "style": "power",
+      "attrs": {
+        "serve": 76,
+        "receive": 65,
+        "drive": 95,
+        "block": 62,
+        "cut": 38,
+        "finish": 100,
+        "footwork": 79,
+        "stamina": 86,
+        "tactics": 63,
+        "adapt": 65,
+        "focus": 79,
+        "calm": 56
+      }
+    },
+    "n12_0": {
+      "name": "澄枝 真珠",
+      "short": "澄枝",
+      "grade": 1,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 84,
+        "receive": 80,
+        "drive": 93,
+        "block": 76,
+        "cut": 40,
+        "finish": 88,
+        "footwork": 88,
+        "stamina": 79,
+        "tactics": 78,
+        "adapt": 73,
+        "focus": 84,
+        "calm": 74
+      }
+    },
+    "n12_1": {
+      "name": "弦森 真珠",
+      "short": "弦森",
+      "grade": 2,
+      "hand": "R",
+      "style": "pen_attack",
+      "attrs": {
+        "serve": 85,
+        "receive": 73,
+        "drive": 88,
+        "block": 64,
+        "cut": 36,
+        "finish": 94,
+        "footwork": 79,
+        "stamina": 74,
+        "tactics": 74,
+        "adapt": 91,
+        "focus": 79,
+        "calm": 67
+      }
+    },
+    "n12_2": {
+      "name": "碧津 真珠",
+      "short": "碧津",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 79,
+        "receive": 75,
+        "drive": 77,
+        "block": 80,
+        "cut": 32,
+        "finish": 85,
+        "footwork": 83,
+        "stamina": 71,
+        "tactics": 71,
+        "adapt": 76,
+        "focus": 80,
+        "calm": 64
+      }
+    },
+    "n12_3": {
+      "name": "灯江 真珠",
+      "short": "灯江",
+      "grade": 1,
+      "hand": "L",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 76,
+        "receive": 75,
+        "drive": 80,
+        "block": 76,
+        "cut": 30,
+        "finish": 80,
+        "footwork": 86,
+        "stamina": 78,
+        "tactics": 71,
+        "adapt": 81,
+        "focus": 80,
+        "calm": 67
+      }
+    },
+    "n12_4": {
+      "name": "雲苑 真珠",
+      "short": "雲苑",
+      "grade": 3,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 72,
+        "receive": 76,
+        "drive": 84,
+        "block": 71,
+        "cut": 36,
+        "finish": 80,
+        "footwork": 78,
+        "stamina": 69,
+        "tactics": 72,
+        "adapt": 69,
+        "focus": 79,
+        "calm": 62
+      }
+    },
+    "n13_0": {
+      "name": "夕澤 真珠",
+      "short": "夕澤",
+      "grade": 1,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 83,
+        "receive": 85,
+        "drive": 80,
+        "block": 77,
+        "cut": 64,
+        "finish": 84,
+        "footwork": 80,
+        "stamina": 77,
+        "tactics": 87,
+        "adapt": 83,
+        "focus": 81,
+        "calm": 80
+      }
+    },
+    "n13_1": {
+      "name": "水綴 真珠",
+      "short": "水綴",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 84,
+        "receive": 76,
+        "drive": 88,
+        "block": 76,
+        "cut": 38,
+        "finish": 88,
+        "footwork": 88,
+        "stamina": 82,
+        "tactics": 78,
+        "adapt": 80,
+        "focus": 88,
+        "calm": 72
+      }
+    },
+    "n13_2": {
+      "name": "薄羽 真珠",
+      "short": "薄羽",
+      "grade": 2,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 77,
+        "receive": 77,
+        "drive": 82,
+        "block": 73,
+        "cut": 48,
+        "finish": 77,
+        "footwork": 85,
+        "stamina": 78,
+        "tactics": 72,
+        "adapt": 89,
+        "focus": 76,
+        "calm": 70
+      }
+    },
+    "n13_3": {
+      "name": "桐汀 真珠",
+      "short": "桐汀",
+      "grade": 3,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 79,
+        "receive": 77,
+        "drive": 82,
+        "block": 77,
+        "cut": 44,
+        "finish": 72,
+        "footwork": 69,
+        "stamina": 70,
+        "tactics": 88,
+        "adapt": 58,
+        "focus": 82,
+        "calm": 78
+      }
+    },
+    "n13_4": {
+      "name": "波守 真珠",
+      "short": "波守",
+      "grade": 1,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 73,
+        "receive": 70,
+        "drive": 77,
+        "block": 69,
+        "cut": 43,
+        "finish": 71,
+        "footwork": 81,
+        "stamina": 72,
+        "tactics": 66,
+        "adapt": 90,
+        "focus": 76,
+        "calm": 71
+      }
+    },
+    "n14_0": {
+      "name": "柚砥 真珠",
+      "short": "柚砥",
+      "grade": 1,
+      "hand": "L",
+      "style": "endurance",
+      "attrs": {
+        "serve": 71,
+        "receive": 78,
+        "drive": 88,
+        "block": 76,
+        "cut": 47,
+        "finish": 82,
+        "footwork": 86,
+        "stamina": 98,
+        "tactics": 75,
+        "adapt": 77,
+        "focus": 88,
+        "calm": 82
+      }
+    },
+    "n14_1": {
+      "name": "香弦 真珠",
+      "short": "香弦",
+      "grade": 2,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 81,
+        "receive": 79,
+        "drive": 91,
+        "block": 80,
+        "cut": 32,
+        "finish": 90,
+        "footwork": 86,
+        "stamina": 77,
+        "tactics": 79,
+        "adapt": 79,
+        "focus": 85,
+        "calm": 67
+      }
+    },
+    "n14_2": {
+      "name": "雨梛 真珠",
+      "short": "雨梛",
+      "grade": 1,
+      "hand": "R",
+      "style": "power",
+      "attrs": {
+        "serve": 75,
+        "receive": 70,
+        "drive": 93,
+        "block": 65,
+        "cut": 44,
+        "finish": 100,
+        "footwork": 78,
+        "stamina": 88,
+        "tactics": 65,
+        "adapt": 70,
+        "focus": 80,
+        "calm": 63
+      }
+    },
+    "n14_3": {
+      "name": "立霞 真珠",
+      "short": "立霞",
+      "grade": 2,
+      "hand": "R",
+      "style": "block",
+      "attrs": {
+        "serve": 68,
+        "receive": 83,
+        "drive": 62,
+        "block": 94,
+        "cut": 51,
+        "finish": 58,
+        "footwork": 70,
+        "stamina": 81,
+        "tactics": 75,
+        "adapt": 79,
+        "focus": 80,
+        "calm": 82
+      }
+    },
+    "n14_4": {
+      "name": "青梢 真珠",
+      "short": "青梢",
+      "grade": 1,
+      "hand": "L",
+      "style": "power",
+      "attrs": {
+        "serve": 72,
+        "receive": 65,
+        "drive": 94,
+        "block": 64,
+        "cut": 34,
+        "finish": 100,
+        "footwork": 73,
+        "stamina": 85,
+        "tactics": 61,
+        "adapt": 64,
+        "focus": 81,
+        "calm": 55
+      }
+    },
+    "n15_0": {
+      "name": "朝織 真珠",
+      "short": "朝織",
+      "grade": 1,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 86,
+        "receive": 78,
+        "drive": 90,
+        "block": 76,
+        "cut": 40,
+        "finish": 86,
+        "footwork": 88,
+        "stamina": 80,
+        "tactics": 74,
+        "adapt": 84,
+        "focus": 86,
+        "calm": 78
+      }
+    },
+    "n15_1": {
+      "name": "宵木 真珠",
+      "short": "宵木",
+      "grade": 1,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 77,
+        "receive": 84,
+        "drive": 82,
+        "block": 80,
+        "cut": 46,
+        "finish": 74,
+        "footwork": 72,
+        "stamina": 77,
+        "tactics": 96,
+        "adapt": 62,
+        "focus": 88,
+        "calm": 76
+      }
+    },
+    "n15_2": {
+      "name": "冬篭 真珠",
+      "short": "冬篭",
+      "grade": 1,
+      "hand": "L",
+      "style": "allround",
+      "attrs": {
+        "serve": 75,
+        "receive": 82,
+        "drive": 77,
+        "block": 76,
+        "cut": 45,
+        "finish": 74,
+        "footwork": 71,
+        "stamina": 70,
+        "tactics": 89,
+        "adapt": 62,
+        "focus": 85,
+        "calm": 75
+      }
+    },
+    "n15_3": {
+      "name": "雪葛 真珠",
+      "short": "雪葛",
+      "grade": 1,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 78,
+        "receive": 73,
+        "drive": 74,
+        "block": 74,
+        "cut": 33,
+        "finish": 83,
+        "footwork": 83,
+        "stamina": 74,
+        "tactics": 71,
+        "adapt": 78,
+        "focus": 76,
+        "calm": 67
+      }
+    },
+    "n15_4": {
+      "name": "芹羽 真珠",
+      "short": "芹羽",
+      "grade": 3,
+      "hand": "R",
+      "style": "chop",
+      "attrs": {
+        "serve": 59,
+        "receive": 75,
+        "drive": 51,
+        "block": 69,
+        "cut": 83,
+        "finish": 51,
+        "footwork": 65,
+        "stamina": 80,
+        "tactics": 71,
+        "adapt": 68,
+        "focus": 80,
+        "calm": 79
+      }
+    },
+    "n16_0": {
+      "name": "杜泉 真珠",
+      "short": "杜泉",
+      "grade": 1,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 79,
+        "receive": 80,
+        "drive": 79,
+        "block": 90,
+        "cut": 36,
+        "finish": 84,
+        "footwork": 89,
+        "stamina": 81,
+        "tactics": 91,
+        "adapt": 88,
+        "focus": 83,
+        "calm": 72
+      }
+    },
+    "n16_1": {
+      "name": "湖坂 真珠",
+      "short": "湖坂",
+      "grade": 1,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 81,
+        "receive": 78,
+        "drive": 91,
+        "block": 85,
+        "cut": 37,
+        "finish": 91,
+        "footwork": 89,
+        "stamina": 78,
+        "tactics": 82,
+        "adapt": 77,
+        "focus": 84,
+        "calm": 69
+      }
+    },
+    "n16_2": {
+      "name": "枝澪 真珠",
+      "short": "枝澪",
+      "grade": 1,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 78,
+        "receive": 72,
+        "drive": 88,
+        "block": 71,
+        "cut": 34,
+        "finish": 88,
+        "footwork": 75,
+        "stamina": 80,
+        "tactics": 81,
+        "adapt": 73,
+        "focus": 80,
+        "calm": 75
+      }
+    },
+    "n16_3": {
+      "name": "汐間 真珠",
+      "short": "汐間",
+      "grade": 2,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 77,
+        "receive": 71,
+        "drive": 76,
+        "block": 76,
+        "cut": 40,
+        "finish": 75,
+        "footwork": 82,
+        "stamina": 77,
+        "tactics": 66,
+        "adapt": 90,
+        "focus": 74,
+        "calm": 68
+      }
+    },
+    "n16_4": {
+      "name": "篠凪 佳燈",
+      "short": "篠凪",
+      "grade": 2,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 74,
+        "receive": 72,
+        "drive": 84,
+        "block": 70,
+        "cut": 34,
+        "finish": 78,
+        "footwork": 84,
+        "stamina": 76,
+        "tactics": 70,
+        "adapt": 70,
+        "focus": 76,
+        "calm": 68
+      }
+    },
+    "n17_0": {
+      "name": "深織 佳燈",
+      "short": "深織",
+      "grade": 2,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 79,
+        "receive": 79,
+        "drive": 87,
+        "block": 73,
+        "cut": 41,
+        "finish": 90,
+        "footwork": 80,
+        "stamina": 80,
+        "tactics": 78,
+        "adapt": 73,
+        "focus": 81,
+        "calm": 73
+      }
+    },
+    "n17_1": {
+      "name": "澄枝 佳燈",
+      "short": "澄枝",
+      "grade": 1,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 80,
+        "receive": 73,
+        "drive": 77,
+        "block": 75,
+        "cut": 34,
+        "finish": 83,
+        "footwork": 85,
+        "stamina": 82,
+        "tactics": 77,
+        "adapt": 83,
+        "focus": 83,
+        "calm": 66
+      }
+    },
+    "n17_2": {
+      "name": "弦森 佳燈",
+      "short": "弦森",
+      "grade": 2,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 70,
+        "receive": 77,
+        "drive": 73,
+        "block": 83,
+        "cut": 28,
+        "finish": 75,
+        "footwork": 83,
+        "stamina": 70,
+        "tactics": 84,
+        "adapt": 77,
+        "focus": 80,
+        "calm": 66
+      }
+    },
+    "n17_3": {
+      "name": "碧津 佳燈",
+      "short": "碧津",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 80,
+        "receive": 70,
+        "drive": 71,
+        "block": 75,
+        "cut": 15,
+        "finish": 83,
+        "footwork": 77,
+        "stamina": 70,
+        "tactics": 76,
+        "adapt": 72,
+        "focus": 72,
+        "calm": 63
+      }
+    },
+    "n17_4": {
+      "name": "灯江 佳燈",
+      "short": "灯江",
+      "grade": 1,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 68,
+        "receive": 73,
+        "drive": 64,
+        "block": 75,
+        "cut": 37,
+        "finish": 62,
+        "footwork": 66,
+        "stamina": 72,
+        "tactics": 72,
+        "adapt": 67,
+        "focus": 78,
+        "calm": 75
+      }
+    },
+    "n18_0": {
+      "name": "雲苑 佳燈",
+      "short": "雲苑",
+      "grade": 2,
+      "hand": "L",
+      "style": "counter",
+      "attrs": {
+        "serve": 73,
+        "receive": 77,
+        "drive": 73,
+        "block": 87,
+        "cut": 34,
+        "finish": 80,
+        "footwork": 83,
+        "stamina": 74,
+        "tactics": 81,
+        "adapt": 78,
+        "focus": 76,
+        "calm": 68
+      }
+    },
+    "n18_1": {
+      "name": "夕澤 佳燈",
+      "short": "夕澤",
+      "grade": 2,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 75,
+        "receive": 78,
+        "drive": 87,
+        "block": 74,
+        "cut": 35,
+        "finish": 86,
+        "footwork": 81,
+        "stamina": 75,
+        "tactics": 70,
+        "adapt": 71,
+        "focus": 79,
+        "calm": 66
+      }
+    },
+    "n18_2": {
+      "name": "水綴 佳燈",
+      "short": "水綴",
+      "grade": 1,
+      "hand": "R",
+      "style": "chop",
+      "attrs": {
+        "serve": 59,
+        "receive": 80,
+        "drive": 48,
+        "block": 68,
+        "cut": 85,
+        "finish": 56,
+        "footwork": 66,
+        "stamina": 75,
+        "tactics": 75,
+        "adapt": 70,
+        "focus": 77,
+        "calm": 79
+      }
+    },
+    "n18_3": {
+      "name": "薄羽 佳燈",
+      "short": "薄羽",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 78,
+        "receive": 68,
+        "drive": 75,
+        "block": 73,
+        "cut": 29,
+        "finish": 82,
+        "footwork": 76,
+        "stamina": 70,
+        "tactics": 69,
+        "adapt": 70,
+        "focus": 72,
+        "calm": 62
+      }
+    },
+    "n18_4": {
+      "name": "桐汀 佳燈",
+      "short": "桐汀",
+      "grade": 3,
+      "hand": "R",
+      "style": "pen_attack",
+      "attrs": {
+        "serve": 78,
+        "receive": 63,
+        "drive": 81,
+        "block": 57,
+        "cut": 26,
+        "finish": 78,
+        "footwork": 69,
+        "stamina": 63,
+        "tactics": 69,
+        "adapt": 82,
+        "focus": 67,
+        "calm": 55
+      }
+    },
+    "n19_0": {
+      "name": "波守 佳燈",
+      "short": "波守",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 86,
+        "receive": 81,
+        "drive": 81,
+        "block": 83,
+        "cut": 23,
+        "finish": 89,
+        "footwork": 86,
+        "stamina": 79,
+        "tactics": 83,
+        "adapt": 79,
+        "focus": 82,
+        "calm": 69
+      }
+    },
+    "n19_1": {
+      "name": "柚砥 佳燈",
+      "short": "柚砥",
+      "grade": 1,
+      "hand": "R",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 80,
+        "receive": 81,
+        "drive": 75,
+        "block": 78,
+        "cut": 26,
+        "finish": 88,
+        "footwork": 88,
+        "stamina": 73,
+        "tactics": 80,
+        "adapt": 81,
+        "focus": 81,
+        "calm": 67
+      }
+    },
+    "n19_2": {
+      "name": "香弦 佳燈",
+      "short": "香弦",
+      "grade": 3,
+      "hand": "R",
+      "style": "power",
+      "attrs": {
+        "serve": 71,
+        "receive": 65,
+        "drive": 90,
+        "block": 61,
+        "cut": 40,
+        "finish": 100,
+        "footwork": 78,
+        "stamina": 87,
+        "tactics": 62,
+        "adapt": 67,
+        "focus": 79,
+        "calm": 59
+      }
+    },
+    "n19_3": {
+      "name": "雨梛 佳燈",
+      "short": "雨梛",
+      "grade": 1,
+      "hand": "R",
+      "style": "chop",
+      "attrs": {
+        "serve": 59,
+        "receive": 78,
+        "drive": 53,
+        "block": 71,
+        "cut": 88,
+        "finish": 52,
+        "footwork": 65,
+        "stamina": 83,
+        "tactics": 77,
+        "adapt": 70,
+        "focus": 78,
+        "calm": 81
+      }
+    },
+    "n19_4": {
+      "name": "立霞 佳燈",
+      "short": "立霞",
+      "grade": 3,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 72,
+        "receive": 73,
+        "drive": 70,
+        "block": 80,
+        "cut": 26,
+        "finish": 72,
+        "footwork": 77,
+        "stamina": 68,
+        "tactics": 79,
+        "adapt": 73,
+        "focus": 73,
+        "calm": 65
+      }
+    },
+    "n20_0": {
+      "name": "青梢 佳燈",
+      "short": "青梢",
+      "grade": 1,
+      "hand": "R",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 86,
+        "receive": 84,
+        "drive": 86,
+        "block": 81,
+        "cut": 43,
+        "finish": 96,
+        "footwork": 93,
+        "stamina": 79,
+        "tactics": 80,
+        "adapt": 79,
+        "focus": 88,
+        "calm": 72
+      }
+    },
+    "n20_1": {
+      "name": "朝織 佳燈",
+      "short": "朝織",
+      "grade": 2,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 77,
+        "receive": 82,
+        "drive": 77,
+        "block": 88,
+        "cut": 34,
+        "finish": 84,
+        "footwork": 86,
+        "stamina": 75,
+        "tactics": 85,
+        "adapt": 84,
+        "focus": 86,
+        "calm": 70
+      }
+    },
+    "n20_2": {
+      "name": "宵木 佳燈",
+      "short": "宵木",
+      "grade": 1,
+      "hand": "R",
+      "style": "power",
+      "attrs": {
+        "serve": 75,
+        "receive": 67,
+        "drive": 98,
+        "block": 69,
+        "cut": 45,
+        "finish": 100,
+        "footwork": 83,
+        "stamina": 92,
+        "tactics": 67,
+        "adapt": 71,
+        "focus": 83,
+        "calm": 60
+      }
+    },
+    "n20_3": {
+      "name": "冬篭 佳燈",
+      "short": "冬篭",
+      "grade": 3,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 79,
+        "receive": 76,
+        "drive": 88,
+        "block": 72,
+        "cut": 36,
+        "finish": 83,
+        "footwork": 74,
+        "stamina": 77,
+        "tactics": 75,
+        "adapt": 77,
+        "focus": 79,
+        "calm": 73
+      }
+    },
+    "n20_4": {
+      "name": "雪葛 佳燈",
+      "short": "雪葛",
+      "grade": 2,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 66,
+        "receive": 74,
+        "drive": 70,
+        "block": 80,
+        "cut": 42,
+        "finish": 68,
+        "footwork": 74,
+        "stamina": 77,
+        "tactics": 78,
+        "adapt": 74,
+        "focus": 84,
+        "calm": 76
+      }
+    },
+    "n21_0": {
+      "name": "芹羽 佳燈",
+      "short": "芹羽",
+      "grade": 1,
+      "hand": "R",
+      "style": "power",
+      "attrs": {
+        "serve": 77,
+        "receive": 69,
+        "drive": 93,
+        "block": 70,
+        "cut": 40,
+        "finish": 100,
+        "footwork": 80,
+        "stamina": 94,
+        "tactics": 66,
+        "adapt": 70,
+        "focus": 81,
+        "calm": 61
+      }
+    },
+    "n21_1": {
+      "name": "杜泉 佳燈",
+      "short": "杜泉",
+      "grade": 3,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 82,
+        "receive": 75,
+        "drive": 83,
+        "block": 77,
+        "cut": 28,
+        "finish": 83,
+        "footwork": 80,
+        "stamina": 73,
+        "tactics": 76,
+        "adapt": 70,
+        "focus": 83,
+        "calm": 65
+      }
+    },
+    "n21_2": {
+      "name": "湖坂 佳燈",
+      "short": "湖坂",
+      "grade": 2,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 73,
+        "receive": 73,
+        "drive": 79,
+        "block": 76,
+        "cut": 31,
+        "finish": 78,
+        "footwork": 84,
+        "stamina": 77,
+        "tactics": 75,
+        "adapt": 75,
+        "focus": 77,
+        "calm": 61
+      }
+    },
+    "n21_3": {
+      "name": "枝澪 佳燈",
+      "short": "枝澪",
+      "grade": 3,
+      "hand": "R",
+      "style": "power",
+      "attrs": {
+        "serve": 69,
+        "receive": 61,
+        "drive": 93,
+        "block": 62,
+        "cut": 39,
+        "finish": 99,
+        "footwork": 74,
+        "stamina": 89,
+        "tactics": 57,
+        "adapt": 63,
+        "focus": 77,
+        "calm": 57
+      }
+    },
+    "n21_4": {
+      "name": "汐間 佳燈",
+      "short": "汐間",
+      "grade": 2,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 65,
+        "receive": 73,
+        "drive": 69,
+        "block": 81,
+        "cut": 23,
+        "finish": 70,
+        "footwork": 78,
+        "stamina": 65,
+        "tactics": 79,
+        "adapt": 74,
+        "focus": 74,
+        "calm": 64
+      }
+    },
+    "n22_0": {
+      "name": "篠凪 千弦",
+      "short": "篠凪",
+      "grade": 3,
+      "hand": "R",
+      "style": "mid_drive",
+      "attrs": {
+        "serve": 70,
+        "receive": 61,
+        "drive": 75,
+        "block": 62,
+        "cut": 42,
+        "finish": 84,
+        "footwork": 100,
+        "stamina": 100,
+        "tactics": 56,
+        "adapt": 63,
+        "focus": 84,
+        "calm": 81
+      }
+    },
+    "n22_1": {
+      "name": "深織 千弦",
+      "short": "深織",
+      "grade": 2,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 72,
+        "receive": 70,
+        "drive": 84,
+        "block": 69,
+        "cut": 32,
+        "finish": 80,
+        "footwork": 72,
+        "stamina": 79,
+        "tactics": 72,
+        "adapt": 69,
+        "focus": 78,
+        "calm": 68
+      }
+    },
+    "n22_2": {
+      "name": "澄枝 千弦",
+      "short": "澄枝",
+      "grade": 3,
+      "hand": "L",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 76,
+        "receive": 68,
+        "drive": 82,
+        "block": 64,
+        "cut": 28,
+        "finish": 82,
+        "footwork": 78,
+        "stamina": 74,
+        "tactics": 72,
+        "adapt": 74,
+        "focus": 80,
+        "calm": 70
+      }
+    },
+    "n22_3": {
+      "name": "弦森 千弦",
+      "short": "弦森",
+      "grade": 1,
+      "hand": "R",
+      "style": "serve_attack",
+      "attrs": {
+        "serve": 88,
+        "receive": 72,
+        "drive": 72,
+        "block": 66,
+        "cut": 38,
+        "finish": 72,
+        "footwork": 64,
+        "stamina": 64,
+        "tactics": 86,
+        "adapt": 52,
+        "focus": 76,
+        "calm": 62
+      }
+    },
+    "n22_4": {
+      "name": "碧津 千弦",
+      "short": "碧津",
+      "grade": 2,
+      "hand": "R",
+      "style": "chop",
+      "attrs": {
+        "serve": 52,
+        "receive": 77,
+        "drive": 48,
+        "block": 68,
+        "cut": 83,
+        "finish": 51,
+        "footwork": 62,
+        "stamina": 77,
+        "tactics": 68,
+        "adapt": 68,
+        "focus": 73,
+        "calm": 78
+      }
+    },
+    "n23_0": {
+      "name": "灯江 千弦",
+      "short": "灯江",
+      "grade": 1,
+      "hand": "R",
+      "style": "spin_drive",
+      "attrs": {
+        "serve": 78,
+        "receive": 71,
+        "drive": 85,
+        "block": 72,
+        "cut": 40,
+        "finish": 74,
+        "footwork": 70,
+        "stamina": 76,
+        "tactics": 85,
+        "adapt": 74,
+        "focus": 85,
+        "calm": 80
+      }
+    },
+    "n23_1": {
+      "name": "雲苑 千弦",
+      "short": "雲苑",
+      "grade": 2,
+      "hand": "R",
+      "style": "pen_attack",
+      "attrs": {
+        "serve": 81,
+        "receive": 72,
+        "drive": 82,
+        "block": 64,
+        "cut": 34,
+        "finish": 87,
+        "footwork": 81,
+        "stamina": 73,
+        "tactics": 75,
+        "adapt": 84,
+        "focus": 76,
+        "calm": 67
+      }
+    },
+    "n23_2": {
+      "name": "夕澤 千弦",
+      "short": "夕澤",
+      "grade": 2,
+      "hand": "R",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 70,
+        "receive": 71,
+        "drive": 74,
+        "block": 69,
+        "cut": 27,
+        "finish": 75,
+        "footwork": 82,
+        "stamina": 76,
+        "tactics": 72,
+        "adapt": 73,
+        "focus": 73,
+        "calm": 59
+      }
+    },
+    "n23_3": {
+      "name": "水綴 千弦",
+      "short": "水綴",
+      "grade": 3,
+      "hand": "L",
+      "style": "attack",
+      "attrs": {
+        "serve": 68,
+        "receive": 70,
+        "drive": 80,
+        "block": 61,
+        "cut": 25,
+        "finish": 79,
+        "footwork": 73,
+        "stamina": 72,
+        "tactics": 73,
+        "adapt": 70,
+        "focus": 74,
+        "calm": 70
+      }
+    },
+    "n23_4": {
+      "name": "薄羽 千弦",
+      "short": "薄羽",
+      "grade": 2,
+      "hand": "R",
+      "style": "mid_drive",
+      "attrs": {
+        "serve": 56,
+        "receive": 53,
+        "drive": 73,
+        "block": 53,
+        "cut": 34,
+        "finish": 71,
+        "footwork": 95,
+        "stamina": 98,
+        "tactics": 52,
+        "adapt": 59,
+        "focus": 78,
+        "calm": 75
+      }
+    },
+    "n24_0": {
+      "name": "桐汀 千弦",
+      "short": "桐汀",
+      "grade": 2,
+      "hand": "R",
+      "style": "chop",
+      "attrs": {
+        "serve": 65,
+        "receive": 81,
+        "drive": 56,
+        "block": 74,
+        "cut": 88,
+        "finish": 60,
+        "footwork": 67,
+        "stamina": 88,
+        "tactics": 83,
+        "adapt": 75,
+        "focus": 86,
+        "calm": 91
+      }
+    },
+    "n24_1": {
+      "name": "波守 千弦",
+      "short": "波守",
+      "grade": 2,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 75,
+        "receive": 77,
+        "drive": 82,
+        "block": 75,
+        "cut": 45,
+        "finish": 76,
+        "footwork": 70,
+        "stamina": 75,
+        "tactics": 90,
+        "adapt": 63,
+        "focus": 85,
+        "calm": 77
+      }
+    },
+    "n24_2": {
+      "name": "柚砥 千弦",
+      "short": "柚砥",
+      "grade": 1,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 74,
+        "receive": 71,
+        "drive": 75,
+        "block": 70,
+        "cut": 52,
+        "finish": 76,
+        "footwork": 69,
+        "stamina": 75,
+        "tactics": 79,
+        "adapt": 75,
+        "focus": 73,
+        "calm": 70
+      }
+    },
+    "n24_3": {
+      "name": "香弦 千弦",
+      "short": "香弦",
+      "grade": 3,
+      "hand": "R",
+      "style": "front_pips",
+      "attrs": {
+        "serve": 79,
+        "receive": 74,
+        "drive": 79,
+        "block": 74,
+        "cut": 33,
+        "finish": 82,
+        "footwork": 81,
+        "stamina": 71,
+        "tactics": 71,
+        "adapt": 70,
+        "focus": 77,
+        "calm": 64
+      }
+    },
+    "n24_4": {
+      "name": "雨梛 千弦",
+      "short": "雨梛",
+      "grade": 3,
+      "hand": "R",
+      "style": "allround",
+      "attrs": {
+        "serve": 68,
+        "receive": 66,
+        "drive": 73,
+        "block": 71,
+        "cut": 40,
+        "finish": 72,
+        "footwork": 80,
+        "stamina": 67,
+        "tactics": 65,
+        "adapt": 82,
+        "focus": 70,
+        "calm": 65
+      }
+    },
+    "n25_0": {
+      "name": "立霞 千弦",
+      "short": "立霞",
+      "grade": 2,
+      "hand": "R",
+      "style": "spin_drive",
+      "attrs": {
+        "serve": 82,
+        "receive": 74,
+        "drive": 89,
+        "block": 70,
+        "cut": 44,
+        "finish": 75,
+        "footwork": 71,
+        "stamina": 78,
+        "tactics": 91,
+        "adapt": 73,
+        "focus": 82,
+        "calm": 78
+      }
+    },
+    "n25_1": {
+      "name": "青梢 千弦",
+      "short": "青梢",
+      "grade": 3,
+      "hand": "R",
+      "style": "endurance",
+      "attrs": {
+        "serve": 72,
+        "receive": 72,
+        "drive": 83,
+        "block": 71,
+        "cut": 40,
+        "finish": 77,
+        "footwork": 84,
+        "stamina": 90,
+        "tactics": 75,
+        "adapt": 72,
+        "focus": 86,
+        "calm": 81
+      }
+    },
+    "n25_2": {
+      "name": "朝織 千弦",
+      "short": "朝織",
+      "grade": 1,
+      "hand": "R",
+      "style": "chop",
+      "attrs": {
+        "serve": 62,
+        "receive": 81,
+        "drive": 51,
+        "block": 76,
+        "cut": 85,
+        "finish": 61,
+        "footwork": 64,
+        "stamina": 77,
+        "tactics": 79,
+        "adapt": 77,
+        "focus": 78,
+        "calm": 80
+      }
+    },
+    "n25_3": {
+      "name": "宵木 千弦",
+      "short": "宵木",
+      "grade": 2,
+      "hand": "L",
+      "style": "front_drive",
+      "attrs": {
+        "serve": 76,
+        "receive": 68,
+        "drive": 82,
+        "block": 68,
+        "cut": 32,
+        "finish": 80,
+        "footwork": 82,
+        "stamina": 78,
+        "tactics": 68,
+        "adapt": 72,
+        "focus": 80,
+        "calm": 66
+      }
+    },
+    "n25_4": {
+      "name": "冬篭 千弦",
+      "short": "冬篭",
+      "grade": 3,
+      "hand": "R",
+      "style": "spin_drive",
+      "attrs": {
+        "serve": 76,
+        "receive": 71,
+        "drive": 79,
+        "block": 67,
+        "cut": 33,
+        "finish": 68,
+        "footwork": 68,
+        "stamina": 73,
+        "tactics": 81,
+        "adapt": 68,
+        "focus": 78,
+        "calm": 73
+      }
+    },
+    "n26_0": {
+      "name": "雪葛 千弦",
+      "short": "雪葛",
+      "grade": 1,
+      "hand": "L",
+      "style": "attack",
+      "attrs": {
+        "serve": 76,
+        "receive": 79,
+        "drive": 86,
+        "block": 69,
+        "cut": 34,
+        "finish": 88,
+        "footwork": 82,
+        "stamina": 81,
+        "tactics": 81,
+        "adapt": 79,
+        "focus": 82,
+        "calm": 75
+      }
+    },
+    "n26_1": {
+      "name": "芹羽 千弦",
+      "short": "芹羽",
+      "grade": 1,
+      "hand": "R",
+      "style": "counter",
+      "attrs": {
+        "serve": 73,
+        "receive": 80,
+        "drive": 72,
+        "block": 83,
+        "cut": 33,
+        "finish": 76,
+        "footwork": 83,
+        "stamina": 70,
+        "tactics": 87,
+        "adapt": 82,
+        "focus": 79,
+        "calm": 68
+      }
+    },
+    "n26_2": {
+      "name": "杜泉 千弦",
+      "short": "杜泉",
+      "grade": 3,
+      "hand": "R",
+      "style": "power",
+      "attrs": {
+        "serve": 72,
+        "receive": 65,
+        "drive": 91,
+        "block": 66,
+        "cut": 36,
+        "finish": 100,
+        "footwork": 78,
+        "stamina": 88,
+        "tactics": 60,
+        "adapt": 63,
+        "focus": 80,
+        "calm": 61
+      }
+    },
+    "n26_3": {
+      "name": "湖坂 千弦",
+      "short": "湖坂",
+      "grade": 2,
+      "hand": "L",
+      "style": "serve_attack",
+      "attrs": {
+        "serve": 86,
+        "receive": 70,
+        "drive": 70,
+        "block": 68,
+        "cut": 38,
+        "finish": 76,
+        "footwork": 66,
+        "stamina": 70,
+        "tactics": 92,
+        "adapt": 54,
+        "focus": 78,
+        "calm": 62
+      }
+    },
+    "n26_4": {
+      "name": "枝澪 千弦",
+      "short": "枝澪",
+      "grade": 3,
+      "hand": "R",
+      "style": "attack",
+      "attrs": {
+        "serve": 75,
+        "receive": 71,
+        "drive": 79,
+        "block": 66,
+        "cut": 30,
+        "finish": 81,
+        "footwork": 72,
+        "stamina": 70,
+        "tactics": 72,
+        "adapt": 66,
+        "focus": 79,
+        "calm": 60
+      }
     }
   },
   "schools": {
@@ -520,6 +6505,633 @@
       "players": [
         "aoi",
         "renka"
+      ]
+    },
+    "p00": {
+      "name": "瑠紗鏡環学園高等部",
+      "short": "瑠紗鏡環",
+      "players": [
+        "p00_0",
+        "p00_1",
+        "p00_2",
+        "p00_3",
+        "p00_4"
+      ]
+    },
+    "p01": {
+      "name": "藍珠鏡環学園高等部",
+      "short": "藍珠鏡環",
+      "players": [
+        "p01_0",
+        "p01_1",
+        "p01_2",
+        "p01_3",
+        "p01_4"
+      ]
+    },
+    "p02": {
+      "name": "翠帆鏡環学園高等部",
+      "short": "翠帆鏡環",
+      "players": [
+        "p02_0",
+        "p02_1",
+        "p02_2",
+        "p02_3",
+        "p02_4"
+      ]
+    },
+    "p03": {
+      "name": "朱織鏡環学園高等部",
+      "short": "朱織鏡環",
+      "players": [
+        "p03_0",
+        "p03_1",
+        "p03_2",
+        "p03_3",
+        "p03_4"
+      ]
+    },
+    "p04": {
+      "name": "白凪鏡環学園高等部",
+      "short": "白凪鏡環",
+      "players": [
+        "p04_0",
+        "p04_1",
+        "p04_2",
+        "p04_3",
+        "p04_4"
+      ]
+    },
+    "p05": {
+      "name": "琥澄鏡環学園高等部",
+      "short": "琥澄鏡環",
+      "players": [
+        "p05_0",
+        "p05_1",
+        "p05_2",
+        "p05_3",
+        "p05_4"
+      ]
+    },
+    "p06": {
+      "name": "藤遥鏡環学園高等部",
+      "short": "藤遥鏡環",
+      "players": [
+        "p06_0",
+        "p06_1",
+        "p06_2",
+        "p06_3",
+        "p06_4"
+      ]
+    },
+    "p07": {
+      "name": "砂音鏡環学園高等部",
+      "short": "砂音鏡環",
+      "players": [
+        "p07_0",
+        "p07_1",
+        "p07_2",
+        "p07_3",
+        "p07_4"
+      ]
+    },
+    "p08": {
+      "name": "紺羽鏡環学園高等部",
+      "short": "紺羽鏡環",
+      "players": [
+        "p08_0",
+        "p08_1",
+        "p08_2",
+        "p08_3",
+        "p08_4"
+      ]
+    },
+    "p09": {
+      "name": "紫波鏡環学園高等部",
+      "short": "紫波鏡環",
+      "players": [
+        "p09_0",
+        "p09_1",
+        "p09_2",
+        "p09_3",
+        "p09_4"
+      ]
+    },
+    "p10": {
+      "name": "風珀鏡環学園高等部",
+      "short": "風珀鏡環",
+      "players": [
+        "p10_0",
+        "p10_1",
+        "p10_2",
+        "p10_3",
+        "p10_4"
+      ]
+    },
+    "p11": {
+      "name": "蒼紡鏡環学園高等部",
+      "short": "蒼紡鏡環",
+      "players": [
+        "p11_0",
+        "p11_1",
+        "p11_2",
+        "p11_3",
+        "p11_4"
+      ]
+    },
+    "p12": {
+      "name": "桃弦鏡環学園高等部",
+      "short": "桃弦鏡環",
+      "players": [
+        "p12_0",
+        "p12_1",
+        "p12_2",
+        "p12_3",
+        "p12_4"
+      ]
+    },
+    "p13": {
+      "name": "月玻鏡環学園高等部",
+      "short": "月玻鏡環",
+      "players": [
+        "p13_0",
+        "p13_1",
+        "p13_2",
+        "p13_3",
+        "p13_4"
+      ]
+    },
+    "p14": {
+      "name": "星絃鏡環学園高等部",
+      "short": "星絃鏡環",
+      "players": [
+        "p14_0",
+        "p14_1",
+        "p14_2",
+        "p14_3",
+        "p14_4"
+      ]
+    },
+    "p15": {
+      "name": "雪宵鏡環学園高等部",
+      "short": "雪宵鏡環",
+      "players": [
+        "p15_0",
+        "p15_1",
+        "p15_2",
+        "p15_3",
+        "p15_4"
+      ]
+    },
+    "p16": {
+      "name": "雫紗鏡環学園高等部",
+      "short": "雫紗鏡環",
+      "players": [
+        "p16_0",
+        "p16_1",
+        "p16_2",
+        "p16_3",
+        "p16_4"
+      ]
+    },
+    "p17": {
+      "name": "霞澪鏡環学園高等部",
+      "short": "霞澪鏡環",
+      "players": [
+        "p17_0",
+        "p17_1",
+        "p17_2",
+        "p17_3",
+        "p17_4"
+      ]
+    },
+    "p18": {
+      "name": "燈瀬鏡環学園高等部",
+      "short": "燈瀬鏡環",
+      "players": [
+        "p18_0",
+        "p18_1",
+        "p18_2",
+        "p18_3",
+        "p18_4"
+      ]
+    },
+    "p19": {
+      "name": "瑠紗水弦学園高等部",
+      "short": "瑠紗水弦",
+      "players": [
+        "p19_0",
+        "p19_1",
+        "p19_2",
+        "p19_3",
+        "p19_4"
+      ]
+    },
+    "p20": {
+      "name": "藍珠水弦学園高等部",
+      "short": "藍珠水弦",
+      "players": [
+        "p20_0",
+        "p20_1",
+        "p20_2",
+        "p20_3",
+        "p20_4"
+      ]
+    },
+    "p21": {
+      "name": "翠帆水弦学園高等部",
+      "short": "翠帆水弦",
+      "players": [
+        "p21_0",
+        "p21_1",
+        "p21_2",
+        "p21_3",
+        "p21_4"
+      ]
+    },
+    "p22": {
+      "name": "朱織水弦学園高等部",
+      "short": "朱織水弦",
+      "players": [
+        "p22_0",
+        "p22_1",
+        "p22_2",
+        "p22_3",
+        "p22_4"
+      ]
+    },
+    "p23": {
+      "name": "白凪水弦学園高等部",
+      "short": "白凪水弦",
+      "players": [
+        "p23_0",
+        "p23_1",
+        "p23_2",
+        "p23_3",
+        "p23_4"
+      ]
+    },
+    "p24": {
+      "name": "琥澄水弦学園高等部",
+      "short": "琥澄水弦",
+      "players": [
+        "p24_0",
+        "p24_1",
+        "p24_2",
+        "p24_3",
+        "p24_4"
+      ]
+    },
+    "p25": {
+      "name": "藤遥水弦学園高等部",
+      "short": "藤遥水弦",
+      "players": [
+        "p25_0",
+        "p25_1",
+        "p25_2",
+        "p25_3",
+        "p25_4"
+      ]
+    },
+    "p26": {
+      "name": "砂音水弦学園高等部",
+      "short": "砂音水弦",
+      "players": [
+        "p26_0",
+        "p26_1",
+        "p26_2",
+        "p26_3",
+        "p26_4"
+      ]
+    },
+    "p27": {
+      "name": "紺羽水弦学園高等部",
+      "short": "紺羽水弦",
+      "players": [
+        "p27_0",
+        "p27_1",
+        "p27_2",
+        "p27_3",
+        "p27_4"
+      ]
+    },
+    "p28": {
+      "name": "紫波水弦学園高等部",
+      "short": "紫波水弦",
+      "players": [
+        "p28_0",
+        "p28_1",
+        "p28_2",
+        "p28_3",
+        "p28_4"
+      ]
+    },
+    "p29": {
+      "name": "風珀水弦学園高等部",
+      "short": "風珀水弦",
+      "players": [
+        "p29_0",
+        "p29_1",
+        "p29_2",
+        "p29_3",
+        "p29_4"
+      ]
+    },
+    "n00": {
+      "name": "蒼紡水弦学園高等部",
+      "short": "蒼紡水弦",
+      "players": [
+        "n00_0",
+        "n00_1",
+        "n00_2",
+        "n00_3",
+        "n00_4"
+      ]
+    },
+    "n01": {
+      "name": "桃弦水弦学園高等部",
+      "short": "桃弦水弦",
+      "players": [
+        "n01_0",
+        "n01_1",
+        "n01_2",
+        "n01_3",
+        "n01_4"
+      ]
+    },
+    "n02": {
+      "name": "月玻水弦学園高等部",
+      "short": "月玻水弦",
+      "players": [
+        "n02_0",
+        "n02_1",
+        "n02_2",
+        "n02_3",
+        "n02_4"
+      ]
+    },
+    "n03": {
+      "name": "星絃水弦学園高等部",
+      "short": "星絃水弦",
+      "players": [
+        "n03_0",
+        "n03_1",
+        "n03_2",
+        "n03_3",
+        "n03_4"
+      ]
+    },
+    "n04": {
+      "name": "雪宵水弦学園高等部",
+      "short": "雪宵水弦",
+      "players": [
+        "n04_0",
+        "n04_1",
+        "n04_2",
+        "n04_3",
+        "n04_4"
+      ]
+    },
+    "n05": {
+      "name": "雫紗水弦学園高等部",
+      "short": "雫紗水弦",
+      "players": [
+        "n05_0",
+        "n05_1",
+        "n05_2",
+        "n05_3",
+        "n05_4"
+      ]
+    },
+    "n06": {
+      "name": "霞澪水弦学園高等部",
+      "short": "霞澪水弦",
+      "players": [
+        "n06_0",
+        "n06_1",
+        "n06_2",
+        "n06_3",
+        "n06_4"
+      ]
+    },
+    "n07": {
+      "name": "燈瀬水弦学園高等部",
+      "short": "燈瀬水弦",
+      "players": [
+        "n07_0",
+        "n07_1",
+        "n07_2",
+        "n07_3",
+        "n07_4"
+      ]
+    },
+    "n08": {
+      "name": "瑠紗凪紋学園高等部",
+      "short": "瑠紗凪紋",
+      "players": [
+        "n08_0",
+        "n08_1",
+        "n08_2",
+        "n08_3",
+        "n08_4"
+      ]
+    },
+    "n09": {
+      "name": "藍珠凪紋学園高等部",
+      "short": "藍珠凪紋",
+      "players": [
+        "n09_0",
+        "n09_1",
+        "n09_2",
+        "n09_3",
+        "n09_4"
+      ]
+    },
+    "n10": {
+      "name": "翠帆凪紋学園高等部",
+      "short": "翠帆凪紋",
+      "players": [
+        "n10_0",
+        "n10_1",
+        "n10_2",
+        "n10_3",
+        "n10_4"
+      ]
+    },
+    "n11": {
+      "name": "朱織凪紋学園高等部",
+      "short": "朱織凪紋",
+      "players": [
+        "n11_0",
+        "n11_1",
+        "n11_2",
+        "n11_3",
+        "n11_4"
+      ]
+    },
+    "n12": {
+      "name": "白凪凪紋学園高等部",
+      "short": "白凪凪紋",
+      "players": [
+        "n12_0",
+        "n12_1",
+        "n12_2",
+        "n12_3",
+        "n12_4"
+      ]
+    },
+    "n13": {
+      "name": "琥澄凪紋学園高等部",
+      "short": "琥澄凪紋",
+      "players": [
+        "n13_0",
+        "n13_1",
+        "n13_2",
+        "n13_3",
+        "n13_4"
+      ]
+    },
+    "n14": {
+      "name": "藤遥凪紋学園高等部",
+      "short": "藤遥凪紋",
+      "players": [
+        "n14_0",
+        "n14_1",
+        "n14_2",
+        "n14_3",
+        "n14_4"
+      ]
+    },
+    "n15": {
+      "name": "砂音凪紋学園高等部",
+      "short": "砂音凪紋",
+      "players": [
+        "n15_0",
+        "n15_1",
+        "n15_2",
+        "n15_3",
+        "n15_4"
+      ]
+    },
+    "n16": {
+      "name": "紺羽凪紋学園高等部",
+      "short": "紺羽凪紋",
+      "players": [
+        "n16_0",
+        "n16_1",
+        "n16_2",
+        "n16_3",
+        "n16_4"
+      ]
+    },
+    "n17": {
+      "name": "紫波凪紋学園高等部",
+      "short": "紫波凪紋",
+      "players": [
+        "n17_0",
+        "n17_1",
+        "n17_2",
+        "n17_3",
+        "n17_4"
+      ]
+    },
+    "n18": {
+      "name": "風珀凪紋学園高等部",
+      "short": "風珀凪紋",
+      "players": [
+        "n18_0",
+        "n18_1",
+        "n18_2",
+        "n18_3",
+        "n18_4"
+      ]
+    },
+    "n19": {
+      "name": "蒼紡凪紋学園高等部",
+      "short": "蒼紡凪紋",
+      "players": [
+        "n19_0",
+        "n19_1",
+        "n19_2",
+        "n19_3",
+        "n19_4"
+      ]
+    },
+    "n20": {
+      "name": "桃弦凪紋学園高等部",
+      "short": "桃弦凪紋",
+      "players": [
+        "n20_0",
+        "n20_1",
+        "n20_2",
+        "n20_3",
+        "n20_4"
+      ]
+    },
+    "n21": {
+      "name": "月玻凪紋学園高等部",
+      "short": "月玻凪紋",
+      "players": [
+        "n21_0",
+        "n21_1",
+        "n21_2",
+        "n21_3",
+        "n21_4"
+      ]
+    },
+    "n22": {
+      "name": "星絃凪紋学園高等部",
+      "short": "星絃凪紋",
+      "players": [
+        "n22_0",
+        "n22_1",
+        "n22_2",
+        "n22_3",
+        "n22_4"
+      ]
+    },
+    "n23": {
+      "name": "雪宵凪紋学園高等部",
+      "short": "雪宵凪紋",
+      "players": [
+        "n23_0",
+        "n23_1",
+        "n23_2",
+        "n23_3",
+        "n23_4"
+      ]
+    },
+    "n24": {
+      "name": "雫紗凪紋学園高等部",
+      "short": "雫紗凪紋",
+      "players": [
+        "n24_0",
+        "n24_1",
+        "n24_2",
+        "n24_3",
+        "n24_4"
+      ]
+    },
+    "n25": {
+      "name": "霞澪凪紋学園高等部",
+      "short": "霞澪凪紋",
+      "players": [
+        "n25_0",
+        "n25_1",
+        "n25_2",
+        "n25_3",
+        "n25_4"
+      ]
+    },
+    "n26": {
+      "name": "燈瀬凪紋学園高等部",
+      "short": "燈瀬凪紋",
+      "players": [
+        "n26_0",
+        "n26_1",
+        "n26_2",
+        "n26_3",
+        "n26_4"
       ]
     }
   },
@@ -718,5 +7330,20 @@
       "focus": 0.15
     }
   },
-  "style_ja": {}
+  "style_ja": {
+    "counter": "カウンター型",
+    "attack": "攻撃型",
+    "chop": "カット型",
+    "front_drive": "前陣ドライブ型",
+    "serve_attack": "サーブ攻撃型",
+    "front_pips": "前陣表ソフト型",
+    "block": "ブロック型",
+    "mid_drive": "中陣ドライブ型",
+    "beginner": "初心者",
+    "allround": "オールラウンド型",
+    "power": "パワー型",
+    "spin_drive": "回転ドライブ型",
+    "pen_attack": "ペン攻撃型",
+    "endurance": "持久型"
+  }
 }

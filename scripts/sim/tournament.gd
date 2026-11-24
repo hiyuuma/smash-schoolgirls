@@ -139,7 +139,7 @@ static func pref_bracket(game: Node, seed: int, include_third_years: bool = true
 	var slots: Array = []
 	slots.resize(32)
 	slots[0] = "shiokaze"
-	# 第1シード須磨学院は反対の山
+	# 第1シード p00は反対の山
 	slots[31] = "p00"
 	others.erase("p00")
 	var pos_y: int = int([3, 7, 12, 15, 20, 24][rng.randi() % 6])

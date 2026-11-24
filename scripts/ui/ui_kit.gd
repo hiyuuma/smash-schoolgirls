@@ -6,6 +6,7 @@ const INK_SOFT := Color("5d6b85")
 const INK_FAINT := Color("8f9bb2")
 const SEA := Color("2f7fd0")
 const SEA_DEEP := Color("1d4f8f")
+const SKY_DEEP := SEA_DEEP
 const SEA_LIGHT := Color("bfe0ff")
 const CORAL := Color("ff6f86")
 const GOLD := Color("f2b844")
@@ -135,10 +136,14 @@ static func button(text: String, base: Color = SEA, size: int = 22, min_size: Ve
 	var b := Button.new()
 	b.text = text
 	b.custom_minimum_size = min_size
+	style_button(b, base, Color.WHITE, size, radius)
+	return b
+
+static func style_button(b: Button, base: Color, text_color: Color, size: int, radius: int) -> void:
 	b.add_theme_font_size_override("font_size", size)
 	b.add_theme_font_override("font", bold_font())
-	_btn_colors(b, Color.WHITE)
-	b.add_theme_color_override("font_disabled_color", Color(1, 1, 1, 0.75))
+	_btn_colors(b, text_color)
+	b.add_theme_color_override("font_disabled_color", Color(text_color, 0.75))
 	var pad := Vector4(24, 8, 24, 10)
 	b.add_theme_stylebox_override("normal", box(base, radius, base.lightened(0.3), 2, true, pad))
 	b.add_theme_stylebox_override("hover", box(base.lightened(0.1), radius, Color.WHITE, 2, true, pad))
@@ -147,7 +152,9 @@ static func button(text: String, base: Color = SEA, size: int = 22, min_size: Ve
 	b.add_theme_stylebox_override("disabled", box(Color(0.66, 0.7, 0.78, 0.8), radius, Color(1, 1, 1, 0.3), 1, false, pad))
 	b.add_theme_stylebox_override("focus", box(Color(0, 0, 0, 0), radius, GOLD, 3, false))
 	b.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
-	return b
+
+static func flat_button(text: String, size: int, min_size: Vector2) -> Button:
+	return ghost_button(text, size, min_size)
 
 ## 副ボタン（白ガラス）
 static func soft_button(text: String, size: int = 20, min_size: Vector2 = Vector2(0, 48), accent: Color = SEA, radius: int = 24) -> Button:

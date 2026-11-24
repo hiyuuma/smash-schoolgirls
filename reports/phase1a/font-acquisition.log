@@ -1,0 +1,9 @@
+Google Fonts repository (google/fonts)
+  ofl/notosansjp/NotoSansJP[wght].ttf  git blob cdd8f083c1f5928ff3361f8cda4d3fc9462cbe89
+  ofl/zenmarugothic/ZenMaruGothic-Bold.ttf  git blob aeaf890a35366fc7d08781886d2a04b85b5bec8c
+curl through the configured egress proxy: connection to hatch-egress-proxy:3128 failed.
+Direct HTTPS also failed (DNS resolution, then connect failure when an address was provided).
+GitHub contents connector, encoding=base64: both TTFs returned their SHA with empty content.
+GitHub blob connector: both TTFs returned UnicodeDecodeError.
+The GitHub contents connector returned both official OFL.txt files intact.
+The locally found Noto Sans CJK JP is static and differs from the requested variable font.

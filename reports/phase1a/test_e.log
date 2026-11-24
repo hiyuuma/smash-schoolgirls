@@ -1,0 +1,29 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS yui before 4/20 -> 
+PASS yui c1 -> yui_c1
+PASS yui c2 -> yui_c2
+PASS yui c3 -> yui_c3
+PASS yui c4 -> yui_c4
+PASS yui s1 -> yui_s1
+PASS yui s2 -> yui_s2
+PASS yui c5 -> yui_c5
+PASS yui c6 waits for fall tournament -> 
+PASS yui c6 -> yui_c6
+PASS yui r1 -> yui_r1
+PASS yui r2 -> yui_r2
+PASS yui confession available -> true
+PASS yui r4 -> yui_r4
+PASS yui D1 romance -> yui_d1
+PASS yui TRUE romance -> yui_end_true
+PASS yui no D1 falls back -> yui_end_r
+PASS yui f1 -> yui_f1
+PASS yui f2 -> yui_f2
+PASS yui f3 -> yui_f3
+PASS yui f4 -> yui_f4
+PASS yui D1 friendship -> yui_d1
+PASS yui TRUE friendship -> yui_end_true
+PASS yui low result falls back -> yui_end_f
+PASS yui revise -> yui_revise
+PASS yui revise expired -> 
+E TEST OK

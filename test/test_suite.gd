@@ -53,7 +53,7 @@ func _test_story() -> void:
 	_check(g.story.size() >= 88, "story events loaded")
 	_check(g.story.size() >= 88, "88+ story events")
 	var missing := 0
-	for id: String in g.story["events"]:
+	for id: String in g.story:
 		var ev: Dictionary = g.story[id]
 		if not ev.has("ops") or not (ev["ops"] is Array) or ev["ops"].is_empty():
 			missing += 1
@@ -84,7 +84,7 @@ func _test_team() -> void:
 	var g: Node = get_node("/root/Game")
 	var r: Dictionary = TourScript.quick_team(g, "shiokaze", "p00", 999)
 	_check(r.has("winner") and (r["winner"] == 0 or r["winner"] == 1), "team winner valid")
-	_check(r.has("score"), "team score present")
+	_check(r.get("wins", []).size() == 2, "team score present for both schools")
 
 func _test_save_roundtrip() -> void:
 	var g: Node = get_node("/root/Game")

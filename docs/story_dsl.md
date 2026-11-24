@@ -1,5 +1,7 @@
 # 汐風ラリー シナリオ記法（Story DSL）
 
+> Phase 1a 以降の実行仕様は [STORY_DSL_CONTRACT.md](STORY_DSL_CONTRACT.md) を参照。以下は受領時の執筆資料。
+
 イベント台本は1行1命令のテキスト（UTF-8、日本語）。1ファイルに複数イベントを書く。設定は `docs/story_bible.md` が正本。
 
 ## 基本

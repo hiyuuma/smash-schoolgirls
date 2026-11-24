@@ -22,6 +22,8 @@ var cg_rect: TextureRect
 var sprite_layer: Control
 var sprites: Dictionary = {}
 var sprite_pos: Dictionary = {}
+var outfits: Dictionary = {}
+var expressions: Dictionary = {}
 var box: PanelContainer
 var name_chip: PanelContainer
 var name_label: Label
@@ -260,7 +262,7 @@ func _finish_typing() -> void:
 
 # ---------------------------------------------------------------- 実行
 func _run() -> void:
-	var data: Dictionary = host.story_data
+	var data: Dictionary = host.game.story
 	if not data.has(event_id):
 		push_error("missing event: " + event_id)
 		finished.emit()
@@ -294,6 +296,16 @@ func _exec(op: Array) -> void:
 			await _say(str(op[1]), str(op[2]), str(op[3]))
 		"choice":
 			await _choice(op[1])
+		"bgm":
+			host.music(str(op[1]))
+		"se":
+			if not _skip:
+				host.sfx(str(op[1]))
+		"outfit":
+			var id := str(op[1])
+			outfits[id] = str(op[2])
+			if sprites.has(id):
+				_set_expr(id, str(expressions[id]))
 		"bg":
 			await _set_bg(str(op[1]))
 		"cg":
@@ -394,7 +406,7 @@ func _set_bg(id: String) -> void:
 
 func _show_cg(id: String) -> void:
 	var t: Texture2D = UI.tex("res://assets/cg/%s.webp" % id)
-	host.save_store.unlock_cg(id)
+	host.save.unlock_cg(id)
 	cg_rect.texture = t
 	for sid: String in sprites.keys():
 		sprites[sid].visible = false
@@ -422,7 +434,7 @@ func _show_sprite(id: String, expr: String, pos: String) -> void:
 		sprite_layer.add_child(tr)
 		sprites[id] = tr
 		fresh = true
-	tr.texture = UI.tex(Chars.sprite_path(id, expr))
+	_set_expr(id, expr)
 	var vs: Vector2 = size if size.x > 10.0 else Vector2(1280, 720)
 	var h: float = vs.y * 1.04
 	var w: float = h * 2.0 / 3.0
@@ -442,7 +454,8 @@ func _show_sprite(id: String, expr: String, pos: String) -> void:
 
 func _set_expr(id: String, expr: String) -> void:
 	if sprites.has(id):
-		sprites[id].texture = UI.tex(Chars.sprite_path(id, expr))
+		expressions[id] = expr
+		sprites[id].texture = UI.tex(Chars.sprite_path(id, expr, str(outfits.get(id, "uniform"))))
 
 func _hide_sprite(id: String) -> void:
 	if not sprites.has(id):
@@ -450,6 +463,7 @@ func _hide_sprite(id: String) -> void:
 	var tr: TextureRect = sprites[id]
 	sprites.erase(id)
 	sprite_pos.erase(id)
+	expressions.erase(id)
 	var tw := tr.create_tween()
 	tw.tween_property(tr, "modulate:a", 0.0, 0.2)
 	tw.tween_callback(tr.queue_free)
@@ -463,6 +477,8 @@ func _shake() -> void:
 	tw.tween_property(shake_root, "position", Vector2.ZERO, 0.04)
 
 func _flash() -> void:
+	if host.game.tune("ui.reduced_motion", 0.0) > 0.5:
+		return
 	flash_rect.color.a = 0.9
 	var tw := create_tween()
 	tw.tween_property(flash_rect, "color:a", 0.0, 0.5)

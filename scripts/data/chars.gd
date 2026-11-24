@@ -6,8 +6,8 @@ const Cast = preload("res://scripts/data/cast.gd")
 static func has(id: String) -> bool:
 	return Cast.has_sprite(id)
 
-static func sprite_path(id: String, expression: String) -> String:
-	return Cast.sprite_path(id, expression)
+static func sprite_path(id: String, expression: String, outfit: String = "uniform") -> String:
+	return Cast.sprite_path(id, expression, outfit)
 
 static func display_name(id: String) -> String:
 	return Cast.display_name(id)

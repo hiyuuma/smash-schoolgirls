@@ -1,0 +1,16 @@
+{
+  "audio.master.volume_db": 0.0,
+  "audio.music.volume_db": 0.0,
+  "audio.sfx.volume_db": 0.0,
+  "audio.ui.volume_db": 0.0,
+  "audio.master.muted": false,
+  "ui.reduced_motion": false,
+  "ui.text_speed": 55.0,
+  "gameplay.growth": 1.0,
+  "gameplay.rival_growth": 1.0,
+  "gameplay.bond_gain": 1.0,
+  "gameplay.confess_bond": 72.0,
+  "gameplay.confess_trust": 55.0,
+  "gameplay.skill_bond": 55.0,
+  "gameplay.skill_trust": 48.0
+}

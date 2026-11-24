@@ -1,10 +1,17 @@
-# STUB (Phase 0 reconstruction)
+# STUB: packaged defaults only. Writes and persistence are pending.
 extends Node
 
 signal value_changed(id: String, requested: Variant, active: Variant)
 
-func get_value(_id: String, fallback: Variant = null) -> Variant:
-	return fallback
+var _defaults: Dictionary = {}
+
+func _ready() -> void:
+	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string("res://config/tuning.json"))
+	if parsed is Dictionary:
+		_defaults = parsed
+
+func get_value(id: String, fallback: Variant = null) -> Variant:
+	return _defaults.get(id, fallback)
 
 func set_value(id: String, _value: Variant) -> void:
-	push_warning("Phase 0: tuning write unavailable for " + id)
+	push_warning("Tuning persistence unavailable for " + id)
