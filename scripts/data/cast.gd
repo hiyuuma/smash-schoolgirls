@@ -1,7 +1,14 @@
 extends RefCounted
 ## 人物の表示データ（名前・テーマ色・立ち絵パス）と、イベントのない日の雑談。
 
-const HEROINES: Array[String] = ["sakura", "akane", "fuko", "yui", "mio", "megumi", "kotoko", "honoka"]
+const HEROINES: Array[String] = [
+	"sakura", "akane", "fuko", "yui",
+	"mio", "megumi", "kotoko", "honoka",
+	"tsumugi", "rio", "hiyori", "chikane",
+	"suzu", "koharu", "hinata", "nagisa",
+]
+## 立ち絵を出さない対象（ひよりは仕様上 show/expr を表示しない）。
+const NO_SPRITE: Array[String] = ["hiyori"]
 ## 正本の24対象。HEROINESは「実装済み」、ALL_TARGETSは「完全版の全対象」。
 const ALL_TARGETS: Array[String] = [
 	"sakura", "akane", "fuko", "yui",
@@ -170,6 +177,8 @@ const COLORS := {
 	"you": Color("4a6fa5"), "sakura": Color("5b7fd6"), "akane": Color("ee7b3f"), "fuko": Color("6b5fc7"),
 	"megumi": Color("c4573a"), "suzu": Color("3d4a66"), "yui": Color("4d6b5a"), "tsumugi": Color("8a6a4a"),
 	"honoka": Color("d9822b"), "mio": Color("3e6fa3"), "kotoko": Color("6b5b8e"),
+	"rio": Color("d96a8a"), "hiyori": Color("8aa37a"), "chikane": Color("e08a3c"), "koharu": Color("e3a7b8"),
+	"hinata": Color("5aa8c7"), "nagisa": Color("7a6fc0"),
 	"makoto": Color("3f5873"), "takumi": Color("7a8a3a"), "yoshino": Color("a07a5a"),
 	"shiho": Color("4a7a8a"), "renka": Color("8a5ab0"),
 }
@@ -247,12 +256,14 @@ static func chat_lines(id: String) -> Array:
 	]
 
 static func has_sprite(id: String) -> bool:
-	return HEROINES.has(id) or SUPPORT_SPRITES.has(id)
+	return (HEROINES.has(id) or SUPPORT_SPRITES.has(id)) and not NO_SPRITE.has(id)
 
 static func is_heroine(id: String) -> bool:
 	return HEROINES.has(id)
 
 static func sprite_path(id: String, expr: String = "normal", outfit: String = "uniform") -> String:
+	if NO_SPRITE.has(id):
+		return ""
 	if HEROINES.has(id):
 		var path := "res://assets/chars/%s_%s_%s.webp" % [id, outfit, expr]
 		if ResourceLoader.exists(path):
@@ -261,6 +272,10 @@ static func sprite_path(id: String, expr: String = "normal", outfit: String = "u
 		var fallback := "res://assets/chars/%s_%s_normal.webp" % [id, outfit]
 		if ResourceLoader.exists(fallback):
 			return fallback
+		# 衣装差分も未制作なら単一素材（補助立ち絵と同じ命名）へ落とす。
+		var single := "res://assets/chars/%s_normal.webp" % id
+		if ResourceLoader.exists(single):
+			return single
 		return path
 	return "res://assets/chars/%s_normal.webp" % id
 

@@ -422,6 +422,9 @@ func _hide_cg() -> void:
 		sprites[sid].visible = true
 
 func _show_sprite(id: String, expr: String, pos: String) -> void:
+	# 立ち絵の無い・表示しない対象（ひより等）は show/expr を受理して何も出さない。
+	if not Chars.has(id):
+		return
 	var tr: TextureRect
 	var fresh := false
 	if sprites.has(id):
