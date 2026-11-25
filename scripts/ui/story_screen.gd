@@ -342,7 +342,10 @@ func _exec(op: Array) -> void:
 
 func _goto(label: String) -> void:
 	if labels.has(label):
-		pc = int(labels[label])
+		var t := int(labels[label])
+		# ラベルがジャンプ元の命令自身を指す原稿ミスは、無限ループせず次の命令へ進める。
+		if t != pc - 1:
+			pc = t
 	else:
 		push_warning("missing label " + label)
 

@@ -22,12 +22,18 @@ static func run(game: Node, eid: String, chooser: Callable) -> Dictionary:
 				for fx: Array in o.fx:
 					game.apply_effect(fx)
 				if str(o.goto) != "":
-					pc = int(labels.get(str(o.goto), pc))
+					var t0 := int(labels.get(str(o.goto), pc))
+					if t0 != pc - 1:
+						pc = t0
 			"goto":
-				pc = int(labels.get(str(op[1]), pc))
+				var t1 := int(labels.get(str(op[1]), pc))
+				if t1 != pc - 1:
+					pc = t1
 			"if":
 				if game.check_cond(op[1]):
-					pc = int(labels.get(str(op[2]), pc))
+					var t2 := int(labels.get(str(op[2]), pc))
+					if t2 != pc - 1:
+						pc = t2
 			"fx":
 				game.apply_effect(op[1])
 			"cg":
