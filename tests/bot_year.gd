@@ -93,6 +93,22 @@ func _run() -> void:
 		{"target": "hinata", "mode": "f", "seed": 172346},
 		{"target": "nagisa", "mode": "r", "seed": 182345},
 		{"target": "nagisa", "mode": "f", "seed": 182346},
+		{"target": "kuyo", "mode": "r", "seed": 192345},
+		{"target": "kuyo", "mode": "f", "seed": 192346},
+		{"target": "mahiru", "mode": "r", "seed": 202345},
+		{"target": "mahiru", "mode": "f", "seed": 202346},
+		{"target": "iori", "mode": "r", "seed": 212345},
+		{"target": "iori", "mode": "f", "seed": 212346},
+		{"target": "mei", "mode": "r", "seed": 222345},
+		{"target": "mei", "mode": "f", "seed": 222346},
+		{"target": "yuzuha", "mode": "r", "seed": 232345},
+		{"target": "yuzuha", "mode": "f", "seed": 232346},
+		{"target": "naho", "mode": "r", "seed": 242345},
+		{"target": "naho", "mode": "f", "seed": 242346},
+		{"target": "aoi", "mode": "r", "seed": 252345},
+		{"target": "aoi", "mode": "f", "seed": 252346},
+		{"target": "renka", "mode": "r", "seed": 262345},
+		{"target": "renka", "mode": "f", "seed": 262346},
 	]
 	for c: Dictionary in configs:
 		await _one(c)

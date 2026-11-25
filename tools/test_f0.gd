@@ -39,7 +39,7 @@ func _run() -> void:
 func _cast_cases() -> void:
 	_check("all targets", Cast.ALL_TARGETS.size(), 24)
 	_check("rival targets", Cast.RIVAL_TARGETS.size(), 10)
-	_check("implemented", Cast.HEROINES.size(), 16)
+	_check("implemented", Cast.HEROINES.size(), 24)
 	_check("schools", Cast.SCHOOL_ORDER.size(), 6)
 	_check("sakura cid", Cast.cid_of("sakura"), "C05")
 	_check("id for C02", Cast.id_for_cid("C02"), "mio")
@@ -50,11 +50,16 @@ func _cast_cases() -> void:
 	_check("rival akane", Cast.is_rival("akane"), true)
 	_check("rival mio", Cast.is_rival("mio"), false)
 	_check("target kuyo", Cast.is_target("kuyo"), true)
-	_check("implemented kuyo", Cast.is_implemented("kuyo"), false)
+	_check("implemented kuyo", Cast.is_implemented("kuyo"), true)
+	_check("implemented renka", Cast.is_implemented("renka"), true)
 	_check("initial sakura bond", Cast.initial_bond("sakura"), 15.0)
 	_check("initial yui trust", Cast.initial_trust("yui"), 6.0)
 	_check("shiokaze targets", Cast.targets_for_school("shiokaze", true).size(), 14)
 	_check("yunagi targets", Cast.targets_for_school("yunagi", true).size(), 2)
+	_check("hanakagari targets", Cast.targets_for_school("hanakagari", true).size(), 2)
+	_check("suirei targets", Cast.targets_for_school("suirei", true).size(), 2)
+	_check("chikukai targets", Cast.targets_for_school("chikukai", true).size(), 2)
+	_check("seiho targets", Cast.targets_for_school("seiho", true).size(), 2)
 	_check("all shiokaze targets", Cast.targets_for_school("shiokaze", false).size(), 14)
 	for id: String in Cast.ALL_TARGETS:
 		_check("name " + id, Cast.display_name(id) != "", true)
@@ -69,7 +74,7 @@ func _cast_cases() -> void:
 
 func _init_cases() -> void:
 	var g := _reset()
-	_check("new heroines", g.heroines.size(), 16)
+	_check("new heroines", g.heroines.size(), 24)
 	_check("new rivals", g.rivals.size(), 10)
 	_check("new sakura bond", g.bond("sakura"), 15.0)
 	_check("new sakura trust", g.trust("sakura"), 8.0)
@@ -81,7 +86,7 @@ func _init_cases() -> void:
 	var d: Dictionary = g.to_dict()
 	var g2: Node = root.get_node("/root/Game")
 	g2.from_dict(d)
-	_check("roundtrip heroines", g2.heroines.size(), 16)
+	_check("roundtrip heroines", g2.heroines.size(), 24)
 	_check("roundtrip rivals", g2.rivals.size(), 10)
 	_check("roundtrip bond", g2.bond("sakura"), 15.0)
 

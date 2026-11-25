@@ -6,6 +6,8 @@ const HEROINES: Array[String] = [
 	"mio", "megumi", "kotoko", "honoka",
 	"tsumugi", "rio", "hiyori", "chikane",
 	"suzu", "koharu", "hinata", "nagisa",
+	"kuyo", "mahiru", "iori", "mei",
+	"yuzuha", "naho", "aoi", "renka",
 ]
 ## 立ち絵を出さない対象（ひよりは仕様上 show/expr を表示しない）。
 const NO_SPRITE: Array[String] = ["hiyori"]
@@ -131,7 +133,8 @@ const NAMES := {
 	"megumi": "めぐみ", "suzu": "すず", "yui": "結衣", "tsumugi": "つむぎ", "honoka": "ほのか", "makoto": "真琴先生",
 	"mio": "澪", "kotoko": "琴子", "rio": "莉緒", "hiyori": "ひより", "chikane": "千歌音", "koharu": "こはる",
 	"hinata": "ひなた", "nagisa": "なぎさ", "takumi": "拓海", "yoshino": "母さん", "shiho": "志帆さん",
-	"renka": "蓮花", "announcer": "アナウンス", "all": "みんな", "unknown": "？？？", "narr": "",
+	"kuyo": "九葉", "mahiru": "まひる", "iori": "伊織", "mei": "芽依",
+	"yuzuha": "柚羽", "naho": "奈穂", "aoi": "碧", "renka": "蓮花", "announcer": "アナウンス", "all": "みんな", "unknown": "？？？", "narr": "",
 }
 
 const FULL_NAMES := {
@@ -179,6 +182,8 @@ const COLORS := {
 	"honoka": Color("d9822b"), "mio": Color("3e6fa3"), "kotoko": Color("6b5b8e"),
 	"rio": Color("d96a8a"), "hiyori": Color("8aa37a"), "chikane": Color("e08a3c"), "koharu": Color("e3a7b8"),
 	"hinata": Color("5aa8c7"), "nagisa": Color("7a6fc0"),
+	"kuyo": Color("b08a3e"), "mahiru": Color("e2b23c"), "iori": Color("4a8a6a"), "mei": Color("d96ab0"),
+	"yuzuha": Color("3f8ab0"), "naho": Color("d9a05a"), "aoi": Color("3a6fd9"),
 	"makoto": Color("3f5873"), "takumi": Color("7a8a3a"), "yoshino": Color("a07a5a"),
 	"shiho": Color("4a7a8a"), "renka": Color("8a5ab0"),
 }
