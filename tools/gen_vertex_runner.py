@@ -85,6 +85,14 @@ def main():
     _stub_openai()
     import gen_wave1 as base
     base.client = VertexClient()
+    # gen_wave1 の SPEAKER_IDS は第4・5波の話者を含まず、body_chars が本人の台詞を
+    # 数えないため msg 等が恒常的に「too short」になる。全話者を補う。
+    base.SPEAKER_IDS.update({
+        "sakura", "akane", "fuko", "yui", "mio", "megumi", "kotoko", "honoka",
+        "tsumugi", "rio", "hiyori", "chikane", "suzu", "koharu", "hinata", "nagisa",
+        "kuyo", "mahiru", "iori", "mei", "yuzuha", "naho", "aoi", "renka",
+        "makoto", "takumi", "yoshino", "shiho", "soichiro",
+    })
     if args.wave == 0:
         import yui_data
         base.WAVE_TAG = "yui"
@@ -115,6 +123,18 @@ def main():
             return ok, report
 
         base.validate_event = _validate2
+        # 第4・5波の寡黙なキャラは msg が下限280字に届かず全リトライ失敗した実績があるため、
+        # msg スロットのプロンプトに分量の厳守を追記する。
+        if args.wave in (4, 5):
+            _orig_prompt = base.build_prompt
+
+            def _prompt(char_id, slot, history="", tail=""):
+                text = _orig_prompt(char_id, slot, history, tail)
+                if slot.startswith("msg"):
+                    text += "\n\n## 分量の厳守（msg）\n- 本文は必ず280字以上、14〜16行で書く。短い台詞の人物でも、地の文・間の描写・一毅の受け答えで分量を満たすこと。短文で終えない。\n"
+                return text
+
+            base.build_prompt = _prompt
     if args.wave == 2:
         import wave2_data
         base.WAVE_TAG = "wave2"
