@@ -76,7 +76,7 @@ def _stub_openai():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--wave", type=int, required=True, choices=[0, 1, 2, 3])
+    ap.add_argument("--wave", type=int, required=True, choices=[0, 1, 2, 3, 4, 5])
     ap.add_argument("--char")
     ap.add_argument("--event")
     ap.add_argument("--all", action="store_true")
@@ -103,7 +103,7 @@ def main():
             return _orig_validate(text, char_id, slot)
 
         base.validate_event = _validate
-    if args.wave in (2, 3):
+    if args.wave in (2, 3, 4, 5):
         # 第2波以降は選択肢に bond 効果が無いイベントが検証を通ってしまった実績があるため、
         # choice 必須スロットでは bond <char> の効果行を必須にする。
         _orig_validate2 = base.validate_event
@@ -125,6 +125,16 @@ def main():
         base.WAVE_TAG = "wave3"
         base.CHARACTERS.update(wave3_data.CHARACTERS)
         base.OUTLINES.update(wave3_data.OUTLINES)
+    elif args.wave == 4:
+        import wave4_data
+        base.WAVE_TAG = "wave4"
+        base.CHARACTERS.update(wave4_data.CHARACTERS)
+        base.OUTLINES.update(wave4_data.OUTLINES)
+    elif args.wave == 5:
+        import wave5_data
+        base.WAVE_TAG = "wave5"
+        base.CHARACTERS.update(wave5_data.CHARACTERS)
+        base.OUTLINES.update(wave5_data.OUTLINES)
 
     if args.event:
         char = args.char or args.event.rsplit("_", 1)[0]
