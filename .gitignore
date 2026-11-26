@@ -31,3 +31,4 @@ node_modules/
 !/assets/cg/*.webp
 !/assets/chars/*.png
 !/assets/chars/*.webp
+!/assets/backgrounds/*.webp
