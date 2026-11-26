@@ -1,0 +1,184 @@
+[renka] c1 skip (checkpoint)
+[renka] c2 skip (checkpoint)
+[renka] c3 ...
+  [go:glm-5.3] usage prompt=3304 completion=1643
+  retry 1: validation failed
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_c3.txt:35: ERROR invalid speaker or expression: renarr 
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_c3.txt: 1 events
+1 events, 1 errors, 0 warnings
+  [go:glm-5.3] usage prompt=3397 completion=1353
+  retry 2: validation failed
+missing bond effect for renka in choice options
+  [go:glm-5.3] usage prompt=3329 completion=1071
+[renka] c3 ok (1621 chars)
+[renka] c4 ...
+  [go:glm-5.3] usage prompt=3414 completion=1275
+  retry 1: validation failed
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_c4.txt:6: ERROR invalid command: outfit you sport
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_c4.txt: 1 events
+1 events, 1 errors, 0 warnings
+  [go:glm-5.3] usage prompt=3506 completion=1149
+  retry 2: validation failed
+missing bond effect for renka in choice options
+  [go:glm-5.3] usage prompt=3439 completion=1704
+[renka] c4 ok (2561 chars)
+[renka] s1 ...
+  [go:glm-5.3] usage prompt=3488 completion=1220
+  retry 1: validation failed
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_s1.txt:6: ERROR invalid command: outfit you sport
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_s1.txt: 1 events
+1 events, 1 errors, 0 warnings
+  [go:glm-5.3] usage prompt=3580 completion=1292
+  retry 2: validation failed
+missing choice block
+  [go:glm-5.3] usage prompt=3507 completion=1215
+[renka] s1 ok (1879 chars)
+[renka] s2 ...
+  [go:glm-5.3] usage prompt=3441 completion=1119
+[renka] s2 ok (1628 chars)
+[renka] c5 ...
+  [go:glm-5.3] usage prompt=3619 completion=1158
+[renka] c5 ok (1703 chars)
+[renka] c6 ...
+  [go:glm-5.3] usage prompt=3565 completion=1176
+[renka] c6 ok (1662 chars)
+[renka] msg1 ...
+  [go:glm-5.3] usage prompt=3699 completion=429
+[renka] msg1 ok (628 chars)
+[renka] msg2 ...
+  [go:glm-5.3] usage prompt=3675 completion=375
+[renka] msg2 ok (514 chars)
+[renka] msg3 ...
+  [go:glm-5.3] usage prompt=3680 completion=799
+[renka] msg3 ok (1136 chars)
+[renka] msg4 ...
+  [go:glm-5.3] usage prompt=3679 completion=430
+[renka] msg4 ok (624 chars)
+[renka] msg5 ...
+  [go:glm-5.3] usage prompt=3681 completion=537
+[renka] msg5 ok (728 chars)
+[renka] msg6 ...
+  [go:glm-5.3] usage prompt=3700 completion=454
+[renka] msg6 ok (632 chars)
+wrote /home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/story_renka_common.txt (44651 bytes)
+[renka] r1 ...
+  [go:glm-5.3] usage prompt=3638 completion=1375
+  retry 1: validation failed
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r1.txt:6: ERROR invalid command: outfit you uniform
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r1.txt: 1 events
+1 events, 1 errors, 0 warnings
+  [go:glm-5.3] usage prompt=3730 completion=1249
+[renka] r1 ok (1934 chars)
+[renka] r2 ...
+  [go:glm-5.3] usage prompt=3868 completion=1353
+  retry 1: validation failed
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r2.txt:6: ERROR invalid command: outfit you uniform
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r2.txt: 1 events
+1 events, 1 errors, 0 warnings
+  [go:glm-5.3] usage prompt=3960 completion=1916
+  retry 2: validation failed
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r2.txt:50: ERROR duplicate event renka_r2
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r2.txt:51: ERROR content before valid @event
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r2.txt:52: ERROR content before valid @event
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r2.txt:53: ERROR content before valid @event
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r2.txt:54: ERROR content before valid @event
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r2.txt:55: ERROR content before valid @event
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r2.txt:56: ERROR content before valid @event
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r2.txt:57: ERROR content before valid @event
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r2.txt:58: ERROR content before valid @event
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r2.txt:59: ERROR content before valid @event
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r2.txt:60: ERROR content before valid @event
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r2.txt:6
+  [go:glm-5.3] usage prompt=4761 completion=979
+  retry 3: validation failed
+too short: 785 body chars (need 850+)
+  [go:glm-5.3] usage prompt=3897 completion=900
+  retry 4: validation failed
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r2.txt:6: ERROR invalid command: outfit you sport
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r2.txt: 1 events
+1 events, 1 errors, 0 warnings
+missing choice block
+  [go:glm-5.3] usage prompt=3964 completion=1121
+[renka] r2 ok (1741 chars)
+[renka] r3 ...
+  [go:glm-5.3] usage prompt=3909 completion=1114
+[renka] r3 ok (1777 chars)
+[renka] r4 ...
+  [go:glm-5.3] usage prompt=3914 completion=1066
+  retry 1: validation failed
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r4.txt:6: ERROR invalid command: outfit you uniform
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_r4.txt: 1 events
+1 events, 1 errors, 0 warnings
+missing choice block
+  [go:glm-5.3] usage prompt=4010 completion=1279
+[renka] r4 ok (1933 chars)
+[renka] revise ...
+  [go:glm-5.3] usage prompt=4059 completion=1458
+  retry 1: validation failed
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_revise.txt:6: ERROR invalid command: outfit you uniform
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_revise.txt: 1 events
+1 events, 1 errors, 0 warnings
+  [go:glm-5.3] usage prompt=4151 completion=966
+  retry 2: validation failed
+too short: 788 body chars (need 850+)
+  [go:glm-5.3] usage prompt=4088 completion=1542
+[renka] revise ok (2390 chars)
+[renka] d1 ...
+  [go:glm-5.3] usage prompt=4078 completion=1295
+[renka] d1 ok (2006 chars)
+[renka] end_r ...
+  [go:glm-5.3] usage prompt=4179 completion=1185
+  retry 1: validation failed
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_end_r.txt:5: ERROR invalid command: outfit you uniform
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_end_r.txt: 1 events
+1 events, 1 errors, 0 warnings
+  [go:glm-5.3] usage prompt=4271 completion=764
+  retry 2: validation failed
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_end_r.txt:31: ERROR invalid command: hideallend
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_end_r.txt: 1 events
+1 events, 1 errors, 0 warnings
+too short: 761 body chars (need 900+)
+  [go:glm-5.3] usage prompt=4285 completion=1279
+  retry 3: validation failed
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_end_r.txt:5: ERROR invalid command: outfit you uniform
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_end_r.txt:49: ERROR invalid command: hideallend
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_end_r.txt: 1 events
+1 events, 2 errors, 0 warnings
+  [go:glm-5.3] usage prompt=4307 completion=1391
+  retry 4: validation failed
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_end_r.txt:53: ERROR invalid command: hideallend
+/home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/.tmp_renka_end_r.txt: 1 events
+1 events, 1 errors, 0 warnings
+  [go:glm-5.3] usage prompt=4271 completion=965
+[renka] end_r ok (1394 chars)
+wrote /home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/story_renka_romance.txt (29441 bytes)
+[renka] f1 ...
+  [go:glm-5.3] usage prompt=3655 completion=1460
+[renka] f1 ok (2141 chars)
+[renka] f2 ...
+  [go:glm-5.3] usage prompt=3852 completion=1680
+[renka] f2 ok (2335 chars)
+[renka] f3 ...
+  [go:glm-5.3] usage prompt=3977 completion=1395
+  retry 1: validation failed
+missing bond effect for renka in choice options
+  [go:glm-5.3] usage prompt=4002 completion=1255
+[renka] f3 ok (1834 chars)
+[renka] f4 ...
+  [go:glm-5.3] usage prompt=3914 completion=1605
+[renka] f4 ok (2239 chars)
+[renka] end_f ...
+  [go:glm-5.3] usage prompt=3951 completion=1215
+[renka] end_f ok (1811 chars)
+wrote /home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/story_renka_friendship.txt (24040 bytes)
+[renka] end_open ...
+  [go:glm-5.3] usage prompt=4287 completion=738
+  retry 1: validation failed
+too short: 708 body chars (need 900+)
+  [go:glm-5.3] usage prompt=4316 completion=1498
+[renka] end_open ok (2281 chars)
+[renka] end_true ...
+  [go:glm-5.3] usage prompt=4324 completion=1652
+[renka] end_true ok (2380 chars)
+wrote /home/hatch/workspace/manus-table-tennis-slg/shiorally/data_src/story_renka_end.txt (10760 bytes)
+[renka] ALL 28 EVENTS COMPLETE
